@@ -1,0 +1,360 @@
+{
+  "year": 2026,
+  "election": "2026 Victorian State Election",
+  "lowerHouse": true,
+  "totalElectorates": 88,
+  "electorates": [
+    {
+      "slug": "Albert-Park",
+      "name": "Albert Park District"
+    },
+    {
+      "slug": "Ashwood",
+      "name": "Ashwood District"
+    },
+    {
+      "slug": "Bass",
+      "name": "Bass District"
+    },
+    {
+      "slug": "Bayswater",
+      "name": "Bayswater District"
+    },
+    {
+      "slug": "Bellarine",
+      "name": "Bellarine District"
+    },
+    {
+      "slug": "Benambra",
+      "name": "Benambra District"
+    },
+    {
+      "slug": "Bendigo-East",
+      "name": "Bendigo East District"
+    },
+    {
+      "slug": "Bendigo-West",
+      "name": "Bendigo West District"
+    },
+    {
+      "slug": "Bentleigh",
+      "name": "Bentleigh District"
+    },
+    {
+      "slug": "Berwick",
+      "name": "Berwick District"
+    },
+    {
+      "slug": "Box-Hill",
+      "name": "Box Hill District"
+    },
+    {
+      "slug": "Brighton",
+      "name": "Brighton District"
+    },
+    {
+      "slug": "Broadmeadows",
+      "name": "Broadmeadows District"
+    },
+    {
+      "slug": "Brunswick",
+      "name": "Brunswick District"
+    },
+    {
+      "slug": "Bulleen",
+      "name": "Bulleen District"
+    },
+    {
+      "slug": "Bundoora",
+      "name": "Bundoora District"
+    },
+    {
+      "slug": "Carrum",
+      "name": "Carrum District"
+    },
+    {
+      "slug": "Caulfield",
+      "name": "Caulfield District"
+    },
+    {
+      "slug": "Clarinda",
+      "name": "Clarinda District"
+    },
+    {
+      "slug": "Cranbourne",
+      "name": "Cranbourne District"
+    },
+    {
+      "slug": "Croydon",
+      "name": "Croydon District"
+    },
+    {
+      "slug": "Dandenong",
+      "name": "Dandenong District"
+    },
+    {
+      "slug": "Eildon",
+      "name": "Eildon District"
+    },
+    {
+      "slug": "Eltham",
+      "name": "Eltham District"
+    },
+    {
+      "slug": "Essendon",
+      "name": "Essendon District"
+    },
+    {
+      "slug": "Eureka",
+      "name": "Eureka District"
+    },
+    {
+      "slug": "Euroa",
+      "name": "Euroa District"
+    },
+    {
+      "slug": "Evelyn",
+      "name": "Evelyn District"
+    },
+    {
+      "slug": "Footscray",
+      "name": "Footscray District"
+    },
+    {
+      "slug": "Frankston",
+      "name": "Frankston District"
+    },
+    {
+      "slug": "Geelong",
+      "name": "Geelong District"
+    },
+    {
+      "slug": "Gippsland-East",
+      "name": "Gippsland East District"
+    },
+    {
+      "slug": "Gippsland-South",
+      "name": "Gippsland South District"
+    },
+    {
+      "slug": "Glen-Waverley",
+      "name": "Glen Waverley District"
+    },
+    {
+      "slug": "Greenvale",
+      "name": "Greenvale District"
+    },
+    {
+      "slug": "Hastings",
+      "name": "Hastings District"
+    },
+    {
+      "slug": "Hawthorn",
+      "name": "Hawthorn District"
+    },
+    {
+      "slug": "Ivanhoe",
+      "name": "Ivanhoe District"
+    },
+    {
+      "slug": "Kalkallo",
+      "name": "Kalkallo District"
+    },
+    {
+      "slug": "Kew",
+      "name": "Kew District"
+    },
+    {
+      "slug": "Kororoit",
+      "name": "Kororoit District"
+    },
+    {
+      "slug": "Lara",
+      "name": "Lara District"
+    },
+    {
+      "slug": "Laverton",
+      "name": "Laverton District"
+    },
+    {
+      "slug": "Lowan",
+      "name": "Lowan District"
+    },
+    {
+      "slug": "Macedon",
+      "name": "Macedon District"
+    },
+    {
+      "slug": "Malvern",
+      "name": "Malvern District"
+    },
+    {
+      "slug": "Melbourne",
+      "name": "Melbourne District"
+    },
+    {
+      "slug": "Melton",
+      "name": "Melton District"
+    },
+    {
+      "slug": "Mildura",
+      "name": "Mildura District"
+    },
+    {
+      "slug": "Mill-Park",
+      "name": "Mill Park District"
+    },
+    {
+      "slug": "Monbulk",
+      "name": "Monbulk District"
+    },
+    {
+      "slug": "Mordialloc",
+      "name": "Mordialloc District"
+    },
+    {
+      "slug": "Mornington",
+      "name": "Mornington District"
+    },
+    {
+      "slug": "Morwell",
+      "name": "Morwell District"
+    },
+    {
+      "slug": "Mulgrave",
+      "name": "Mulgrave District"
+    },
+    {
+      "slug": "Murray-Plains",
+      "name": "Murray Plains District"
+    },
+    {
+      "slug": "Narracan",
+      "name": "Narracan District"
+    },
+    {
+      "slug": "Narre-Warren-North",
+      "name": "Narre Warren North District"
+    },
+    {
+      "slug": "Narre-Warren-South",
+      "name": "Narre Warren South District"
+    },
+    {
+      "slug": "Nepean",
+      "name": "Nepean District"
+    },
+    {
+      "slug": "Niddrie",
+      "name": "Niddrie District"
+    },
+    {
+      "slug": "Northcote",
+      "name": "Northcote District"
+    },
+    {
+      "slug": "Oakleigh",
+      "name": "Oakleigh District"
+    },
+    {
+      "slug": "Ovens-Valley",
+      "name": "Ovens Valley District"
+    },
+    {
+      "slug": "Pakenham",
+      "name": "Pakenham District"
+    },
+    {
+      "slug": "Pascoe-Vale",
+      "name": "Pascoe Vale District"
+    },
+    {
+      "slug": "Point-Cook",
+      "name": "Point Cook District"
+    },
+    {
+      "slug": "Polwarth",
+      "name": "Polwarth District"
+    },
+    {
+      "slug": "Prahran",
+      "name": "Prahran District"
+    },
+    {
+      "slug": "Preston",
+      "name": "Preston District"
+    },
+    {
+      "slug": "Richmond",
+      "name": "Richmond District"
+    },
+    {
+      "slug": "Ringwood",
+      "name": "Ringwood District"
+    },
+    {
+      "slug": "Ripon",
+      "name": "Ripon District"
+    },
+    {
+      "slug": "Rowville",
+      "name": "Rowville District"
+    },
+    {
+      "slug": "Sandringham",
+      "name": "Sandringham District"
+    },
+    {
+      "slug": "Shepparton",
+      "name": "Shepparton District"
+    },
+    {
+      "slug": "South-Barwon",
+      "name": "South Barwon District"
+    },
+    {
+      "slug": "South-West-Coast",
+      "name": "South West Coast District"
+    },
+    {
+      "slug": "St-Albans",
+      "name": "St Albans District"
+    },
+    {
+      "slug": "Sunbury",
+      "name": "Sunbury District"
+    },
+    {
+      "slug": "Sydenham",
+      "name": "Sydenham District"
+    },
+    {
+      "slug": "Tarneit",
+      "name": "Tarneit District"
+    },
+    {
+      "slug": "Thomastown",
+      "name": "Thomastown District"
+    },
+    {
+      "slug": "Warrandyte",
+      "name": "Warrandyte District"
+    },
+    {
+      "slug": "Wendouree",
+      "name": "Wendouree District"
+    },
+    {
+      "slug": "Werribee",
+      "name": "Werribee District"
+    },
+    {
+      "slug": "Williamstown",
+      "name": "Williamstown District"
+    },
+    {
+      "slug": "Yan-Yean",
+      "name": "Yan Yean District"
+    }
+  ]
+}

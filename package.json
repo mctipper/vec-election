@@ -1,0 +1,17 @@
+{
+  "name": "vec-election",
+  "version": "0.1.0",
+  "description": "2026 Victorian Election preference-flow data and dashboards",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scripts/scrape-vec-data.ts",
+    "scrape:dev": "node scripts/scrape-vec-data.ts Albert-Park"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=26"
+  }
+}

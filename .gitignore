@@ -1,0 +1,3 @@
+# Ignore scratch data directory
+.scratch/
+EOF
