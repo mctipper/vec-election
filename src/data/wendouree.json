@@ -1,0 +1,231 @@
+{
+  "electorate": "Wendouree",
+  "scrapedAt": "2026-12-19T21:00:09.671Z",
+  "candidates": [
+    {
+      "name": "ADDISON, Juliana",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "ROBINSON, Stuart",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "BYRNE, Ruth",
+      "party": "Family First"
+    },
+    {
+      "name": "MEAGHER, Chris",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "RONAN, Gav",
+      "party": "Liberal"
+    },
+    {
+      "name": "COLLINS, Melissa",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "BURNS, Ellen",
+      "party": "The Greens"
+    }
+  ],
+  "firstPreferences": [
+    11191,
+    10808,
+    1272,
+    1490,
+    12981,
+    1112,
+    7487
+  ],
+  "totalFirstPreferences": 46341,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "COLLINS, Melissa",
+      "ballotPapers": 1112,
+      "flows": [
+        {
+          "to": "ADDISON, Juliana",
+          "votes": 100
+        },
+        {
+          "to": "ROBINSON, Stuart",
+          "votes": 90
+        },
+        {
+          "to": "BYRNE, Ruth",
+          "votes": 178
+        },
+        {
+          "to": "MEAGHER, Chris",
+          "votes": 148
+        },
+        {
+          "to": "RONAN, Gav",
+          "votes": 87
+        },
+        {
+          "to": "BURNS, Ellen",
+          "votes": 509
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "BYRNE, Ruth",
+      "ballotPapers": 1450,
+      "flows": [
+        {
+          "to": "ADDISON, Juliana",
+          "votes": 184
+        },
+        {
+          "to": "ROBINSON, Stuart",
+          "votes": 531
+        },
+        {
+          "to": "MEAGHER, Chris",
+          "votes": 192
+        },
+        {
+          "to": "RONAN, Gav",
+          "votes": 286
+        },
+        {
+          "to": "BURNS, Ellen",
+          "votes": 257
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "MEAGHER, Chris",
+      "ballotPapers": 1830,
+      "flows": [
+        {
+          "to": "ADDISON, Juliana",
+          "votes": 205
+        },
+        {
+          "to": "ROBINSON, Stuart",
+          "votes": 117
+        },
+        {
+          "to": "RONAN, Gav",
+          "votes": 135
+        },
+        {
+          "to": "BURNS, Ellen",
+          "votes": 1373
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "BURNS, Ellen",
+      "ballotPapers": 9626,
+      "flows": [
+        {
+          "to": "ADDISON, Juliana",
+          "votes": 7434
+        },
+        {
+          "to": "ROBINSON, Stuart",
+          "votes": 705
+        },
+        {
+          "to": "RONAN, Gav",
+          "votes": 1487
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "ROBINSON, Stuart",
+      "ballotPapers": 12251,
+      "flows": [
+        {
+          "to": "ADDISON, Juliana",
+          "votes": 1719
+        },
+        {
+          "to": "RONAN, Gav",
+          "votes": 10532
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        11291,
+        10898,
+        1450,
+        1638,
+        13068,
+        0,
+        7996
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        11475,
+        11429,
+        0,
+        1830,
+        13354,
+        0,
+        8253
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        11680,
+        11546,
+        0,
+        0,
+        13489,
+        0,
+        9626
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        19114,
+        12251,
+        0,
+        0,
+        14976,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    20833,
+    0,
+    0,
+    0,
+    25508,
+    0,
+    0
+  ],
+  "grandTotal": 46341,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "ADDISON, Juliana",
+      "votes": 20833
+    },
+    {
+      "candidate": "RONAN, Gav",
+      "votes": 25508
+    }
+  ]
+}

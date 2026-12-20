@@ -1,0 +1,289 @@
+{
+  "electorate": "Dandenong",
+  "scrapedAt": "2026-12-19T20:59:18.880Z",
+  "candidates": [
+    {
+      "name": "BILLINGS, William",
+      "party": "Liberal"
+    },
+    {
+      "name": "McMAHON, Jack",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "KHAN, Arshad Ali",
+      "party": "Independent"
+    },
+    {
+      "name": "HARVEY, Jacqueline",
+      "party": "Family First"
+    },
+    {
+      "name": "WILLIAMS, Gabrielle",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "FORTE, Jordan",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "D&#39;ARCY, Catherine",
+      "party": "The Greens"
+    },
+    {
+      "name": "WRIGHT, Glenda",
+      "party": "One Nation Victoria"
+    }
+  ],
+  "firstPreferences": [
+    10868,
+    1271,
+    685,
+    1260,
+    14650,
+    362,
+    6240,
+    7269
+  ],
+  "totalFirstPreferences": 42605,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "FORTE, Jordan",
+      "ballotPapers": 362,
+      "flows": [
+        {
+          "to": "BILLINGS, William",
+          "votes": 78
+        },
+        {
+          "to": "McMAHON, Jack",
+          "votes": 18
+        },
+        {
+          "to": "KHAN, Arshad Ali",
+          "votes": 14
+        },
+        {
+          "to": "HARVEY, Jacqueline",
+          "votes": 74
+        },
+        {
+          "to": "WILLIAMS, Gabrielle",
+          "votes": 65
+        },
+        {
+          "to": "D&#39;ARCY, Catherine",
+          "votes": 49
+        },
+        {
+          "to": "WRIGHT, Glenda",
+          "votes": 64
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "KHAN, Arshad Ali",
+      "ballotPapers": 699,
+      "flows": [
+        {
+          "to": "BILLINGS, William",
+          "votes": 94
+        },
+        {
+          "to": "McMAHON, Jack",
+          "votes": 114
+        },
+        {
+          "to": "HARVEY, Jacqueline",
+          "votes": 120
+        },
+        {
+          "to": "WILLIAMS, Gabrielle",
+          "votes": 203
+        },
+        {
+          "to": "D&#39;ARCY, Catherine",
+          "votes": 139
+        },
+        {
+          "to": "WRIGHT, Glenda",
+          "votes": 29
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "McMAHON, Jack",
+      "ballotPapers": 1403,
+      "flows": [
+        {
+          "to": "BILLINGS, William",
+          "votes": 179
+        },
+        {
+          "to": "HARVEY, Jacqueline",
+          "votes": 184
+        },
+        {
+          "to": "WILLIAMS, Gabrielle",
+          "votes": 168
+        },
+        {
+          "to": "D&#39;ARCY, Catherine",
+          "votes": 829
+        },
+        {
+          "to": "WRIGHT, Glenda",
+          "votes": 43
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "HARVEY, Jacqueline",
+      "ballotPapers": 1638,
+      "flows": [
+        {
+          "to": "BILLINGS, William",
+          "votes": 376
+        },
+        {
+          "to": "WILLIAMS, Gabrielle",
+          "votes": 354
+        },
+        {
+          "to": "D&#39;ARCY, Catherine",
+          "votes": 416
+        },
+        {
+          "to": "WRIGHT, Glenda",
+          "votes": 492
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "D&#39;ARCY, Catherine",
+      "ballotPapers": 7673,
+      "flows": [
+        {
+          "to": "BILLINGS, William",
+          "votes": 1376
+        },
+        {
+          "to": "WILLIAMS, Gabrielle",
+          "votes": 5599
+        },
+        {
+          "to": "WRIGHT, Glenda",
+          "votes": 698
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "WRIGHT, Glenda",
+      "ballotPapers": 8595,
+      "flows": [
+        {
+          "to": "BILLINGS, William",
+          "votes": 6961
+        },
+        {
+          "to": "WILLIAMS, Gabrielle",
+          "votes": 1634
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        10946,
+        1289,
+        699,
+        1334,
+        14715,
+        0,
+        6289,
+        7333
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        11040,
+        1403,
+        0,
+        1454,
+        14918,
+        0,
+        6428,
+        7362
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        11219,
+        0,
+        0,
+        1638,
+        15086,
+        0,
+        7257,
+        7405
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        11595,
+        0,
+        0,
+        0,
+        15440,
+        0,
+        7673,
+        7897
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        12971,
+        0,
+        0,
+        0,
+        21039,
+        0,
+        0,
+        8595
+      ]
+    }
+  ],
+  "finalTotals": [
+    19932,
+    0,
+    0,
+    0,
+    22673,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 42605,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "BILLINGS, William",
+      "votes": 19932
+    },
+    {
+      "candidate": "WILLIAMS, Gabrielle",
+      "votes": 22673
+    }
+  ]
+}

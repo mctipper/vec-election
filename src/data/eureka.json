@@ -1,0 +1,353 @@
+{
+  "electorate": "Eureka",
+  "scrapedAt": "2026-12-19T20:59:21.958Z",
+  "candidates": [
+    {
+      "name": "ZIVKOVIC, Belinda",
+      "party": "Independent"
+    },
+    {
+      "name": "McCOLL, Sam",
+      "party": "The Greens"
+    },
+    {
+      "name": "SETTLE, Michaela",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "RAVEN, Andy",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "HARKNESS, Ian Maxwell",
+      "party": "Family First"
+    },
+    {
+      "name": "MORRISON, Wendy",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "BALLINGER, Paul",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "MUIR, Emma",
+      "party": "Liberal"
+    },
+    {
+      "name": "VENDITTI-TAYLOR, Steven",
+      "party": "Independent"
+    }
+  ],
+  "firstPreferences": [
+    1259,
+    7394,
+    8419,
+    1177,
+    1027,
+    869,
+    15257,
+    13827,
+    1013
+  ],
+  "totalFirstPreferences": 50242,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "MORRISON, Wendy",
+      "ballotPapers": 869,
+      "flows": [
+        {
+          "to": "ZIVKOVIC, Belinda",
+          "votes": 61
+        },
+        {
+          "to": "McCOLL, Sam",
+          "votes": 325
+        },
+        {
+          "to": "SETTLE, Michaela",
+          "votes": 71
+        },
+        {
+          "to": "RAVEN, Andy",
+          "votes": 78
+        },
+        {
+          "to": "HARKNESS, Ian Maxwell",
+          "votes": 182
+        },
+        {
+          "to": "BALLINGER, Paul",
+          "votes": 64
+        },
+        {
+          "to": "MUIR, Emma",
+          "votes": 56
+        },
+        {
+          "to": "VENDITTI-TAYLOR, Steven",
+          "votes": 32
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "VENDITTI-TAYLOR, Steven",
+      "ballotPapers": 1045,
+      "flows": [
+        {
+          "to": "ZIVKOVIC, Belinda",
+          "votes": 244
+        },
+        {
+          "to": "McCOLL, Sam",
+          "votes": 99
+        },
+        {
+          "to": "SETTLE, Michaela",
+          "votes": 119
+        },
+        {
+          "to": "RAVEN, Andy",
+          "votes": 17
+        },
+        {
+          "to": "HARKNESS, Ian Maxwell",
+          "votes": 43
+        },
+        {
+          "to": "BALLINGER, Paul",
+          "votes": 122
+        },
+        {
+          "to": "MUIR, Emma",
+          "votes": 401
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "HARKNESS, Ian Maxwell",
+      "ballotPapers": 1252,
+      "flows": [
+        {
+          "to": "ZIVKOVIC, Belinda",
+          "votes": 150
+        },
+        {
+          "to": "McCOLL, Sam",
+          "votes": 173
+        },
+        {
+          "to": "SETTLE, Michaela",
+          "votes": 117
+        },
+        {
+          "to": "RAVEN, Andy",
+          "votes": 130
+        },
+        {
+          "to": "BALLINGER, Paul",
+          "votes": 492
+        },
+        {
+          "to": "MUIR, Emma",
+          "votes": 190
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "RAVEN, Andy",
+      "ballotPapers": 1402,
+      "flows": [
+        {
+          "to": "ZIVKOVIC, Belinda",
+          "votes": 191
+        },
+        {
+          "to": "McCOLL, Sam",
+          "votes": 972
+        },
+        {
+          "to": "SETTLE, Michaela",
+          "votes": 147
+        },
+        {
+          "to": "BALLINGER, Paul",
+          "votes": 51
+        },
+        {
+          "to": "MUIR, Emma",
+          "votes": 41
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "ZIVKOVIC, Belinda",
+      "ballotPapers": 1905,
+      "flows": [
+        {
+          "to": "McCOLL, Sam",
+          "votes": 1105
+        },
+        {
+          "to": "SETTLE, Michaela",
+          "votes": 278
+        },
+        {
+          "to": "BALLINGER, Paul",
+          "votes": 235
+        },
+        {
+          "to": "MUIR, Emma",
+          "votes": 287
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "SETTLE, Michaela",
+      "ballotPapers": 9151,
+      "flows": [
+        {
+          "to": "McCOLL, Sam",
+          "votes": 7479
+        },
+        {
+          "to": "BALLINGER, Paul",
+          "votes": 648
+        },
+        {
+          "to": "MUIR, Emma",
+          "votes": 1024
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "MUIR, Emma",
+      "ballotPapers": 15826,
+      "flows": [
+        {
+          "to": "McCOLL, Sam",
+          "votes": 3962
+        },
+        {
+          "to": "BALLINGER, Paul",
+          "votes": 11864
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1320,
+        7719,
+        8490,
+        1255,
+        1209,
+        0,
+        15321,
+        13883,
+        1045
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1564,
+        7818,
+        8609,
+        1272,
+        1252,
+        0,
+        15443,
+        14284,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        1714,
+        7991,
+        8726,
+        1402,
+        0,
+        0,
+        15935,
+        14474,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        1905,
+        8963,
+        8873,
+        0,
+        0,
+        0,
+        15986,
+        14515,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        10068,
+        9151,
+        0,
+        0,
+        0,
+        16221,
+        14802,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        17547,
+        0,
+        0,
+        0,
+        0,
+        16869,
+        15826,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    21509,
+    0,
+    0,
+    0,
+    0,
+    28733,
+    0,
+    0
+  ],
+  "grandTotal": 50242,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "McCOLL, Sam",
+      "votes": 21509
+    },
+    {
+      "candidate": "BALLINGER, Paul",
+      "votes": 28733
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "electorate": "Croydon",
+  "scrapedAt": "2026-12-19T20:59:18.063Z",
+  "candidates": [
+    {
+      "name": "FARR, Richard",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "VANDERWOLF, David",
+      "party": "Independent"
+    },
+    {
+      "name": "SCHWAB, Nathan",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "THOMAS, Nofoao",
+      "party": "Family First"
+    },
+    {
+      "name": "WOOLDRIDGE, Toby",
+      "party": "Liberal"
+    },
+    {
+      "name": "GRIMSHAW, Beth",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "BRINDLEY, Glenn",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "FERNANDO, Lini",
+      "party": "The Greens"
+    }
+  ],
+  "firstPreferences": [
+    7697,
+    2025,
+    460,
+    1223,
+    19681,
+    1464,
+    9108,
+    7494
+  ],
+  "totalFirstPreferences": 49152,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "SCHWAB, Nathan",
+      "ballotPapers": 460,
+      "flows": [
+        {
+          "to": "FARR, Richard",
+          "votes": 40
+        },
+        {
+          "to": "VANDERWOLF, David",
+          "votes": 61
+        },
+        {
+          "to": "THOMAS, Nofoao",
+          "votes": 92
+        },
+        {
+          "to": "WOOLDRIDGE, Toby",
+          "votes": 130
+        },
+        {
+          "to": "GRIMSHAW, Beth",
+          "votes": 15
+        },
+        {
+          "to": "BRINDLEY, Glenn",
+          "votes": 87
+        },
+        {
+          "to": "FERNANDO, Lini",
+          "votes": 35
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "THOMAS, Nofoao",
+      "ballotPapers": 1315,
+      "flows": [
+        {
+          "to": "FARR, Richard",
+          "votes": 83
+        },
+        {
+          "to": "VANDERWOLF, David",
+          "votes": 129
+        },
+        {
+          "to": "WOOLDRIDGE, Toby",
+          "votes": 358
+        },
+        {
+          "to": "GRIMSHAW, Beth",
+          "votes": 80
+        },
+        {
+          "to": "BRINDLEY, Glenn",
+          "votes": 516
+        },
+        {
+          "to": "FERNANDO, Lini",
+          "votes": 149
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "GRIMSHAW, Beth",
+      "ballotPapers": 1559,
+      "flows": [
+        {
+          "to": "FARR, Richard",
+          "votes": 100
+        },
+        {
+          "to": "VANDERWOLF, David",
+          "votes": 242
+        },
+        {
+          "to": "WOOLDRIDGE, Toby",
+          "votes": 71
+        },
+        {
+          "to": "BRINDLEY, Glenn",
+          "votes": 42
+        },
+        {
+          "to": "FERNANDO, Lini",
+          "votes": 1104
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "VANDERWOLF, David",
+      "ballotPapers": 2457,
+      "flows": [
+        {
+          "to": "FARR, Richard",
+          "votes": 581
+        },
+        {
+          "to": "WOOLDRIDGE, Toby",
+          "votes": 519
+        },
+        {
+          "to": "BRINDLEY, Glenn",
+          "votes": 198
+        },
+        {
+          "to": "FERNANDO, Lini",
+          "votes": 1159
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "FARR, Richard",
+      "ballotPapers": 8501,
+      "flows": [
+        {
+          "to": "WOOLDRIDGE, Toby",
+          "votes": 2228
+        },
+        {
+          "to": "BRINDLEY, Glenn",
+          "votes": 920
+        },
+        {
+          "to": "FERNANDO, Lini",
+          "votes": 5353
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "BRINDLEY, Glenn",
+      "ballotPapers": 10871,
+      "flows": [
+        {
+          "to": "WOOLDRIDGE, Toby",
+          "votes": 8653
+        },
+        {
+          "to": "FERNANDO, Lini",
+          "votes": 2218
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        7737,
+        2086,
+        0,
+        1315,
+        19811,
+        1479,
+        9195,
+        7529
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        7820,
+        2215,
+        0,
+        0,
+        20169,
+        1559,
+        9711,
+        7678
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        7920,
+        2457,
+        0,
+        0,
+        20240,
+        0,
+        9753,
+        8782
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        8501,
+        0,
+        0,
+        0,
+        20759,
+        0,
+        9951,
+        9941
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        22987,
+        0,
+        10871,
+        15294
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    31640,
+    0,
+    0,
+    17512
+  ],
+  "grandTotal": 49152,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "WOOLDRIDGE, Toby",
+      "votes": 31640
+    },
+    {
+      "candidate": "FERNANDO, Lini",
+      "votes": 17512
+    }
+  ]
+}

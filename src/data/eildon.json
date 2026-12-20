@@ -1,0 +1,289 @@
+{
+  "electorate": "Eildon",
+  "scrapedAt": "2026-12-19T20:59:19.632Z",
+  "candidates": [
+    {
+      "name": "WARD, Tom",
+      "party": "Independent"
+    },
+    {
+      "name": "MCLEISH, Cindy",
+      "party": "Liberal"
+    },
+    {
+      "name": "BARBER, Tim",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "MOSELY, Joshua",
+      "party": "Family First"
+    },
+    {
+      "name": "GULPILIL, Talia",
+      "party": "The Greens"
+    },
+    {
+      "name": "LITTLE, Dylan",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "GIBSON, Kevin",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "BOND, Chloe",
+      "party": "Animal Justice Party"
+    }
+  ],
+  "firstPreferences": [
+    2769,
+    15718,
+    14018,
+    575,
+    5920,
+    841,
+    4341,
+    1272
+  ],
+  "totalFirstPreferences": 45454,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "MOSELY, Joshua",
+      "ballotPapers": 575,
+      "flows": [
+        {
+          "to": "WARD, Tom",
+          "votes": 34
+        },
+        {
+          "to": "MCLEISH, Cindy",
+          "votes": 98
+        },
+        {
+          "to": "BARBER, Tim",
+          "votes": 276
+        },
+        {
+          "to": "GULPILIL, Talia",
+          "votes": 49
+        },
+        {
+          "to": "LITTLE, Dylan",
+          "votes": 20
+        },
+        {
+          "to": "GIBSON, Kevin",
+          "votes": 27
+        },
+        {
+          "to": "BOND, Chloe",
+          "votes": 71
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "LITTLE, Dylan",
+      "ballotPapers": 861,
+      "flows": [
+        {
+          "to": "WARD, Tom",
+          "votes": 108
+        },
+        {
+          "to": "MCLEISH, Cindy",
+          "votes": 25
+        },
+        {
+          "to": "BARBER, Tim",
+          "votes": 21
+        },
+        {
+          "to": "GULPILIL, Talia",
+          "votes": 499
+        },
+        {
+          "to": "GIBSON, Kevin",
+          "votes": 61
+        },
+        {
+          "to": "BOND, Chloe",
+          "votes": 147
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "BOND, Chloe",
+      "ballotPapers": 1490,
+      "flows": [
+        {
+          "to": "WARD, Tom",
+          "votes": 362
+        },
+        {
+          "to": "MCLEISH, Cindy",
+          "votes": 158
+        },
+        {
+          "to": "BARBER, Tim",
+          "votes": 135
+        },
+        {
+          "to": "GULPILIL, Talia",
+          "votes": 676
+        },
+        {
+          "to": "GIBSON, Kevin",
+          "votes": 159
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "WARD, Tom",
+      "ballotPapers": 3273,
+      "flows": [
+        {
+          "to": "MCLEISH, Cindy",
+          "votes": 883
+        },
+        {
+          "to": "BARBER, Tim",
+          "votes": 437
+        },
+        {
+          "to": "GULPILIL, Talia",
+          "votes": 1459
+        },
+        {
+          "to": "GIBSON, Kevin",
+          "votes": 494
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "GIBSON, Kevin",
+      "ballotPapers": 5082,
+      "flows": [
+        {
+          "to": "MCLEISH, Cindy",
+          "votes": 712
+        },
+        {
+          "to": "BARBER, Tim",
+          "votes": 278
+        },
+        {
+          "to": "GULPILIL, Talia",
+          "votes": 4092
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "GULPILIL, Talia",
+      "ballotPapers": 12695,
+      "flows": [
+        {
+          "to": "MCLEISH, Cindy",
+          "votes": 11285
+        },
+        {
+          "to": "BARBER, Tim",
+          "votes": 1410
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        2803,
+        15816,
+        14294,
+        0,
+        5969,
+        861,
+        4368,
+        1343
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        2911,
+        15841,
+        14315,
+        0,
+        6468,
+        0,
+        4429,
+        1490
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        3273,
+        15999,
+        14450,
+        0,
+        7144,
+        0,
+        4588,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        16882,
+        14887,
+        0,
+        8603,
+        0,
+        5082,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        17594,
+        15165,
+        0,
+        12695,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    28879,
+    16575,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 45454,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "MCLEISH, Cindy",
+      "votes": 28879
+    },
+    {
+      "candidate": "BARBER, Tim",
+      "votes": 16575
+    }
+  ]
+}

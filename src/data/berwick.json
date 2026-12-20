@@ -1,0 +1,353 @@
+{
+  "electorate": "Berwick",
+  "scrapedAt": "2026-12-19T20:59:08.238Z",
+  "candidates": [
+    {
+      "name": "KHAN, Rana",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "DE SILVA, Roshan",
+      "party": "The Greens"
+    },
+    {
+      "name": "DE PAOLIS, Vincenzo",
+      "party": "Family First"
+    },
+    {
+      "name": "PIASTRINO, Michael",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "BATTIN, Brad",
+      "party": "Liberal"
+    },
+    {
+      "name": "DOWLING, Scott",
+      "party": "Citizens Party"
+    },
+    {
+      "name": "JOHN, David",
+      "party": "Independent"
+    },
+    {
+      "name": "AMARASIRI GUNAWARDANA, Nalinda",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "KING, Ethelyn",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    }
+  ],
+  "firstPreferences": [
+    8728,
+    7631,
+    1149,
+    11269,
+    27656,
+    248,
+    366,
+    887,
+    471
+  ],
+  "totalFirstPreferences": 58405,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "DOWLING, Scott",
+      "ballotPapers": 248,
+      "flows": [
+        {
+          "to": "KHAN, Rana",
+          "votes": 24
+        },
+        {
+          "to": "DE SILVA, Roshan",
+          "votes": 37
+        },
+        {
+          "to": "DE PAOLIS, Vincenzo",
+          "votes": 30
+        },
+        {
+          "to": "PIASTRINO, Michael",
+          "votes": 36
+        },
+        {
+          "to": "BATTIN, Brad",
+          "votes": 49
+        },
+        {
+          "to": "JOHN, David",
+          "votes": 36
+        },
+        {
+          "to": "AMARASIRI GUNAWARDANA, Nalinda",
+          "votes": 20
+        },
+        {
+          "to": "KING, Ethelyn",
+          "votes": 16
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "JOHN, David",
+      "ballotPapers": 402,
+      "flows": [
+        {
+          "to": "KHAN, Rana",
+          "votes": 52
+        },
+        {
+          "to": "DE SILVA, Roshan",
+          "votes": 73
+        },
+        {
+          "to": "DE PAOLIS, Vincenzo",
+          "votes": 57
+        },
+        {
+          "to": "PIASTRINO, Michael",
+          "votes": 35
+        },
+        {
+          "to": "BATTIN, Brad",
+          "votes": 77
+        },
+        {
+          "to": "AMARASIRI GUNAWARDANA, Nalinda",
+          "votes": 55
+        },
+        {
+          "to": "KING, Ethelyn",
+          "votes": 53
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "KING, Ethelyn",
+      "ballotPapers": 540,
+      "flows": [
+        {
+          "to": "KHAN, Rana",
+          "votes": 33
+        },
+        {
+          "to": "DE SILVA, Roshan",
+          "votes": 54
+        },
+        {
+          "to": "DE PAOLIS, Vincenzo",
+          "votes": 199
+        },
+        {
+          "to": "PIASTRINO, Michael",
+          "votes": 67
+        },
+        {
+          "to": "BATTIN, Brad",
+          "votes": 124
+        },
+        {
+          "to": "AMARASIRI GUNAWARDANA, Nalinda",
+          "votes": 63
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "AMARASIRI GUNAWARDANA, Nalinda",
+      "ballotPapers": 1025,
+      "flows": [
+        {
+          "to": "KHAN, Rana",
+          "votes": 93
+        },
+        {
+          "to": "DE SILVA, Roshan",
+          "votes": 733
+        },
+        {
+          "to": "DE PAOLIS, Vincenzo",
+          "votes": 54
+        },
+        {
+          "to": "PIASTRINO, Michael",
+          "votes": 34
+        },
+        {
+          "to": "BATTIN, Brad",
+          "votes": 111
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "DE PAOLIS, Vincenzo",
+      "ballotPapers": 1489,
+      "flows": [
+        {
+          "to": "KHAN, Rana",
+          "votes": 171
+        },
+        {
+          "to": "DE SILVA, Roshan",
+          "votes": 343
+        },
+        {
+          "to": "PIASTRINO, Michael",
+          "votes": 631
+        },
+        {
+          "to": "BATTIN, Brad",
+          "votes": 344
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "DE SILVA, Roshan",
+      "ballotPapers": 8871,
+      "flows": [
+        {
+          "to": "KHAN, Rana",
+          "votes": 6269
+        },
+        {
+          "to": "PIASTRINO, Michael",
+          "votes": 638
+        },
+        {
+          "to": "BATTIN, Brad",
+          "votes": 1964
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "PIASTRINO, Michael",
+      "ballotPapers": 12710,
+      "flows": [
+        {
+          "to": "KHAN, Rana",
+          "votes": 1294
+        },
+        {
+          "to": "BATTIN, Brad",
+          "votes": 11416
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        8752,
+        7668,
+        1179,
+        11305,
+        27705,
+        0,
+        402,
+        907,
+        487
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        8804,
+        7741,
+        1236,
+        11340,
+        27782,
+        0,
+        0,
+        962,
+        540
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        8837,
+        7795,
+        1435,
+        11407,
+        27906,
+        0,
+        0,
+        1025,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        8930,
+        8528,
+        1489,
+        11441,
+        28017,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        9101,
+        8871,
+        0,
+        12072,
+        28361,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        15370,
+        0,
+        0,
+        12710,
+        30325,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    16664,
+    0,
+    0,
+    0,
+    41741,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 58405,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "KHAN, Rana",
+      "votes": 16664
+    },
+    {
+      "candidate": "BATTIN, Brad",
+      "votes": 41741
+    }
+  ]
+}

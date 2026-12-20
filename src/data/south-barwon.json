@@ -1,0 +1,289 @@
+{
+  "electorate": "South Barwon",
+  "scrapedAt": "2026-12-19T21:00:03.429Z",
+  "candidates": [
+    {
+      "name": "THISTLETON, Rebecca",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "NELSON, Ron",
+      "party": "Independent"
+    },
+    {
+      "name": "BARRON, Alan",
+      "party": "Family First"
+    },
+    {
+      "name": "HEDLEY, Freya",
+      "party": "Socialist Alliance"
+    },
+    {
+      "name": "GORMAN, Madilyn",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "GEARD, Josh",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "SCHERRER, Izzy",
+      "party": "The Greens"
+    },
+    {
+      "name": "PETTIT, Libby",
+      "party": "Liberal"
+    }
+  ],
+  "firstPreferences": [
+    9358,
+    2933,
+    1096,
+    418,
+    1283,
+    10618,
+    10139,
+    18475
+  ],
+  "totalFirstPreferences": 54320,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "HEDLEY, Freya",
+      "ballotPapers": 418,
+      "flows": [
+        {
+          "to": "THISTLETON, Rebecca",
+          "votes": 27
+        },
+        {
+          "to": "NELSON, Ron",
+          "votes": 17
+        },
+        {
+          "to": "BARRON, Alan",
+          "votes": 20
+        },
+        {
+          "to": "GORMAN, Madilyn",
+          "votes": 227
+        },
+        {
+          "to": "GEARD, Josh",
+          "votes": 9
+        },
+        {
+          "to": "SCHERRER, Izzy",
+          "votes": 107
+        },
+        {
+          "to": "PETTIT, Libby",
+          "votes": 11
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "BARRON, Alan",
+      "ballotPapers": 1116,
+      "flows": [
+        {
+          "to": "THISTLETON, Rebecca",
+          "votes": 102
+        },
+        {
+          "to": "NELSON, Ron",
+          "votes": 241
+        },
+        {
+          "to": "GORMAN, Madilyn",
+          "votes": 102
+        },
+        {
+          "to": "GEARD, Josh",
+          "votes": 363
+        },
+        {
+          "to": "SCHERRER, Izzy",
+          "votes": 122
+        },
+        {
+          "to": "PETTIT, Libby",
+          "votes": 186
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "GORMAN, Madilyn",
+      "ballotPapers": 1612,
+      "flows": [
+        {
+          "to": "THISTLETON, Rebecca",
+          "votes": 103
+        },
+        {
+          "to": "NELSON, Ron",
+          "votes": 114
+        },
+        {
+          "to": "GEARD, Josh",
+          "votes": 76
+        },
+        {
+          "to": "SCHERRER, Izzy",
+          "votes": 1259
+        },
+        {
+          "to": "PETTIT, Libby",
+          "votes": 60
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "NELSON, Ron",
+      "ballotPapers": 3305,
+      "flows": [
+        {
+          "to": "THISTLETON, Rebecca",
+          "votes": 673
+        },
+        {
+          "to": "GEARD, Josh",
+          "votes": 1071
+        },
+        {
+          "to": "SCHERRER, Izzy",
+          "votes": 723
+        },
+        {
+          "to": "PETTIT, Libby",
+          "votes": 838
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "THISTLETON, Rebecca",
+      "ballotPapers": 10263,
+      "flows": [
+        {
+          "to": "GEARD, Josh",
+          "votes": 979
+        },
+        {
+          "to": "SCHERRER, Izzy",
+          "votes": 7715
+        },
+        {
+          "to": "PETTIT, Libby",
+          "votes": 1569
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "GEARD, Josh",
+      "ballotPapers": 13116,
+      "flows": [
+        {
+          "to": "SCHERRER, Izzy",
+          "votes": 2824
+        },
+        {
+          "to": "PETTIT, Libby",
+          "votes": 10292
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        9385,
+        2950,
+        1116,
+        0,
+        1510,
+        10627,
+        10246,
+        18486
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        9487,
+        3191,
+        0,
+        0,
+        1612,
+        10990,
+        10368,
+        18672
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        9590,
+        3305,
+        0,
+        0,
+        0,
+        11066,
+        11627,
+        18732
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        10263,
+        0,
+        0,
+        0,
+        0,
+        12137,
+        12350,
+        19570
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        13116,
+        20065,
+        21139
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    22889,
+    31431
+  ],
+  "grandTotal": 54320,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "SCHERRER, Izzy",
+      "votes": 22889
+    },
+    {
+      "candidate": "PETTIT, Libby",
+      "votes": 31431
+    }
+  ]
+}

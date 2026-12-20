@@ -1,0 +1,353 @@
+{
+  "electorate": "Melbourne",
+  "scrapedAt": "2026-12-19T20:59:38.441Z",
+  "candidates": [
+    {
+      "name": "TUCKFIELD, Rowan",
+      "party": "Independent"
+    },
+    {
+      "name": "SANDELL, Ellen",
+      "party": "The Greens"
+    },
+    {
+      "name": "MCCATHIE, Rob",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "GRIFFITHS, Davydd",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "YUSUF, Mohamed",
+      "party": "Independent"
+    },
+    {
+      "name": "JONES, Naomi",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "CAMILLO, Rafael",
+      "party": "Liberal"
+    },
+    {
+      "name": "VAN DEN LAMB, Jordan",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "COURTIS, Phillip",
+      "party": "One Nation Victoria"
+    }
+  ],
+  "firstPreferences": [
+    518,
+    17969,
+    364,
+    7733,
+    611,
+    780,
+    10390,
+    5580,
+    3231
+  ],
+  "totalFirstPreferences": 47176,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "MCCATHIE, Rob",
+      "ballotPapers": 364,
+      "flows": [
+        {
+          "to": "TUCKFIELD, Rowan",
+          "votes": 36
+        },
+        {
+          "to": "SANDELL, Ellen",
+          "votes": 54
+        },
+        {
+          "to": "GRIFFITHS, Davydd",
+          "votes": 57
+        },
+        {
+          "to": "YUSUF, Mohamed",
+          "votes": 8
+        },
+        {
+          "to": "JONES, Naomi",
+          "votes": 21
+        },
+        {
+          "to": "CAMILLO, Rafael",
+          "votes": 112
+        },
+        {
+          "to": "VAN DEN LAMB, Jordan",
+          "votes": 13
+        },
+        {
+          "to": "COURTIS, Phillip",
+          "votes": 63
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "TUCKFIELD, Rowan",
+      "ballotPapers": 554,
+      "flows": [
+        {
+          "to": "SANDELL, Ellen",
+          "votes": 202
+        },
+        {
+          "to": "GRIFFITHS, Davydd",
+          "votes": 62
+        },
+        {
+          "to": "YUSUF, Mohamed",
+          "votes": 127
+        },
+        {
+          "to": "JONES, Naomi",
+          "votes": 50
+        },
+        {
+          "to": "CAMILLO, Rafael",
+          "votes": 57
+        },
+        {
+          "to": "VAN DEN LAMB, Jordan",
+          "votes": 30
+        },
+        {
+          "to": "COURTIS, Phillip",
+          "votes": 26
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "YUSUF, Mohamed",
+      "ballotPapers": 746,
+      "flows": [
+        {
+          "to": "SANDELL, Ellen",
+          "votes": 253
+        },
+        {
+          "to": "GRIFFITHS, Davydd",
+          "votes": 207
+        },
+        {
+          "to": "JONES, Naomi",
+          "votes": 90
+        },
+        {
+          "to": "CAMILLO, Rafael",
+          "votes": 72
+        },
+        {
+          "to": "VAN DEN LAMB, Jordan",
+          "votes": 97
+        },
+        {
+          "to": "COURTIS, Phillip",
+          "votes": 27
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "JONES, Naomi",
+      "ballotPapers": 941,
+      "flows": [
+        {
+          "to": "SANDELL, Ellen",
+          "votes": 417
+        },
+        {
+          "to": "GRIFFITHS, Davydd",
+          "votes": 106
+        },
+        {
+          "to": "CAMILLO, Rafael",
+          "votes": 145
+        },
+        {
+          "to": "VAN DEN LAMB, Jordan",
+          "votes": 221
+        },
+        {
+          "to": "COURTIS, Phillip",
+          "votes": 52
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "COURTIS, Phillip",
+      "ballotPapers": 3399,
+      "flows": [
+        {
+          "to": "SANDELL, Ellen",
+          "votes": 339
+        },
+        {
+          "to": "GRIFFITHS, Davydd",
+          "votes": 182
+        },
+        {
+          "to": "CAMILLO, Rafael",
+          "votes": 2569
+        },
+        {
+          "to": "VAN DEN LAMB, Jordan",
+          "votes": 309
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "VAN DEN LAMB, Jordan",
+      "ballotPapers": 6250,
+      "flows": [
+        {
+          "to": "SANDELL, Ellen",
+          "votes": 5419
+        },
+        {
+          "to": "GRIFFITHS, Davydd",
+          "votes": 479
+        },
+        {
+          "to": "CAMILLO, Rafael",
+          "votes": 352
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "GRIFFITHS, Davydd",
+      "ballotPapers": 8826,
+      "flows": [
+        {
+          "to": "SANDELL, Ellen",
+          "votes": 7254
+        },
+        {
+          "to": "CAMILLO, Rafael",
+          "votes": 1572
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        554,
+        18023,
+        0,
+        7790,
+        619,
+        801,
+        10502,
+        5593,
+        3294
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        0,
+        18225,
+        0,
+        7852,
+        746,
+        851,
+        10559,
+        5623,
+        3320
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        18478,
+        0,
+        8059,
+        0,
+        941,
+        10631,
+        5720,
+        3347
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        18895,
+        0,
+        8165,
+        0,
+        0,
+        10776,
+        5941,
+        3399
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        19234,
+        0,
+        8347,
+        0,
+        0,
+        13345,
+        6250,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        24653,
+        0,
+        8826,
+        0,
+        0,
+        13697,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    31907,
+    0,
+    0,
+    0,
+    0,
+    15269,
+    0,
+    0
+  ],
+  "grandTotal": 47176,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "SANDELL, Ellen",
+      "votes": 31907
+    },
+    {
+      "candidate": "CAMILLO, Rafael",
+      "votes": 15269
+    }
+  ]
+}

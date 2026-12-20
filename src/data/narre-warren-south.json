@@ -1,0 +1,289 @@
+{
+  "electorate": "Narre Warren South",
+  "scrapedAt": "2026-12-19T20:59:47.862Z",
+  "candidates": [
+    {
+      "name": "McCRACKEN, Bailey",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "CURRIE, Alan",
+      "party": "Family First"
+    },
+    {
+      "name": "HAMMOND, Trevor",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "DENKER, Lydia",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "WATSON, Scott",
+      "party": "Independent"
+    },
+    {
+      "name": "NAMBU, Jill",
+      "party": "The Greens"
+    },
+    {
+      "name": "KOOMEN, Stefan",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "PETERSON, Norliah",
+      "party": "Liberal"
+    }
+  ],
+  "firstPreferences": [
+    1219,
+    1360,
+    10726,
+    521,
+    1762,
+    6902,
+    13197,
+    12634
+  ],
+  "totalFirstPreferences": 48321,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "DENKER, Lydia",
+      "ballotPapers": 521,
+      "flows": [
+        {
+          "to": "McCRACKEN, Bailey",
+          "votes": 37
+        },
+        {
+          "to": "CURRIE, Alan",
+          "votes": 145
+        },
+        {
+          "to": "HAMMOND, Trevor",
+          "votes": 95
+        },
+        {
+          "to": "WATSON, Scott",
+          "votes": 61
+        },
+        {
+          "to": "NAMBU, Jill",
+          "votes": 71
+        },
+        {
+          "to": "KOOMEN, Stefan",
+          "votes": 33
+        },
+        {
+          "to": "PETERSON, Norliah",
+          "votes": 79
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "McCRACKEN, Bailey",
+      "ballotPapers": 1256,
+      "flows": [
+        {
+          "to": "CURRIE, Alan",
+          "votes": 383
+        },
+        {
+          "to": "HAMMOND, Trevor",
+          "votes": 90
+        },
+        {
+          "to": "WATSON, Scott",
+          "votes": 88
+        },
+        {
+          "to": "NAMBU, Jill",
+          "votes": 561
+        },
+        {
+          "to": "KOOMEN, Stefan",
+          "votes": 80
+        },
+        {
+          "to": "PETERSON, Norliah",
+          "votes": 54
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "CURRIE, Alan",
+      "ballotPapers": 1888,
+      "flows": [
+        {
+          "to": "HAMMOND, Trevor",
+          "votes": 813
+        },
+        {
+          "to": "WATSON, Scott",
+          "votes": 268
+        },
+        {
+          "to": "NAMBU, Jill",
+          "votes": 300
+        },
+        {
+          "to": "KOOMEN, Stefan",
+          "votes": 205
+        },
+        {
+          "to": "PETERSON, Norliah",
+          "votes": 302
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "WATSON, Scott",
+      "ballotPapers": 2179,
+      "flows": [
+        {
+          "to": "HAMMOND, Trevor",
+          "votes": 483
+        },
+        {
+          "to": "NAMBU, Jill",
+          "votes": 895
+        },
+        {
+          "to": "KOOMEN, Stefan",
+          "votes": 385
+        },
+        {
+          "to": "PETERSON, Norliah",
+          "votes": 416
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "NAMBU, Jill",
+      "ballotPapers": 8729,
+      "flows": [
+        {
+          "to": "HAMMOND, Trevor",
+          "votes": 740
+        },
+        {
+          "to": "KOOMEN, Stefan",
+          "votes": 6308
+        },
+        {
+          "to": "PETERSON, Norliah",
+          "votes": 1681
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "HAMMOND, Trevor",
+      "ballotPapers": 12947,
+      "flows": [
+        {
+          "to": "KOOMEN, Stefan",
+          "votes": 2815
+        },
+        {
+          "to": "PETERSON, Norliah",
+          "votes": 10132
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1256,
+        1505,
+        10821,
+        0,
+        1823,
+        6973,
+        13230,
+        12713
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        0,
+        1888,
+        10911,
+        0,
+        1911,
+        7534,
+        13310,
+        12767
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        0,
+        11724,
+        0,
+        2179,
+        7834,
+        13515,
+        13069
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        0,
+        12207,
+        0,
+        0,
+        8729,
+        13900,
+        13485
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        0,
+        12947,
+        0,
+        0,
+        0,
+        20208,
+        15166
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    23023,
+    25298
+  ],
+  "grandTotal": 48321,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "KOOMEN, Stefan",
+      "votes": 23023
+    },
+    {
+      "candidate": "PETERSON, Norliah",
+      "votes": 25298
+    }
+  ]
+}

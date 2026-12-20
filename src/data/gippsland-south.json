@@ -1,0 +1,231 @@
+{
+  "electorate": "Gippsland South",
+  "scrapedAt": "2026-12-19T20:59:27.385Z",
+  "candidates": [
+    {
+      "name": "BARRY-MACAULAY, Amy",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "McAULIFFE, Jessica",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "O&#39;BRIEN, Danny",
+      "party": "The Nationals"
+    },
+    {
+      "name": "SCHUHMANN, Phillip",
+      "party": "Independent"
+    },
+    {
+      "name": "EVANS, Zave",
+      "party": "The Greens"
+    },
+    {
+      "name": "McGENNISKEN, Lachie",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "WILKIE, Bianca",
+      "party": "One Nation Victoria"
+    }
+  ],
+  "firstPreferences": [
+    4820,
+    980,
+    17076,
+    518,
+    4683,
+    761,
+    15606
+  ],
+  "totalFirstPreferences": 44444,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "SCHUHMANN, Phillip",
+      "ballotPapers": 518,
+      "flows": [
+        {
+          "to": "BARRY-MACAULAY, Amy",
+          "votes": 55
+        },
+        {
+          "to": "McAULIFFE, Jessica",
+          "votes": 68
+        },
+        {
+          "to": "O&#39;BRIEN, Danny",
+          "votes": 128
+        },
+        {
+          "to": "EVANS, Zave",
+          "votes": 92
+        },
+        {
+          "to": "McGENNISKEN, Lachie",
+          "votes": 49
+        },
+        {
+          "to": "WILKIE, Bianca",
+          "votes": 126
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "McGENNISKEN, Lachie",
+      "ballotPapers": 810,
+      "flows": [
+        {
+          "to": "BARRY-MACAULAY, Amy",
+          "votes": 72
+        },
+        {
+          "to": "McAULIFFE, Jessica",
+          "votes": 139
+        },
+        {
+          "to": "O&#39;BRIEN, Danny",
+          "votes": 51
+        },
+        {
+          "to": "EVANS, Zave",
+          "votes": 516
+        },
+        {
+          "to": "WILKIE, Bianca",
+          "votes": 32
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "McAULIFFE, Jessica",
+      "ballotPapers": 1187,
+      "flows": [
+        {
+          "to": "BARRY-MACAULAY, Amy",
+          "votes": 206
+        },
+        {
+          "to": "O&#39;BRIEN, Danny",
+          "votes": 247
+        },
+        {
+          "to": "EVANS, Zave",
+          "votes": 532
+        },
+        {
+          "to": "WILKIE, Bianca",
+          "votes": 202
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "BARRY-MACAULAY, Amy",
+      "ballotPapers": 5153,
+      "flows": [
+        {
+          "to": "O&#39;BRIEN, Danny",
+          "votes": 1441
+        },
+        {
+          "to": "EVANS, Zave",
+          "votes": 3401
+        },
+        {
+          "to": "WILKIE, Bianca",
+          "votes": 311
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "EVANS, Zave",
+      "ballotPapers": 9224,
+      "flows": [
+        {
+          "to": "O&#39;BRIEN, Danny",
+          "votes": 8473
+        },
+        {
+          "to": "WILKIE, Bianca",
+          "votes": 751
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        4875,
+        1048,
+        17204,
+        0,
+        4775,
+        810,
+        15732
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        4947,
+        1187,
+        17255,
+        0,
+        5291,
+        0,
+        15764
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        5153,
+        0,
+        17502,
+        0,
+        5823,
+        0,
+        15966
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        0,
+        18943,
+        0,
+        9224,
+        0,
+        16277
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    27416,
+    0,
+    0,
+    0,
+    17028
+  ],
+  "grandTotal": 44444,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "O&#39;BRIEN, Danny",
+      "votes": 27416
+    },
+    {
+      "candidate": "WILKIE, Bianca",
+      "votes": 17028
+    }
+  ]
+}

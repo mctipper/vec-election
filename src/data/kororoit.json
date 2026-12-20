@@ -1,0 +1,353 @@
+{
+  "electorate": "Kororoit",
+  "scrapedAt": "2026-12-19T20:59:33.628Z",
+  "candidates": [
+    {
+      "name": "SOUTHERN, Donna",
+      "party": "The West Party"
+    },
+    {
+      "name": "PATTERSON, Nick",
+      "party": "Family First"
+    },
+    {
+      "name": "MCDONALD, Joyce",
+      "party": "The Greens"
+    },
+    {
+      "name": "PIDI, Divya",
+      "party": "The Republican"
+    },
+    {
+      "name": "HASSAN, Rayan",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "CHAKOMA, Jack",
+      "party": "Liberal"
+    },
+    {
+      "name": "GRIGOROVITCH, Luba",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "MELNIKOV, Seva",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "KANDPAL, Vasundhara",
+      "party": "Animal Justice Party"
+    }
+  ],
+  "firstPreferences": [
+    1387,
+    1878,
+    5431,
+    465,
+    2606,
+    13908,
+    13269,
+    10790,
+    950
+  ],
+  "totalFirstPreferences": 50684,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "PIDI, Divya",
+      "ballotPapers": 465,
+      "flows": [
+        {
+          "to": "SOUTHERN, Donna",
+          "votes": 50
+        },
+        {
+          "to": "PATTERSON, Nick",
+          "votes": 58
+        },
+        {
+          "to": "MCDONALD, Joyce",
+          "votes": 64
+        },
+        {
+          "to": "HASSAN, Rayan",
+          "votes": 60
+        },
+        {
+          "to": "CHAKOMA, Jack",
+          "votes": 63
+        },
+        {
+          "to": "GRIGOROVITCH, Luba",
+          "votes": 43
+        },
+        {
+          "to": "MELNIKOV, Seva",
+          "votes": 19
+        },
+        {
+          "to": "KANDPAL, Vasundhara",
+          "votes": 108
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "KANDPAL, Vasundhara",
+      "ballotPapers": 1058,
+      "flows": [
+        {
+          "to": "SOUTHERN, Donna",
+          "votes": 175
+        },
+        {
+          "to": "PATTERSON, Nick",
+          "votes": 160
+        },
+        {
+          "to": "MCDONALD, Joyce",
+          "votes": 246
+        },
+        {
+          "to": "HASSAN, Rayan",
+          "votes": 85
+        },
+        {
+          "to": "CHAKOMA, Jack",
+          "votes": 109
+        },
+        {
+          "to": "GRIGOROVITCH, Luba",
+          "votes": 127
+        },
+        {
+          "to": "MELNIKOV, Seva",
+          "votes": 156
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "SOUTHERN, Donna",
+      "ballotPapers": 1612,
+      "flows": [
+        {
+          "to": "PATTERSON, Nick",
+          "votes": 744
+        },
+        {
+          "to": "MCDONALD, Joyce",
+          "votes": 289
+        },
+        {
+          "to": "HASSAN, Rayan",
+          "votes": 105
+        },
+        {
+          "to": "CHAKOMA, Jack",
+          "votes": 195
+        },
+        {
+          "to": "GRIGOROVITCH, Luba",
+          "votes": 178
+        },
+        {
+          "to": "MELNIKOV, Seva",
+          "votes": 101
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "PATTERSON, Nick",
+      "ballotPapers": 2840,
+      "flows": [
+        {
+          "to": "MCDONALD, Joyce",
+          "votes": 1211
+        },
+        {
+          "to": "HASSAN, Rayan",
+          "votes": 321
+        },
+        {
+          "to": "CHAKOMA, Jack",
+          "votes": 396
+        },
+        {
+          "to": "GRIGOROVITCH, Luba",
+          "votes": 339
+        },
+        {
+          "to": "MELNIKOV, Seva",
+          "votes": 573
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "HASSAN, Rayan",
+      "ballotPapers": 3177,
+      "flows": [
+        {
+          "to": "MCDONALD, Joyce",
+          "votes": 2043
+        },
+        {
+          "to": "CHAKOMA, Jack",
+          "votes": 392
+        },
+        {
+          "to": "GRIGOROVITCH, Luba",
+          "votes": 567
+        },
+        {
+          "to": "MELNIKOV, Seva",
+          "votes": 175
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "MCDONALD, Joyce",
+      "ballotPapers": 9284,
+      "flows": [
+        {
+          "to": "CHAKOMA, Jack",
+          "votes": 2806
+        },
+        {
+          "to": "GRIGOROVITCH, Luba",
+          "votes": 5731
+        },
+        {
+          "to": "MELNIKOV, Seva",
+          "votes": 747
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "MELNIKOV, Seva",
+      "ballotPapers": 12561,
+      "flows": [
+        {
+          "to": "CHAKOMA, Jack",
+          "votes": 10471
+        },
+        {
+          "to": "GRIGOROVITCH, Luba",
+          "votes": 2090
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1437,
+        1936,
+        5495,
+        0,
+        2666,
+        13971,
+        13312,
+        10809,
+        1058
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1612,
+        2096,
+        5741,
+        0,
+        2751,
+        14080,
+        13439,
+        10965,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        2840,
+        6030,
+        0,
+        2856,
+        14275,
+        13617,
+        11066,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        0,
+        7241,
+        0,
+        3177,
+        14671,
+        13956,
+        11639,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        0,
+        9284,
+        0,
+        0,
+        15063,
+        14523,
+        11814,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        17869,
+        20254,
+        12561,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    28340,
+    22344,
+    0,
+    0
+  ],
+  "grandTotal": 50684,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "CHAKOMA, Jack",
+      "votes": 28340
+    },
+    {
+      "candidate": "GRIGOROVITCH, Luba",
+      "votes": 22344
+    }
+  ]
+}

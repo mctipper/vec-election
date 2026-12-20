@@ -1,0 +1,289 @@
+{
+  "electorate": "Mulgrave",
+  "scrapedAt": "2026-12-19T20:59:44.685Z",
+  "candidates": [
+    {
+      "name": "REBBECHI, Cody",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "SCHOFIELD, Paul J",
+      "party": "The Greens"
+    },
+    {
+      "name": "TRAN, Charles",
+      "party": "Liberal"
+    },
+    {
+      "name": "FOSTER, Eden",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "THEODOSSOPOULOU, Fotini",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "DOBRZYNSKI, Stewart",
+      "party": "Family First"
+    },
+    {
+      "name": "COOK, Ian",
+      "party": "Independent"
+    },
+    {
+      "name": "BUCHANAN, Connor",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    5967,
+    4534,
+    13754,
+    11376,
+    463,
+    690,
+    2815,
+    981
+  ],
+  "totalFirstPreferences": 40580,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "THEODOSSOPOULOU, Fotini",
+      "ballotPapers": 463,
+      "flows": [
+        {
+          "to": "REBBECHI, Cody",
+          "votes": 64
+        },
+        {
+          "to": "SCHOFIELD, Paul J",
+          "votes": 47
+        },
+        {
+          "to": "TRAN, Charles",
+          "votes": 97
+        },
+        {
+          "to": "FOSTER, Eden",
+          "votes": 55
+        },
+        {
+          "to": "DOBRZYNSKI, Stewart",
+          "votes": 86
+        },
+        {
+          "to": "COOK, Ian",
+          "votes": 98
+        },
+        {
+          "to": "BUCHANAN, Connor",
+          "votes": 16
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "DOBRZYNSKI, Stewart",
+      "ballotPapers": 776,
+      "flows": [
+        {
+          "to": "REBBECHI, Cody",
+          "votes": 247
+        },
+        {
+          "to": "SCHOFIELD, Paul J",
+          "votes": 82
+        },
+        {
+          "to": "TRAN, Charles",
+          "votes": 132
+        },
+        {
+          "to": "FOSTER, Eden",
+          "votes": 86
+        },
+        {
+          "to": "COOK, Ian",
+          "votes": 170
+        },
+        {
+          "to": "BUCHANAN, Connor",
+          "votes": 59
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "BUCHANAN, Connor",
+      "ballotPapers": 1056,
+      "flows": [
+        {
+          "to": "REBBECHI, Cody",
+          "votes": 41
+        },
+        {
+          "to": "SCHOFIELD, Paul J",
+          "votes": 702
+        },
+        {
+          "to": "TRAN, Charles",
+          "votes": 46
+        },
+        {
+          "to": "FOSTER, Eden",
+          "votes": 128
+        },
+        {
+          "to": "COOK, Ian",
+          "votes": 139
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "COOK, Ian",
+      "ballotPapers": 3222,
+      "flows": [
+        {
+          "to": "REBBECHI, Cody",
+          "votes": 720
+        },
+        {
+          "to": "SCHOFIELD, Paul J",
+          "votes": 476
+        },
+        {
+          "to": "TRAN, Charles",
+          "votes": 1462
+        },
+        {
+          "to": "FOSTER, Eden",
+          "votes": 564
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "SCHOFIELD, Paul J",
+      "ballotPapers": 5841,
+      "flows": [
+        {
+          "to": "REBBECHI, Cody",
+          "votes": 403
+        },
+        {
+          "to": "TRAN, Charles",
+          "votes": 1155
+        },
+        {
+          "to": "FOSTER, Eden",
+          "votes": 4283
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "REBBECHI, Cody",
+      "ballotPapers": 7442,
+      "flows": [
+        {
+          "to": "TRAN, Charles",
+          "votes": 6379
+        },
+        {
+          "to": "FOSTER, Eden",
+          "votes": 1063
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        6031,
+        4581,
+        13851,
+        11431,
+        0,
+        776,
+        2913,
+        997
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        6278,
+        4663,
+        13983,
+        11517,
+        0,
+        0,
+        3083,
+        1056
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        6319,
+        5365,
+        14029,
+        11645,
+        0,
+        0,
+        3222,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        7039,
+        5841,
+        15491,
+        12209,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        7442,
+        0,
+        16646,
+        16492,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    23025,
+    17555,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 40580,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "TRAN, Charles",
+      "votes": 23025
+    },
+    {
+      "candidate": "FOSTER, Eden",
+      "votes": 17555
+    }
+  ]
+}

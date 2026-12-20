@@ -1,0 +1,661 @@
+{
+  "electorate": "Prahran",
+  "scrapedAt": "2026-12-19T20:59:56.263Z",
+  "candidates": [
+    {
+      "name": "FINNIGAN, Tosh-Jake",
+      "party": "Independent"
+    },
+    {
+      "name": "O&#39;NEILL, G. Daniel",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "LEETON WATTS, George",
+      "party": "Independent"
+    },
+    {
+      "name": "WESTAWAY, Rachel",
+      "party": "Liberal"
+    },
+    {
+      "name": "MENADUE, Alan",
+      "party": "Independent"
+    },
+    {
+      "name": "WONG, Nicholas",
+      "party": "Climate Action Now"
+    },
+    {
+      "name": "JONES, Daniel",
+      "party": "Free Palestine"
+    },
+    {
+      "name": "DICKS, Max",
+      "party": "Independent"
+    },
+    {
+      "name": "DOUEIHI, Clayton",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "JONAS, Morgan",
+      "party": "Safety Victoria – Violent Crime Prevention"
+    },
+    {
+      "name": "VIRSU, Shaun",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "HOPPER, Meghan",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "DI CAMILLO, Angelica",
+      "party": "The Greens"
+    }
+  ],
+  "firstPreferences": [
+    219,
+    662,
+    299,
+    16289,
+    99,
+    126,
+    153,
+    262,
+    1862,
+    283,
+    2917,
+    5141,
+    12448
+  ],
+  "totalFirstPreferences": 40760,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "MENADUE, Alan",
+      "ballotPapers": 99,
+      "flows": [
+        {
+          "to": "FINNIGAN, Tosh-Jake",
+          "votes": 10
+        },
+        {
+          "to": "O&#39;NEILL, G. Daniel",
+          "votes": 6
+        },
+        {
+          "to": "LEETON WATTS, George",
+          "votes": 13
+        },
+        {
+          "to": "WESTAWAY, Rachel",
+          "votes": 27
+        },
+        {
+          "to": "WONG, Nicholas",
+          "votes": 4
+        },
+        {
+          "to": "JONES, Daniel",
+          "votes": 1
+        },
+        {
+          "to": "DICKS, Max",
+          "votes": 14
+        },
+        {
+          "to": "DOUEIHI, Clayton",
+          "votes": 1
+        },
+        {
+          "to": "JONAS, Morgan",
+          "votes": 5
+        },
+        {
+          "to": "VIRSU, Shaun",
+          "votes": 3
+        },
+        {
+          "to": "HOPPER, Meghan",
+          "votes": 4
+        },
+        {
+          "to": "DI CAMILLO, Angelica",
+          "votes": 11
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "WONG, Nicholas",
+      "ballotPapers": 130,
+      "flows": [
+        {
+          "to": "FINNIGAN, Tosh-Jake",
+          "votes": 3
+        },
+        {
+          "to": "O&#39;NEILL, G. Daniel",
+          "votes": 25
+        },
+        {
+          "to": "WESTAWAY, Rachel",
+          "votes": 13
+        },
+        {
+          "to": "JONES, Daniel",
+          "votes": 17
+        },
+        {
+          "to": "DICKS, Max",
+          "votes": 7
+        },
+        {
+          "to": "DOUEIHI, Clayton",
+          "votes": 7
+        },
+        {
+          "to": "JONAS, Morgan",
+          "votes": 12
+        },
+        {
+          "to": "VIRSU, Shaun",
+          "votes": 2
+        },
+        {
+          "to": "HOPPER, Meghan",
+          "votes": 10
+        },
+        {
+          "to": "DI CAMILLO, Angelica",
+          "votes": 34
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "JONES, Daniel",
+      "ballotPapers": 171,
+      "flows": [
+        {
+          "to": "FINNIGAN, Tosh-Jake",
+          "votes": 8
+        },
+        {
+          "to": "O&#39;NEILL, G. Daniel",
+          "votes": 23
+        },
+        {
+          "to": "LEETON WATTS, George",
+          "votes": 4
+        },
+        {
+          "to": "WESTAWAY, Rachel",
+          "votes": 21
+        },
+        {
+          "to": "DICKS, Max",
+          "votes": 14
+        },
+        {
+          "to": "DOUEIHI, Clayton",
+          "votes": 16
+        },
+        {
+          "to": "JONAS, Morgan",
+          "votes": 19
+        },
+        {
+          "to": "VIRSU, Shaun",
+          "votes": 12
+        },
+        {
+          "to": "HOPPER, Meghan",
+          "votes": 17
+        },
+        {
+          "to": "DI CAMILLO, Angelica",
+          "votes": 37
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "FINNIGAN, Tosh-Jake",
+      "ballotPapers": 240,
+      "flows": [
+        {
+          "to": "O&#39;NEILL, G. Daniel",
+          "votes": 131
+        },
+        {
+          "to": "LEETON WATTS, George",
+          "votes": 52
+        },
+        {
+          "to": "WESTAWAY, Rachel",
+          "votes": 14
+        },
+        {
+          "to": "DICKS, Max",
+          "votes": 15
+        },
+        {
+          "to": "DOUEIHI, Clayton",
+          "votes": 8
+        },
+        {
+          "to": "JONAS, Morgan",
+          "votes": 5
+        },
+        {
+          "to": "HOPPER, Meghan",
+          "votes": 3
+        },
+        {
+          "to": "DI CAMILLO, Angelica",
+          "votes": 12
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "DICKS, Max",
+      "ballotPapers": 312,
+      "flows": [
+        {
+          "to": "O&#39;NEILL, G. Daniel",
+          "votes": 33
+        },
+        {
+          "to": "LEETON WATTS, George",
+          "votes": 80
+        },
+        {
+          "to": "WESTAWAY, Rachel",
+          "votes": 38
+        },
+        {
+          "to": "DOUEIHI, Clayton",
+          "votes": 27
+        },
+        {
+          "to": "JONAS, Morgan",
+          "votes": 16
+        },
+        {
+          "to": "VIRSU, Shaun",
+          "votes": 14
+        },
+        {
+          "to": "HOPPER, Meghan",
+          "votes": 37
+        },
+        {
+          "to": "DI CAMILLO, Angelica",
+          "votes": 67
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "JONAS, Morgan",
+      "ballotPapers": 340,
+      "flows": [
+        {
+          "to": "O&#39;NEILL, G. Daniel",
+          "votes": 51
+        },
+        {
+          "to": "LEETON WATTS, George",
+          "votes": 22
+        },
+        {
+          "to": "WESTAWAY, Rachel",
+          "votes": 49
+        },
+        {
+          "to": "DOUEIHI, Clayton",
+          "votes": 16
+        },
+        {
+          "to": "VIRSU, Shaun",
+          "votes": 127
+        },
+        {
+          "to": "HOPPER, Meghan",
+          "votes": 37
+        },
+        {
+          "to": "DI CAMILLO, Angelica",
+          "votes": 38
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "LEETON WATTS, George",
+      "ballotPapers": 470,
+      "flows": [
+        {
+          "to": "O&#39;NEILL, G. Daniel",
+          "votes": 76
+        },
+        {
+          "to": "WESTAWAY, Rachel",
+          "votes": 94
+        },
+        {
+          "to": "DOUEIHI, Clayton",
+          "votes": 92
+        },
+        {
+          "to": "VIRSU, Shaun",
+          "votes": 24
+        },
+        {
+          "to": "HOPPER, Meghan",
+          "votes": 46
+        },
+        {
+          "to": "DI CAMILLO, Angelica",
+          "votes": 138
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "O&#39;NEILL, G. Daniel",
+      "ballotPapers": 1007,
+      "flows": [
+        {
+          "to": "WESTAWAY, Rachel",
+          "votes": 274
+        },
+        {
+          "to": "DOUEIHI, Clayton",
+          "votes": 194
+        },
+        {
+          "to": "VIRSU, Shaun",
+          "votes": 42
+        },
+        {
+          "to": "HOPPER, Meghan",
+          "votes": 109
+        },
+        {
+          "to": "DI CAMILLO, Angelica",
+          "votes": 388
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "excluded": "DOUEIHI, Clayton",
+      "ballotPapers": 2223,
+      "flows": [
+        {
+          "to": "WESTAWAY, Rachel",
+          "votes": 108
+        },
+        {
+          "to": "VIRSU, Shaun",
+          "votes": 53
+        },
+        {
+          "to": "HOPPER, Meghan",
+          "votes": 146
+        },
+        {
+          "to": "DI CAMILLO, Angelica",
+          "votes": 1916
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "excluded": "VIRSU, Shaun",
+      "ballotPapers": 3194,
+      "flows": [
+        {
+          "to": "WESTAWAY, Rachel",
+          "votes": 2679
+        },
+        {
+          "to": "HOPPER, Meghan",
+          "votes": 183
+        },
+        {
+          "to": "DI CAMILLO, Angelica",
+          "votes": 332
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "excluded": "HOPPER, Meghan",
+      "ballotPapers": 5733,
+      "flows": [
+        {
+          "to": "WESTAWAY, Rachel",
+          "votes": 1133
+        },
+        {
+          "to": "DI CAMILLO, Angelica",
+          "votes": 4600
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        229,
+        668,
+        312,
+        16316,
+        0,
+        130,
+        154,
+        276,
+        1863,
+        288,
+        2920,
+        5145,
+        12459
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        232,
+        693,
+        312,
+        16329,
+        0,
+        0,
+        171,
+        283,
+        1870,
+        300,
+        2922,
+        5155,
+        12493
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        240,
+        716,
+        316,
+        16350,
+        0,
+        0,
+        0,
+        297,
+        1886,
+        319,
+        2934,
+        5172,
+        12530
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        847,
+        368,
+        16364,
+        0,
+        0,
+        0,
+        312,
+        1894,
+        324,
+        2934,
+        5175,
+        12542
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        880,
+        448,
+        16402,
+        0,
+        0,
+        0,
+        0,
+        1921,
+        340,
+        2948,
+        5212,
+        12609
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        931,
+        470,
+        16451,
+        0,
+        0,
+        0,
+        0,
+        1937,
+        0,
+        3075,
+        5249,
+        12647
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        1007,
+        0,
+        16545,
+        0,
+        0,
+        0,
+        0,
+        2029,
+        0,
+        3099,
+        5295,
+        12785
+      ]
+    },
+    {
+      "afterRound": 8,
+      "totals": [
+        0,
+        0,
+        0,
+        16819,
+        0,
+        0,
+        0,
+        0,
+        2223,
+        0,
+        3141,
+        5404,
+        13173
+      ]
+    },
+    {
+      "afterRound": 9,
+      "totals": [
+        0,
+        0,
+        0,
+        16927,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3194,
+        5550,
+        15089
+      ]
+    },
+    {
+      "afterRound": 10,
+      "totals": [
+        0,
+        0,
+        0,
+        19606,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5733,
+        15421
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    20739,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    20021
+  ],
+  "grandTotal": 40760,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "WESTAWAY, Rachel",
+      "votes": 20739
+    },
+    {
+      "candidate": "DI CAMILLO, Angelica",
+      "votes": 20021
+    }
+  ]
+}

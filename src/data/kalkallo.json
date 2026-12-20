@@ -1,0 +1,289 @@
+{
+  "electorate": "Kalkallo",
+  "scrapedAt": "2026-12-19T20:59:32.100Z",
+  "candidates": [
+    {
+      "name": "SPENCE, Ros",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "DADISHO, Eddie",
+      "party": "Liberal"
+    },
+    {
+      "name": "DOBSON, Jeanette",
+      "party": "Family First"
+    },
+    {
+      "name": "LYNCH, Matthew",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "STEANS, Troy",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "TIWARI, Payal",
+      "party": "The Greens"
+    },
+    {
+      "name": "ISLAM, Rebeca",
+      "party": "Independent"
+    },
+    {
+      "name": "MILLETT, Courtney",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    12179,
+    18602,
+    1530,
+    792,
+    14051,
+    6079,
+    1579,
+    2476
+  ],
+  "totalFirstPreferences": 57288,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "LYNCH, Matthew",
+      "ballotPapers": 792,
+      "flows": [
+        {
+          "to": "SPENCE, Ros",
+          "votes": 87
+        },
+        {
+          "to": "DADISHO, Eddie",
+          "votes": 86
+        },
+        {
+          "to": "DOBSON, Jeanette",
+          "votes": 211
+        },
+        {
+          "to": "STEANS, Troy",
+          "votes": 114
+        },
+        {
+          "to": "TIWARI, Payal",
+          "votes": 180
+        },
+        {
+          "to": "ISLAM, Rebeca",
+          "votes": 23
+        },
+        {
+          "to": "MILLETT, Courtney",
+          "votes": 91
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "ISLAM, Rebeca",
+      "ballotPapers": 1602,
+      "flows": [
+        {
+          "to": "SPENCE, Ros",
+          "votes": 182
+        },
+        {
+          "to": "DADISHO, Eddie",
+          "votes": 112
+        },
+        {
+          "to": "DOBSON, Jeanette",
+          "votes": 123
+        },
+        {
+          "to": "STEANS, Troy",
+          "votes": 44
+        },
+        {
+          "to": "TIWARI, Payal",
+          "votes": 892
+        },
+        {
+          "to": "MILLETT, Courtney",
+          "votes": 249
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "DOBSON, Jeanette",
+      "ballotPapers": 1864,
+      "flows": [
+        {
+          "to": "SPENCE, Ros",
+          "votes": 311
+        },
+        {
+          "to": "DADISHO, Eddie",
+          "votes": 448
+        },
+        {
+          "to": "STEANS, Troy",
+          "votes": 563
+        },
+        {
+          "to": "TIWARI, Payal",
+          "votes": 341
+        },
+        {
+          "to": "MILLETT, Courtney",
+          "votes": 201
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "MILLETT, Courtney",
+      "ballotPapers": 3017,
+      "flows": [
+        {
+          "to": "SPENCE, Ros",
+          "votes": 507
+        },
+        {
+          "to": "DADISHO, Eddie",
+          "votes": 306
+        },
+        {
+          "to": "STEANS, Troy",
+          "votes": 221
+        },
+        {
+          "to": "TIWARI, Payal",
+          "votes": 1983
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "TIWARI, Payal",
+      "ballotPapers": 9475,
+      "flows": [
+        {
+          "to": "SPENCE, Ros",
+          "votes": 6329
+        },
+        {
+          "to": "DADISHO, Eddie",
+          "votes": 2100
+        },
+        {
+          "to": "STEANS, Troy",
+          "votes": 1046
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "STEANS, Troy",
+      "ballotPapers": 16039,
+      "flows": [
+        {
+          "to": "SPENCE, Ros",
+          "votes": 2477
+        },
+        {
+          "to": "DADISHO, Eddie",
+          "votes": 13562
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        12266,
+        18688,
+        1741,
+        0,
+        14165,
+        6259,
+        1602,
+        2567
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        12448,
+        18800,
+        1864,
+        0,
+        14209,
+        7151,
+        0,
+        2816
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        12759,
+        19248,
+        0,
+        0,
+        14772,
+        7492,
+        0,
+        3017
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        13266,
+        19554,
+        0,
+        0,
+        14993,
+        9475,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        19595,
+        21654,
+        0,
+        0,
+        16039,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    22072,
+    35216,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 57288,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "SPENCE, Ros",
+      "votes": 22072
+    },
+    {
+      "candidate": "DADISHO, Eddie",
+      "votes": 35216
+    }
+  ]
+}

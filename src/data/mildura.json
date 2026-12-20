@@ -1,0 +1,231 @@
+{
+  "electorate": "Mildura",
+  "scrapedAt": "2026-12-19T20:59:40.181Z",
+  "candidates": [
+    {
+      "name": "NTAHOMVUKIYE, Joselyne",
+      "party": "Family First"
+    },
+    {
+      "name": "COOPER, Guy",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "NAYEF, Renee",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "BENHAM, Jade",
+      "party": "The Nationals"
+    },
+    {
+      "name": "FRIES, Vanessa",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "ZIGOURAS, Stella",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "CLEMENTS, Katie",
+      "party": "The Greens"
+    }
+  ],
+  "firstPreferences": [
+    804,
+    15658,
+    407,
+    17315,
+    526,
+    2483,
+    3015
+  ],
+  "totalFirstPreferences": 40208,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "NAYEF, Renee",
+      "ballotPapers": 407,
+      "flows": [
+        {
+          "to": "NTAHOMVUKIYE, Joselyne",
+          "votes": 34
+        },
+        {
+          "to": "COOPER, Guy",
+          "votes": 28
+        },
+        {
+          "to": "BENHAM, Jade",
+          "votes": 36
+        },
+        {
+          "to": "FRIES, Vanessa",
+          "votes": 64
+        },
+        {
+          "to": "ZIGOURAS, Stella",
+          "votes": 27
+        },
+        {
+          "to": "CLEMENTS, Katie",
+          "votes": 218
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "FRIES, Vanessa",
+      "ballotPapers": 590,
+      "flows": [
+        {
+          "to": "NTAHOMVUKIYE, Joselyne",
+          "votes": 132
+        },
+        {
+          "to": "COOPER, Guy",
+          "votes": 71
+        },
+        {
+          "to": "BENHAM, Jade",
+          "votes": 85
+        },
+        {
+          "to": "ZIGOURAS, Stella",
+          "votes": 73
+        },
+        {
+          "to": "CLEMENTS, Katie",
+          "votes": 229
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "NTAHOMVUKIYE, Joselyne",
+      "ballotPapers": 970,
+      "flows": [
+        {
+          "to": "COOPER, Guy",
+          "votes": 468
+        },
+        {
+          "to": "BENHAM, Jade",
+          "votes": 214
+        },
+        {
+          "to": "ZIGOURAS, Stella",
+          "votes": 99
+        },
+        {
+          "to": "CLEMENTS, Katie",
+          "votes": 189
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "ZIGOURAS, Stella",
+      "ballotPapers": 2682,
+      "flows": [
+        {
+          "to": "COOPER, Guy",
+          "votes": 287
+        },
+        {
+          "to": "BENHAM, Jade",
+          "votes": 600
+        },
+        {
+          "to": "CLEMENTS, Katie",
+          "votes": 1795
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "CLEMENTS, Katie",
+      "ballotPapers": 5446,
+      "flows": [
+        {
+          "to": "COOPER, Guy",
+          "votes": 778
+        },
+        {
+          "to": "BENHAM, Jade",
+          "votes": 4668
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        838,
+        15686,
+        0,
+        17351,
+        590,
+        2510,
+        3233
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        970,
+        15757,
+        0,
+        17436,
+        0,
+        2583,
+        3462
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        16225,
+        0,
+        17650,
+        0,
+        2682,
+        3651
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        16512,
+        0,
+        18250,
+        0,
+        0,
+        5446
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    17290,
+    0,
+    22918,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 40208,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "COOPER, Guy",
+      "votes": 17290
+    },
+    {
+      "candidate": "BENHAM, Jade",
+      "votes": 22918
+    }
+  ]
+}

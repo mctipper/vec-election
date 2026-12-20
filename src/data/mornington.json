@@ -1,0 +1,231 @@
+{
+  "electorate": "Mornington",
+  "scrapedAt": "2026-12-19T20:59:43.256Z",
+  "candidates": [
+    {
+      "name": "BROWNLIE, Gene",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "MACDONALD, Kerry",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "CREWTHER, Chris",
+      "party": "Liberal"
+    },
+    {
+      "name": "BEARDS, Ashli",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "TITCHER, Kai",
+      "party": "The Greens"
+    },
+    {
+      "name": "GOFFIN, Melissa",
+      "party": "Independent"
+    },
+    {
+      "name": "MAHER, Adrian",
+      "party": "Independent"
+    }
+  ],
+  "firstPreferences": [
+    776,
+    4574,
+    22776,
+    7024,
+    4708,
+    3163,
+    931
+  ],
+  "totalFirstPreferences": 43952,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "BROWNLIE, Gene",
+      "ballotPapers": 776,
+      "flows": [
+        {
+          "to": "MACDONALD, Kerry",
+          "votes": 129
+        },
+        {
+          "to": "CREWTHER, Chris",
+          "votes": 32
+        },
+        {
+          "to": "BEARDS, Ashli",
+          "votes": 11
+        },
+        {
+          "to": "TITCHER, Kai",
+          "votes": 497
+        },
+        {
+          "to": "GOFFIN, Melissa",
+          "votes": 84
+        },
+        {
+          "to": "MAHER, Adrian",
+          "votes": 23
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "MAHER, Adrian",
+      "ballotPapers": 954,
+      "flows": [
+        {
+          "to": "MACDONALD, Kerry",
+          "votes": 85
+        },
+        {
+          "to": "CREWTHER, Chris",
+          "votes": 166
+        },
+        {
+          "to": "BEARDS, Ashli",
+          "votes": 46
+        },
+        {
+          "to": "TITCHER, Kai",
+          "votes": 163
+        },
+        {
+          "to": "GOFFIN, Melissa",
+          "votes": 494
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "GOFFIN, Melissa",
+      "ballotPapers": 3741,
+      "flows": [
+        {
+          "to": "MACDONALD, Kerry",
+          "votes": 927
+        },
+        {
+          "to": "CREWTHER, Chris",
+          "votes": 841
+        },
+        {
+          "to": "BEARDS, Ashli",
+          "votes": 198
+        },
+        {
+          "to": "TITCHER, Kai",
+          "votes": 1775
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "MACDONALD, Kerry",
+      "ballotPapers": 5715,
+      "flows": [
+        {
+          "to": "CREWTHER, Chris",
+          "votes": 1031
+        },
+        {
+          "to": "BEARDS, Ashli",
+          "votes": 225
+        },
+        {
+          "to": "TITCHER, Kai",
+          "votes": 4459
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "BEARDS, Ashli",
+      "ballotPapers": 7504,
+      "flows": [
+        {
+          "to": "CREWTHER, Chris",
+          "votes": 6549
+        },
+        {
+          "to": "TITCHER, Kai",
+          "votes": 955
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        0,
+        4703,
+        22808,
+        7035,
+        5205,
+        3247,
+        954
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        0,
+        4788,
+        22974,
+        7081,
+        5368,
+        3741,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        5715,
+        23815,
+        7279,
+        7143,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        0,
+        24846,
+        7504,
+        11602,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    31395,
+    0,
+    12557,
+    0,
+    0
+  ],
+  "grandTotal": 43952,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "CREWTHER, Chris",
+      "votes": 31395
+    },
+    {
+      "candidate": "TITCHER, Kai",
+      "votes": 12557
+    }
+  ]
+}

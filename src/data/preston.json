@@ -1,0 +1,499 @@
+{
+  "electorate": "Preston",
+  "scrapedAt": "2026-12-19T20:59:57.484Z",
+  "candidates": [
+    {
+      "name": "DATE, Tim",
+      "party": "I&#39;m Voting to Avoid the Fine"
+    },
+    {
+      "name": "CHIN, Zheng",
+      "party": "Independent"
+    },
+    {
+      "name": "AL KATRANJI, Hamza",
+      "party": "Liberal"
+    },
+    {
+      "name": "VALENCIA, Julio",
+      "party": "Family First"
+    },
+    {
+      "name": "FOWLES, William",
+      "party": "Independent"
+    },
+    {
+      "name": "SANGARYA, Loki",
+      "party": "The Greens"
+    },
+    {
+      "name": "ASHMORE, Serena",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "BRYANT, Mark",
+      "party": "Free Palestine"
+    },
+    {
+      "name": "GUARDIANI, Franco",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "DOWER, Simon",
+      "party": "Climate Action Now"
+    },
+    {
+      "name": "LAMBERT, Nathan",
+      "party": "Australian Labor Party"
+    }
+  ],
+  "firstPreferences": [
+    730,
+    2228,
+    8833,
+    618,
+    122,
+    9050,
+    6098,
+    271,
+    5780,
+    156,
+    9960
+  ],
+  "totalFirstPreferences": 43846,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "FOWLES, William",
+      "ballotPapers": 122,
+      "flows": [
+        {
+          "to": "DATE, Tim",
+          "votes": 16
+        },
+        {
+          "to": "CHIN, Zheng",
+          "votes": 37
+        },
+        {
+          "to": "AL KATRANJI, Hamza",
+          "votes": 12
+        },
+        {
+          "to": "VALENCIA, Julio",
+          "votes": 19
+        },
+        {
+          "to": "SANGARYA, Loki",
+          "votes": 12
+        },
+        {
+          "to": "ASHMORE, Serena",
+          "votes": 7
+        },
+        {
+          "to": "BRYANT, Mark",
+          "votes": 2
+        },
+        {
+          "to": "GUARDIANI, Franco",
+          "votes": 6
+        },
+        {
+          "to": "DOWER, Simon",
+          "votes": 4
+        },
+        {
+          "to": "LAMBERT, Nathan",
+          "votes": 7
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "DOWER, Simon",
+      "ballotPapers": 160,
+      "flows": [
+        {
+          "to": "DATE, Tim",
+          "votes": 9
+        },
+        {
+          "to": "CHIN, Zheng",
+          "votes": 6
+        },
+        {
+          "to": "AL KATRANJI, Hamza",
+          "votes": 12
+        },
+        {
+          "to": "VALENCIA, Julio",
+          "votes": 16
+        },
+        {
+          "to": "SANGARYA, Loki",
+          "votes": 40
+        },
+        {
+          "to": "ASHMORE, Serena",
+          "votes": 17
+        },
+        {
+          "to": "BRYANT, Mark",
+          "votes": 18
+        },
+        {
+          "to": "GUARDIANI, Franco",
+          "votes": 16
+        },
+        {
+          "to": "LAMBERT, Nathan",
+          "votes": 26
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "BRYANT, Mark",
+      "ballotPapers": 291,
+      "flows": [
+        {
+          "to": "DATE, Tim",
+          "votes": 34
+        },
+        {
+          "to": "CHIN, Zheng",
+          "votes": 14
+        },
+        {
+          "to": "AL KATRANJI, Hamza",
+          "votes": 44
+        },
+        {
+          "to": "VALENCIA, Julio",
+          "votes": 30
+        },
+        {
+          "to": "SANGARYA, Loki",
+          "votes": 73
+        },
+        {
+          "to": "ASHMORE, Serena",
+          "votes": 37
+        },
+        {
+          "to": "GUARDIANI, Franco",
+          "votes": 26
+        },
+        {
+          "to": "LAMBERT, Nathan",
+          "votes": 33
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "VALENCIA, Julio",
+      "ballotPapers": 683,
+      "flows": [
+        {
+          "to": "DATE, Tim",
+          "votes": 117
+        },
+        {
+          "to": "CHIN, Zheng",
+          "votes": 54
+        },
+        {
+          "to": "AL KATRANJI, Hamza",
+          "votes": 178
+        },
+        {
+          "to": "SANGARYA, Loki",
+          "votes": 72
+        },
+        {
+          "to": "ASHMORE, Serena",
+          "votes": 48
+        },
+        {
+          "to": "GUARDIANI, Franco",
+          "votes": 152
+        },
+        {
+          "to": "LAMBERT, Nathan",
+          "votes": 62
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "DATE, Tim",
+      "ballotPapers": 906,
+      "flows": [
+        {
+          "to": "CHIN, Zheng",
+          "votes": 459
+        },
+        {
+          "to": "AL KATRANJI, Hamza",
+          "votes": 143
+        },
+        {
+          "to": "SANGARYA, Loki",
+          "votes": 84
+        },
+        {
+          "to": "ASHMORE, Serena",
+          "votes": 54
+        },
+        {
+          "to": "GUARDIANI, Franco",
+          "votes": 71
+        },
+        {
+          "to": "LAMBERT, Nathan",
+          "votes": 95
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "CHIN, Zheng",
+      "ballotPapers": 2798,
+      "flows": [
+        {
+          "to": "AL KATRANJI, Hamza",
+          "votes": 593
+        },
+        {
+          "to": "SANGARYA, Loki",
+          "votes": 732
+        },
+        {
+          "to": "ASHMORE, Serena",
+          "votes": 1069
+        },
+        {
+          "to": "GUARDIANI, Franco",
+          "votes": 107
+        },
+        {
+          "to": "LAMBERT, Nathan",
+          "votes": 297
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "GUARDIANI, Franco",
+      "ballotPapers": 6158,
+      "flows": [
+        {
+          "to": "AL KATRANJI, Hamza",
+          "votes": 4291
+        },
+        {
+          "to": "SANGARYA, Loki",
+          "votes": 570
+        },
+        {
+          "to": "ASHMORE, Serena",
+          "votes": 723
+        },
+        {
+          "to": "LAMBERT, Nathan",
+          "votes": 574
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "ASHMORE, Serena",
+      "ballotPapers": 8053,
+      "flows": [
+        {
+          "to": "AL KATRANJI, Hamza",
+          "votes": 535
+        },
+        {
+          "to": "SANGARYA, Loki",
+          "votes": 6850
+        },
+        {
+          "to": "LAMBERT, Nathan",
+          "votes": 668
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "excluded": "LAMBERT, Nathan",
+      "ballotPapers": 11722,
+      "flows": [
+        {
+          "to": "AL KATRANJI, Hamza",
+          "votes": 2312
+        },
+        {
+          "to": "SANGARYA, Loki",
+          "votes": 9410
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        746,
+        2265,
+        8845,
+        637,
+        0,
+        9062,
+        6105,
+        273,
+        5786,
+        160,
+        9967
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        755,
+        2271,
+        8857,
+        653,
+        0,
+        9102,
+        6122,
+        291,
+        5802,
+        0,
+        9993
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        789,
+        2285,
+        8901,
+        683,
+        0,
+        9175,
+        6159,
+        0,
+        5828,
+        0,
+        10026
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        906,
+        2339,
+        9079,
+        0,
+        0,
+        9247,
+        6207,
+        0,
+        5980,
+        0,
+        10088
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        2798,
+        9222,
+        0,
+        0,
+        9331,
+        6261,
+        0,
+        6051,
+        0,
+        10183
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        0,
+        9815,
+        0,
+        0,
+        10063,
+        7330,
+        0,
+        6158,
+        0,
+        10480
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        0,
+        14106,
+        0,
+        0,
+        10633,
+        8053,
+        0,
+        0,
+        0,
+        11054
+      ]
+    },
+    {
+      "afterRound": 8,
+      "totals": [
+        0,
+        0,
+        14641,
+        0,
+        0,
+        17483,
+        0,
+        0,
+        0,
+        0,
+        11722
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    16953,
+    0,
+    0,
+    26893,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 43846,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "AL KATRANJI, Hamza",
+      "votes": 16953
+    },
+    {
+      "candidate": "SANGARYA, Loki",
+      "votes": 26893
+    }
+  ]
+}

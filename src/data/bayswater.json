@@ -1,0 +1,289 @@
+{
+  "electorate": "Bayswater",
+  "scrapedAt": "2026-12-19T20:59:03.325Z",
+  "candidates": [
+    {
+      "name": "BLEAKNEY, Kayte",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "KENNEDY, Jess",
+      "party": "The Greens"
+    },
+    {
+      "name": "BUXTON, Julie",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "KITCHEN, David",
+      "party": "Liberal"
+    },
+    {
+      "name": "CLARKE, Mathew",
+      "party": "Independent"
+    },
+    {
+      "name": "HUBBARD, Naomi",
+      "party": "Labour DLP"
+    },
+    {
+      "name": "FERGUSON, Alec",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "COOMBES, Gary",
+      "party": "Family First"
+    }
+  ],
+  "firstPreferences": [
+    9101,
+    6655,
+    8307,
+    17050,
+    671,
+    289,
+    1585,
+    1290
+  ],
+  "totalFirstPreferences": 44948,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "HUBBARD, Naomi",
+      "ballotPapers": 289,
+      "flows": [
+        {
+          "to": "BLEAKNEY, Kayte",
+          "votes": 28
+        },
+        {
+          "to": "KENNEDY, Jess",
+          "votes": 41
+        },
+        {
+          "to": "BUXTON, Julie",
+          "votes": 81
+        },
+        {
+          "to": "KITCHEN, David",
+          "votes": 59
+        },
+        {
+          "to": "CLARKE, Mathew",
+          "votes": 17
+        },
+        {
+          "to": "FERGUSON, Alec",
+          "votes": 19
+        },
+        {
+          "to": "COOMBES, Gary",
+          "votes": 44
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "CLARKE, Mathew",
+      "ballotPapers": 688,
+      "flows": [
+        {
+          "to": "BLEAKNEY, Kayte",
+          "votes": 53
+        },
+        {
+          "to": "KENNEDY, Jess",
+          "votes": 164
+        },
+        {
+          "to": "BUXTON, Julie",
+          "votes": 104
+        },
+        {
+          "to": "KITCHEN, David",
+          "votes": 158
+        },
+        {
+          "to": "FERGUSON, Alec",
+          "votes": 96
+        },
+        {
+          "to": "COOMBES, Gary",
+          "votes": 113
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "COOMBES, Gary",
+      "ballotPapers": 1447,
+      "flows": [
+        {
+          "to": "BLEAKNEY, Kayte",
+          "votes": 511
+        },
+        {
+          "to": "KENNEDY, Jess",
+          "votes": 204
+        },
+        {
+          "to": "BUXTON, Julie",
+          "votes": 114
+        },
+        {
+          "to": "KITCHEN, David",
+          "votes": 325
+        },
+        {
+          "to": "FERGUSON, Alec",
+          "votes": 293
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "FERGUSON, Alec",
+      "ballotPapers": 1993,
+      "flows": [
+        {
+          "to": "BLEAKNEY, Kayte",
+          "votes": 121
+        },
+        {
+          "to": "KENNEDY, Jess",
+          "votes": 1488
+        },
+        {
+          "to": "BUXTON, Julie",
+          "votes": 179
+        },
+        {
+          "to": "KITCHEN, David",
+          "votes": 205
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "KENNEDY, Jess",
+      "ballotPapers": 8552,
+      "flows": [
+        {
+          "to": "BLEAKNEY, Kayte",
+          "votes": 550
+        },
+        {
+          "to": "BUXTON, Julie",
+          "votes": 6556
+        },
+        {
+          "to": "KITCHEN, David",
+          "votes": 1446
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "BLEAKNEY, Kayte",
+      "ballotPapers": 10364,
+      "flows": [
+        {
+          "to": "BUXTON, Julie",
+          "votes": 1422
+        },
+        {
+          "to": "KITCHEN, David",
+          "votes": 8942
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        9129,
+        6696,
+        8388,
+        17109,
+        688,
+        0,
+        1604,
+        1334
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        9182,
+        6860,
+        8492,
+        17267,
+        0,
+        0,
+        1700,
+        1447
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        9693,
+        7064,
+        8606,
+        17592,
+        0,
+        0,
+        1993,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        9814,
+        8552,
+        8785,
+        17797,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        10364,
+        0,
+        15341,
+        19243,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    16763,
+    28185,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 44948,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "BUXTON, Julie",
+      "votes": 16763
+    },
+    {
+      "candidate": "KITCHEN, David",
+      "votes": 28185
+    }
+  ]
+}

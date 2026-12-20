@@ -1,0 +1,179 @@
+{
+  "electorate": "Warrandyte",
+  "scrapedAt": "2026-12-19T21:00:08.955Z",
+  "candidates": [
+    {
+      "name": "STANLEY, John",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "WERNER, Nicole",
+      "party": "Liberal"
+    },
+    {
+      "name": "PATERSON, Rebecca",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "SCHWAB, Caleb",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "MURADIAN, Vanessa",
+      "party": "The Greens"
+    },
+    {
+      "name": "BURNSIDE, Mark",
+      "party": "One Nation Victoria"
+    }
+  ],
+  "firstPreferences": [
+    1501,
+    26146,
+    6588,
+    433,
+    6539,
+    6208
+  ],
+  "totalFirstPreferences": 47415,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "SCHWAB, Caleb",
+      "ballotPapers": 433,
+      "flows": [
+        {
+          "to": "STANLEY, John",
+          "votes": 51
+        },
+        {
+          "to": "WERNER, Nicole",
+          "votes": 154
+        },
+        {
+          "to": "PATERSON, Rebecca",
+          "votes": 27
+        },
+        {
+          "to": "MURADIAN, Vanessa",
+          "votes": 66
+        },
+        {
+          "to": "BURNSIDE, Mark",
+          "votes": 135
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "STANLEY, John",
+      "ballotPapers": 1552,
+      "flows": [
+        {
+          "to": "WERNER, Nicole",
+          "votes": 204
+        },
+        {
+          "to": "PATERSON, Rebecca",
+          "votes": 164
+        },
+        {
+          "to": "MURADIAN, Vanessa",
+          "votes": 1140
+        },
+        {
+          "to": "BURNSIDE, Mark",
+          "votes": 44
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "BURNSIDE, Mark",
+      "ballotPapers": 6387,
+      "flows": [
+        {
+          "to": "WERNER, Nicole",
+          "votes": 5494
+        },
+        {
+          "to": "PATERSON, Rebecca",
+          "votes": 250
+        },
+        {
+          "to": "MURADIAN, Vanessa",
+          "votes": 643
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "PATERSON, Rebecca",
+      "ballotPapers": 7029,
+      "flows": [
+        {
+          "to": "WERNER, Nicole",
+          "votes": 1707
+        },
+        {
+          "to": "MURADIAN, Vanessa",
+          "votes": 5322
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1552,
+        26300,
+        6615,
+        0,
+        6605,
+        6343
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        0,
+        26504,
+        6779,
+        0,
+        7745,
+        6387
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        31998,
+        7029,
+        0,
+        8388,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    33705,
+    0,
+    0,
+    13710,
+    0
+  ],
+  "grandTotal": 47415,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "WERNER, Nicole",
+      "votes": 33705
+    },
+    {
+      "candidate": "MURADIAN, Vanessa",
+      "votes": 13710
+    }
+  ]
+}

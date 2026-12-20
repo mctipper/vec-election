@@ -1,0 +1,289 @@
+{
+  "electorate": "Geelong",
+  "scrapedAt": "2026-12-19T20:59:25.770Z",
+  "candidates": [
+    {
+      "name": "FLYNN, Emilie",
+      "party": "The Greens"
+    },
+    {
+      "name": "POBJOY, Andy",
+      "party": "Liberal"
+    },
+    {
+      "name": "BENGTSSON, Maria",
+      "party": "Family First"
+    },
+    {
+      "name": "MACPHERSON, Pippa",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "DE LORENZO, John",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "GRULL, Brenden",
+      "party": "Socialist Alliance"
+    },
+    {
+      "name": "COUZENS, Christine",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "VANDERPOL, Bree",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    9973,
+    15363,
+    829,
+    784,
+    9484,
+    459,
+    8958,
+    1078
+  ],
+  "totalFirstPreferences": 46928,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "GRULL, Brenden",
+      "ballotPapers": 459,
+      "flows": [
+        {
+          "to": "FLYNN, Emilie",
+          "votes": 112
+        },
+        {
+          "to": "POBJOY, Andy",
+          "votes": 14
+        },
+        {
+          "to": "BENGTSSON, Maria",
+          "votes": 39
+        },
+        {
+          "to": "MACPHERSON, Pippa",
+          "votes": 24
+        },
+        {
+          "to": "DE LORENZO, John",
+          "votes": 13
+        },
+        {
+          "to": "COUZENS, Christine",
+          "votes": 39
+        },
+        {
+          "to": "VANDERPOL, Bree",
+          "votes": 218
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "MACPHERSON, Pippa",
+      "ballotPapers": 808,
+      "flows": [
+        {
+          "to": "FLYNN, Emilie",
+          "votes": 306
+        },
+        {
+          "to": "POBJOY, Andy",
+          "votes": 61
+        },
+        {
+          "to": "BENGTSSON, Maria",
+          "votes": 165
+        },
+        {
+          "to": "DE LORENZO, John",
+          "votes": 81
+        },
+        {
+          "to": "COUZENS, Christine",
+          "votes": 87
+        },
+        {
+          "to": "VANDERPOL, Bree",
+          "votes": 108
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "BENGTSSON, Maria",
+      "ballotPapers": 1033,
+      "flows": [
+        {
+          "to": "FLYNN, Emilie",
+          "votes": 199
+        },
+        {
+          "to": "POBJOY, Andy",
+          "votes": 222
+        },
+        {
+          "to": "DE LORENZO, John",
+          "votes": 371
+        },
+        {
+          "to": "COUZENS, Christine",
+          "votes": 113
+        },
+        {
+          "to": "VANDERPOL, Bree",
+          "votes": 128
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "VANDERPOL, Bree",
+      "ballotPapers": 1532,
+      "flows": [
+        {
+          "to": "FLYNN, Emilie",
+          "votes": 1170
+        },
+        {
+          "to": "POBJOY, Andy",
+          "votes": 114
+        },
+        {
+          "to": "DE LORENZO, John",
+          "votes": 93
+        },
+        {
+          "to": "COUZENS, Christine",
+          "votes": 155
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "COUZENS, Christine",
+      "ballotPapers": 9352,
+      "flows": [
+        {
+          "to": "FLYNN, Emilie",
+          "votes": 7604
+        },
+        {
+          "to": "POBJOY, Andy",
+          "votes": 1060
+        },
+        {
+          "to": "DE LORENZO, John",
+          "votes": 688
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "DE LORENZO, John",
+      "ballotPapers": 10730,
+      "flows": [
+        {
+          "to": "FLYNN, Emilie",
+          "votes": 1957
+        },
+        {
+          "to": "POBJOY, Andy",
+          "votes": 8773
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        10085,
+        15377,
+        868,
+        808,
+        9497,
+        0,
+        8997,
+        1296
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        10391,
+        15438,
+        1033,
+        0,
+        9578,
+        0,
+        9084,
+        1404
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        10590,
+        15660,
+        0,
+        0,
+        9949,
+        0,
+        9197,
+        1532
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        11760,
+        15774,
+        0,
+        0,
+        10042,
+        0,
+        9352,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        19364,
+        16834,
+        0,
+        0,
+        10730,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    21321,
+    25607,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 46928,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "FLYNN, Emilie",
+      "votes": 21321
+    },
+    {
+      "candidate": "POBJOY, Andy",
+      "votes": 25607
+    }
+  ]
+}

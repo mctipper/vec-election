@@ -1,0 +1,289 @@
+{
+  "electorate": "Mill Park",
+  "scrapedAt": "2026-12-19T20:59:40.998Z",
+  "candidates": [
+    {
+      "name": "NEALY, Elizabeth",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "DRYSDALE, Joel",
+      "party": "Liberal"
+    },
+    {
+      "name": "VAN DER END, Kath",
+      "party": "Family First"
+    },
+    {
+      "name": "ZACHARIAS, Binoy",
+      "party": "The Greens"
+    },
+    {
+      "name": "McLINDON, Aidan",
+      "party": "Independent"
+    },
+    {
+      "name": "LAMBOURN, Jesse",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "TSOUTSOULIS, Arthur",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "LEVENS, Eve",
+      "party": "Animal Justice Party"
+    }
+  ],
+  "firstPreferences": [
+    9374,
+    11942,
+    1030,
+    4516,
+    316,
+    1534,
+    10948,
+    730
+  ],
+  "totalFirstPreferences": 40390,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "McLINDON, Aidan",
+      "ballotPapers": 316,
+      "flows": [
+        {
+          "to": "NEALY, Elizabeth",
+          "votes": 39
+        },
+        {
+          "to": "DRYSDALE, Joel",
+          "votes": 41
+        },
+        {
+          "to": "VAN DER END, Kath",
+          "votes": 40
+        },
+        {
+          "to": "ZACHARIAS, Binoy",
+          "votes": 53
+        },
+        {
+          "to": "LAMBOURN, Jesse",
+          "votes": 37
+        },
+        {
+          "to": "TSOUTSOULIS, Arthur",
+          "votes": 62
+        },
+        {
+          "to": "LEVENS, Eve",
+          "votes": 44
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "LEVENS, Eve",
+      "ballotPapers": 774,
+      "flows": [
+        {
+          "to": "NEALY, Elizabeth",
+          "votes": 98
+        },
+        {
+          "to": "DRYSDALE, Joel",
+          "votes": 66
+        },
+        {
+          "to": "VAN DER END, Kath",
+          "votes": 145
+        },
+        {
+          "to": "ZACHARIAS, Binoy",
+          "votes": 188
+        },
+        {
+          "to": "LAMBOURN, Jesse",
+          "votes": 135
+        },
+        {
+          "to": "TSOUTSOULIS, Arthur",
+          "votes": 142
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "VAN DER END, Kath",
+      "ballotPapers": 1215,
+      "flows": [
+        {
+          "to": "NEALY, Elizabeth",
+          "votes": 185
+        },
+        {
+          "to": "DRYSDALE, Joel",
+          "votes": 245
+        },
+        {
+          "to": "ZACHARIAS, Binoy",
+          "votes": 277
+        },
+        {
+          "to": "LAMBOURN, Jesse",
+          "votes": 107
+        },
+        {
+          "to": "TSOUTSOULIS, Arthur",
+          "votes": 401
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "LAMBOURN, Jesse",
+      "ballotPapers": 1813,
+      "flows": [
+        {
+          "to": "NEALY, Elizabeth",
+          "votes": 238
+        },
+        {
+          "to": "DRYSDALE, Joel",
+          "votes": 103
+        },
+        {
+          "to": "ZACHARIAS, Binoy",
+          "votes": 1308
+        },
+        {
+          "to": "TSOUTSOULIS, Arthur",
+          "votes": 164
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "ZACHARIAS, Binoy",
+      "ballotPapers": 6342,
+      "flows": [
+        {
+          "to": "NEALY, Elizabeth",
+          "votes": 4625
+        },
+        {
+          "to": "DRYSDALE, Joel",
+          "votes": 1147
+        },
+        {
+          "to": "TSOUTSOULIS, Arthur",
+          "votes": 570
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "TSOUTSOULIS, Arthur",
+      "ballotPapers": 12287,
+      "flows": [
+        {
+          "to": "NEALY, Elizabeth",
+          "votes": 1422
+        },
+        {
+          "to": "DRYSDALE, Joel",
+          "votes": 10865
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        9413,
+        11983,
+        1070,
+        4569,
+        0,
+        1571,
+        11010,
+        774
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        9511,
+        12049,
+        1215,
+        4757,
+        0,
+        1706,
+        11152,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        9696,
+        12294,
+        0,
+        5034,
+        0,
+        1813,
+        11553,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        9934,
+        12397,
+        0,
+        6342,
+        0,
+        0,
+        11717,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        14559,
+        13544,
+        0,
+        0,
+        0,
+        0,
+        12287,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    15981,
+    24409,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 40390,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "NEALY, Elizabeth",
+      "votes": 15981
+    },
+    {
+      "candidate": "DRYSDALE, Joel",
+      "votes": 24409
+    }
+  ]
+}

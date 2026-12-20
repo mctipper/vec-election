@@ -1,0 +1,231 @@
+{
+  "electorate": "Hastings",
+  "scrapedAt": "2026-12-19T20:59:29.742Z",
+  "candidates": [
+    {
+      "name": "COULSON, Chloe",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "DENMAN, Michael",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "WILLOUGHBY, Isaac",
+      "party": "The Greens"
+    },
+    {
+      "name": "MERCURIO, Paul",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "SCHIEFLER, Frank",
+      "party": "Liberal"
+    },
+    {
+      "name": "SMART, Jason",
+      "party": "Independent"
+    },
+    {
+      "name": "ANGELICO, Peter",
+      "party": "One Nation Victoria"
+    }
+  ],
+  "firstPreferences": [
+    1445,
+    993,
+    5252,
+    7934,
+    15390,
+    406,
+    13328
+  ],
+  "totalFirstPreferences": 44748,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "SMART, Jason",
+      "ballotPapers": 406,
+      "flows": [
+        {
+          "to": "COULSON, Chloe",
+          "votes": 74
+        },
+        {
+          "to": "DENMAN, Michael",
+          "votes": 29
+        },
+        {
+          "to": "WILLOUGHBY, Isaac",
+          "votes": 67
+        },
+        {
+          "to": "MERCURIO, Paul",
+          "votes": 48
+        },
+        {
+          "to": "SCHIEFLER, Frank",
+          "votes": 70
+        },
+        {
+          "to": "ANGELICO, Peter",
+          "votes": 118
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "DENMAN, Michael",
+      "ballotPapers": 1022,
+      "flows": [
+        {
+          "to": "COULSON, Chloe",
+          "votes": 265
+        },
+        {
+          "to": "WILLOUGHBY, Isaac",
+          "votes": 621
+        },
+        {
+          "to": "MERCURIO, Paul",
+          "votes": 71
+        },
+        {
+          "to": "SCHIEFLER, Frank",
+          "votes": 40
+        },
+        {
+          "to": "ANGELICO, Peter",
+          "votes": 25
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "COULSON, Chloe",
+      "ballotPapers": 1784,
+      "flows": [
+        {
+          "to": "WILLOUGHBY, Isaac",
+          "votes": 1128
+        },
+        {
+          "to": "MERCURIO, Paul",
+          "votes": 227
+        },
+        {
+          "to": "SCHIEFLER, Frank",
+          "votes": 231
+        },
+        {
+          "to": "ANGELICO, Peter",
+          "votes": 198
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "WILLOUGHBY, Isaac",
+      "ballotPapers": 7068,
+      "flows": [
+        {
+          "to": "MERCURIO, Paul",
+          "votes": 5510
+        },
+        {
+          "to": "SCHIEFLER, Frank",
+          "votes": 1132
+        },
+        {
+          "to": "ANGELICO, Peter",
+          "votes": 426
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "MERCURIO, Paul",
+      "ballotPapers": 13790,
+      "flows": [
+        {
+          "to": "SCHIEFLER, Frank",
+          "votes": 12189
+        },
+        {
+          "to": "ANGELICO, Peter",
+          "votes": 1601
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1519,
+        1022,
+        5319,
+        7982,
+        15460,
+        0,
+        13446
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1784,
+        0,
+        5940,
+        8053,
+        15500,
+        0,
+        13471
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        0,
+        7068,
+        8280,
+        15731,
+        0,
+        13669
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        0,
+        0,
+        13790,
+        16863,
+        0,
+        14095
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    29052,
+    0,
+    15696
+  ],
+  "grandTotal": 44748,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "SCHIEFLER, Frank",
+      "votes": 29052
+    },
+    {
+      "candidate": "ANGELICO, Peter",
+      "votes": 15696
+    }
+  ]
+}

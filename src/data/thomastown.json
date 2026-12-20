@@ -1,0 +1,179 @@
+{
+  "electorate": "Thomastown",
+  "scrapedAt": "2026-12-19T21:00:08.140Z",
+  "candidates": [
+    {
+      "name": "RANCIE, Rob",
+      "party": "Family First"
+    },
+    {
+      "name": "STOJCEVSKI, Belinda",
+      "party": "Liberal"
+    },
+    {
+      "name": "ANTHONY, Nadia",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "REDDY, Priya",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "HALFPENNY, Bronwyn",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "TREWELLA, Gavin",
+      "party": "The Greens"
+    }
+  ],
+  "firstPreferences": [
+    2004,
+    13217,
+    10044,
+    4611,
+    12388,
+    5104
+  ],
+  "totalFirstPreferences": 47368,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "RANCIE, Rob",
+      "ballotPapers": 2004,
+      "flows": [
+        {
+          "to": "STOJCEVSKI, Belinda",
+          "votes": 709
+        },
+        {
+          "to": "ANTHONY, Nadia",
+          "votes": 510
+        },
+        {
+          "to": "REDDY, Priya",
+          "votes": 251
+        },
+        {
+          "to": "HALFPENNY, Bronwyn",
+          "votes": 243
+        },
+        {
+          "to": "TREWELLA, Gavin",
+          "votes": 291
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "REDDY, Priya",
+      "ballotPapers": 4862,
+      "flows": [
+        {
+          "to": "STOJCEVSKI, Belinda",
+          "votes": 605
+        },
+        {
+          "to": "ANTHONY, Nadia",
+          "votes": 338
+        },
+        {
+          "to": "HALFPENNY, Bronwyn",
+          "votes": 893
+        },
+        {
+          "to": "TREWELLA, Gavin",
+          "votes": 3026
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "TREWELLA, Gavin",
+      "ballotPapers": 8421,
+      "flows": [
+        {
+          "to": "STOJCEVSKI, Belinda",
+          "votes": 1377
+        },
+        {
+          "to": "ANTHONY, Nadia",
+          "votes": 665
+        },
+        {
+          "to": "HALFPENNY, Bronwyn",
+          "votes": 6379
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "ANTHONY, Nadia",
+      "ballotPapers": 11557,
+      "flows": [
+        {
+          "to": "STOJCEVSKI, Belinda",
+          "votes": 9720
+        },
+        {
+          "to": "HALFPENNY, Bronwyn",
+          "votes": 1837
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        0,
+        13926,
+        10554,
+        4862,
+        12631,
+        5395
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        0,
+        14531,
+        10892,
+        0,
+        13524,
+        8421
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        15908,
+        11557,
+        0,
+        19903,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    25628,
+    0,
+    0,
+    21740,
+    0
+  ],
+  "grandTotal": 47368,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "STOJCEVSKI, Belinda",
+      "votes": 25628
+    },
+    {
+      "candidate": "HALFPENNY, Bronwyn",
+      "votes": 21740
+    }
+  ]
+}

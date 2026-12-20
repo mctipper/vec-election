@@ -1,0 +1,179 @@
+{
+  "electorate": "Bentleigh",
+  "scrapedAt": "2026-12-19T20:59:07.415Z",
+  "candidates": [
+    {
+      "name": "PUTT, Tynan",
+      "party": "Liberal"
+    },
+    {
+      "name": "VAINORAS, Tony",
+      "party": "Citizens Party"
+    },
+    {
+      "name": "LONSING, Herbert",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "PROCTOR, Claire",
+      "party": "The Greens"
+    },
+    {
+      "name": "STAIKOS, Nick",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "KRUGER, Liam",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    23026,
+    419,
+    6621,
+    6729,
+    11673,
+    1438
+  ],
+  "totalFirstPreferences": 49906,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "VAINORAS, Tony",
+      "ballotPapers": 419,
+      "flows": [
+        {
+          "to": "PUTT, Tynan",
+          "votes": 97
+        },
+        {
+          "to": "LONSING, Herbert",
+          "votes": 113
+        },
+        {
+          "to": "PROCTOR, Claire",
+          "votes": 78
+        },
+        {
+          "to": "STAIKOS, Nick",
+          "votes": 49
+        },
+        {
+          "to": "KRUGER, Liam",
+          "votes": 82
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "KRUGER, Liam",
+      "ballotPapers": 1520,
+      "flows": [
+        {
+          "to": "PUTT, Tynan",
+          "votes": 107
+        },
+        {
+          "to": "LONSING, Herbert",
+          "votes": 51
+        },
+        {
+          "to": "PROCTOR, Claire",
+          "votes": 1152
+        },
+        {
+          "to": "STAIKOS, Nick",
+          "votes": 210
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "LONSING, Herbert",
+      "ballotPapers": 6785,
+      "flows": [
+        {
+          "to": "PUTT, Tynan",
+          "votes": 5874
+        },
+        {
+          "to": "PROCTOR, Claire",
+          "votes": 597
+        },
+        {
+          "to": "STAIKOS, Nick",
+          "votes": 314
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "PROCTOR, Claire",
+      "ballotPapers": 8556,
+      "flows": [
+        {
+          "to": "PUTT, Tynan",
+          "votes": 1767
+        },
+        {
+          "to": "STAIKOS, Nick",
+          "votes": 6789
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        23123,
+        0,
+        6734,
+        6807,
+        11722,
+        1520
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        23230,
+        0,
+        6785,
+        7959,
+        11932,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        29104,
+        0,
+        0,
+        8556,
+        12246,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    30871,
+    0,
+    0,
+    0,
+    19035,
+    0
+  ],
+  "grandTotal": 49906,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "PUTT, Tynan",
+      "votes": 30871
+    },
+    {
+      "candidate": "STAIKOS, Nick",
+      "votes": 19035
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "electorate": "Bendigo West",
+  "scrapedAt": "2026-12-19T20:59:06.593Z",
+  "candidates": [
+    {
+      "name": "SHALEVSKI, Tayne",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "HUTCHINGS, David",
+      "party": "The Nationals"
+    },
+    {
+      "name": "TRANTER, Debra",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "BALDWIN, Brenton",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "SHAW, Liza",
+      "party": "The Greens"
+    },
+    {
+      "name": "HARISOPOULOS, Christos",
+      "party": "Family First"
+    },
+    {
+      "name": "MORGAN, Ellen",
+      "party": "One Nation Victoria"
+    }
+  ],
+  "firstPreferences": [
+    2180,
+    11934,
+    1953,
+    8467,
+    7529,
+    892,
+    10330
+  ],
+  "totalFirstPreferences": 43285,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "HARISOPOULOS, Christos",
+      "ballotPapers": 892,
+      "flows": [
+        {
+          "to": "SHALEVSKI, Tayne",
+          "votes": 52
+        },
+        {
+          "to": "HUTCHINGS, David",
+          "votes": 134
+        },
+        {
+          "to": "TRANTER, Debra",
+          "votes": 121
+        },
+        {
+          "to": "BALDWIN, Brenton",
+          "votes": 75
+        },
+        {
+          "to": "SHAW, Liza",
+          "votes": 125
+        },
+        {
+          "to": "MORGAN, Ellen",
+          "votes": 385
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "TRANTER, Debra",
+      "ballotPapers": 2074,
+      "flows": [
+        {
+          "to": "SHALEVSKI, Tayne",
+          "votes": 339
+        },
+        {
+          "to": "HUTCHINGS, David",
+          "votes": 269
+        },
+        {
+          "to": "BALDWIN, Brenton",
+          "votes": 289
+        },
+        {
+          "to": "SHAW, Liza",
+          "votes": 991
+        },
+        {
+          "to": "MORGAN, Ellen",
+          "votes": 186
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "SHALEVSKI, Tayne",
+      "ballotPapers": 2571,
+      "flows": [
+        {
+          "to": "HUTCHINGS, David",
+          "votes": 415
+        },
+        {
+          "to": "BALDWIN, Brenton",
+          "votes": 253
+        },
+        {
+          "to": "SHAW, Liza",
+          "votes": 1802
+        },
+        {
+          "to": "MORGAN, Ellen",
+          "votes": 101
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "BALDWIN, Brenton",
+      "ballotPapers": 9084,
+      "flows": [
+        {
+          "to": "HUTCHINGS, David",
+          "votes": 1321
+        },
+        {
+          "to": "SHAW, Liza",
+          "votes": 7292
+        },
+        {
+          "to": "MORGAN, Ellen",
+          "votes": 471
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "MORGAN, Ellen",
+      "ballotPapers": 11473,
+      "flows": [
+        {
+          "to": "HUTCHINGS, David",
+          "votes": 9532
+        },
+        {
+          "to": "SHAW, Liza",
+          "votes": 1941
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        2232,
+        12068,
+        2074,
+        8542,
+        7654,
+        0,
+        10715
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        2571,
+        12337,
+        0,
+        8831,
+        8645,
+        0,
+        10901
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        12752,
+        0,
+        9084,
+        10447,
+        0,
+        11002
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        14073,
+        0,
+        0,
+        17739,
+        0,
+        11473
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    23605,
+    0,
+    0,
+    19680,
+    0,
+    0
+  ],
+  "grandTotal": 43285,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "HUTCHINGS, David",
+      "votes": 23605
+    },
+    {
+      "candidate": "SHAW, Liza",
+      "votes": 19680
+    }
+  ]
+}

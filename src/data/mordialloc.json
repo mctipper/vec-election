@@ -1,0 +1,289 @@
+{
+  "electorate": "Mordialloc",
+  "scrapedAt": "2026-12-19T20:59:42.433Z",
+  "candidates": [
+    {
+      "name": "O&#39;HALLORAN, Paul",
+      "party": "Liberal"
+    },
+    {
+      "name": "HOSSAIN, Mahee",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "POTUCEK, Lily",
+      "party": "Family First"
+    },
+    {
+      "name": "VERSTEEGEN, Rachel",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "TICEHURST, Nadia",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "BRESKIN, Alex",
+      "party": "The Greens"
+    },
+    {
+      "name": "RICHARDSON, Tim",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "THOMPSON, Renee",
+      "party": "Legalise Cannabis Victoria"
+    }
+  ],
+  "firstPreferences": [
+    20776,
+    1532,
+    692,
+    368,
+    6747,
+    7019,
+    10234,
+    1062
+  ],
+  "totalFirstPreferences": 48430,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "VERSTEEGEN, Rachel",
+      "ballotPapers": 368,
+      "flows": [
+        {
+          "to": "O&#39;HALLORAN, Paul",
+          "votes": 88
+        },
+        {
+          "to": "HOSSAIN, Mahee",
+          "votes": 23
+        },
+        {
+          "to": "POTUCEK, Lily",
+          "votes": 99
+        },
+        {
+          "to": "TICEHURST, Nadia",
+          "votes": 77
+        },
+        {
+          "to": "BRESKIN, Alex",
+          "votes": 33
+        },
+        {
+          "to": "RICHARDSON, Tim",
+          "votes": 17
+        },
+        {
+          "to": "THOMPSON, Renee",
+          "votes": 31
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "POTUCEK, Lily",
+      "ballotPapers": 791,
+      "flows": [
+        {
+          "to": "O&#39;HALLORAN, Paul",
+          "votes": 165
+        },
+        {
+          "to": "HOSSAIN, Mahee",
+          "votes": 99
+        },
+        {
+          "to": "TICEHURST, Nadia",
+          "votes": 293
+        },
+        {
+          "to": "BRESKIN, Alex",
+          "votes": 112
+        },
+        {
+          "to": "RICHARDSON, Tim",
+          "votes": 56
+        },
+        {
+          "to": "THOMPSON, Renee",
+          "votes": 66
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "THOMPSON, Renee",
+      "ballotPapers": 1159,
+      "flows": [
+        {
+          "to": "O&#39;HALLORAN, Paul",
+          "votes": 178
+        },
+        {
+          "to": "HOSSAIN, Mahee",
+          "votes": 174
+        },
+        {
+          "to": "TICEHURST, Nadia",
+          "votes": 145
+        },
+        {
+          "to": "BRESKIN, Alex",
+          "votes": 437
+        },
+        {
+          "to": "RICHARDSON, Tim",
+          "votes": 225
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "HOSSAIN, Mahee",
+      "ballotPapers": 1828,
+      "flows": [
+        {
+          "to": "O&#39;HALLORAN, Paul",
+          "votes": 164
+        },
+        {
+          "to": "TICEHURST, Nadia",
+          "votes": 83
+        },
+        {
+          "to": "BRESKIN, Alex",
+          "votes": 1414
+        },
+        {
+          "to": "RICHARDSON, Tim",
+          "votes": 167
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "TICEHURST, Nadia",
+      "ballotPapers": 7345,
+      "flows": [
+        {
+          "to": "O&#39;HALLORAN, Paul",
+          "votes": 6233
+        },
+        {
+          "to": "BRESKIN, Alex",
+          "votes": 760
+        },
+        {
+          "to": "RICHARDSON, Tim",
+          "votes": 352
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "BRESKIN, Alex",
+      "ballotPapers": 9775,
+      "flows": [
+        {
+          "to": "O&#39;HALLORAN, Paul",
+          "votes": 2296
+        },
+        {
+          "to": "RICHARDSON, Tim",
+          "votes": 7479
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        20864,
+        1555,
+        791,
+        0,
+        6824,
+        7052,
+        10251,
+        1093
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        21029,
+        1654,
+        0,
+        0,
+        7117,
+        7164,
+        10307,
+        1159
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        21207,
+        1828,
+        0,
+        0,
+        7262,
+        7601,
+        10532,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        21371,
+        0,
+        0,
+        0,
+        7345,
+        9015,
+        10699,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        27604,
+        0,
+        0,
+        0,
+        0,
+        9775,
+        11051,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    29900,
+    0,
+    0,
+    0,
+    0,
+    0,
+    18530,
+    0
+  ],
+  "grandTotal": 48430,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "O&#39;HALLORAN, Paul",
+      "votes": 29900
+    },
+    {
+      "candidate": "RICHARDSON, Tim",
+      "votes": 18530
+    }
+  ]
+}

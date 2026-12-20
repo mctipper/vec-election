@@ -1,0 +1,423 @@
+{
+  "electorate": "Werribee",
+  "scrapedAt": "2026-12-19T21:00:11.016Z",
+  "candidates": [
+    {
+      "name": "HOPPER, Paul",
+      "party": "The West Party"
+    },
+    {
+      "name": "KUMAR, Tushar",
+      "party": "The Greens"
+    },
+    {
+      "name": "PATERAS, Paul",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "CLARK, Reece",
+      "party": "Liberal"
+    },
+    {
+      "name": "EMERSON, Matt",
+      "party": "Family First"
+    },
+    {
+      "name": "LISTER, John",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "ORCHARD, Jeremy",
+      "party": "Labour DLP"
+    },
+    {
+      "name": "MUNRO, Sue",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "RAIZADA, Monica Sharma",
+      "party": "Independent"
+    },
+    {
+      "name": "KAYAGURLA, Sandhya",
+      "party": "The Republican"
+    }
+  ],
+  "firstPreferences": [
+    4190,
+    5538,
+    12261,
+    13535,
+    1515,
+    11486,
+    388,
+    2784,
+    336,
+    169
+  ],
+  "totalFirstPreferences": 52202,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "KAYAGURLA, Sandhya",
+      "ballotPapers": 169,
+      "flows": [
+        {
+          "to": "HOPPER, Paul",
+          "votes": 12
+        },
+        {
+          "to": "KUMAR, Tushar",
+          "votes": 32
+        },
+        {
+          "to": "PATERAS, Paul",
+          "votes": 6
+        },
+        {
+          "to": "CLARK, Reece",
+          "votes": 19
+        },
+        {
+          "to": "EMERSON, Matt",
+          "votes": 13
+        },
+        {
+          "to": "LISTER, John",
+          "votes": 13
+        },
+        {
+          "to": "ORCHARD, Jeremy",
+          "votes": 4
+        },
+        {
+          "to": "MUNRO, Sue",
+          "votes": 14
+        },
+        {
+          "to": "RAIZADA, Monica Sharma",
+          "votes": 56
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "ORCHARD, Jeremy",
+      "ballotPapers": 392,
+      "flows": [
+        {
+          "to": "HOPPER, Paul",
+          "votes": 36
+        },
+        {
+          "to": "KUMAR, Tushar",
+          "votes": 75
+        },
+        {
+          "to": "PATERAS, Paul",
+          "votes": 22
+        },
+        {
+          "to": "CLARK, Reece",
+          "votes": 65
+        },
+        {
+          "to": "EMERSON, Matt",
+          "votes": 43
+        },
+        {
+          "to": "LISTER, John",
+          "votes": 100
+        },
+        {
+          "to": "MUNRO, Sue",
+          "votes": 35
+        },
+        {
+          "to": "RAIZADA, Monica Sharma",
+          "votes": 16
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "RAIZADA, Monica Sharma",
+      "ballotPapers": 408,
+      "flows": [
+        {
+          "to": "HOPPER, Paul",
+          "votes": 64
+        },
+        {
+          "to": "KUMAR, Tushar",
+          "votes": 84
+        },
+        {
+          "to": "PATERAS, Paul",
+          "votes": 14
+        },
+        {
+          "to": "CLARK, Reece",
+          "votes": 51
+        },
+        {
+          "to": "EMERSON, Matt",
+          "votes": 33
+        },
+        {
+          "to": "LISTER, John",
+          "votes": 58
+        },
+        {
+          "to": "MUNRO, Sue",
+          "votes": 104
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "EMERSON, Matt",
+      "ballotPapers": 1604,
+      "flows": [
+        {
+          "to": "HOPPER, Paul",
+          "votes": 361
+        },
+        {
+          "to": "KUMAR, Tushar",
+          "votes": 242
+        },
+        {
+          "to": "PATERAS, Paul",
+          "votes": 363
+        },
+        {
+          "to": "CLARK, Reece",
+          "votes": 231
+        },
+        {
+          "to": "LISTER, John",
+          "votes": 271
+        },
+        {
+          "to": "MUNRO, Sue",
+          "votes": 136
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "MUNRO, Sue",
+      "ballotPapers": 3073,
+      "flows": [
+        {
+          "to": "HOPPER, Paul",
+          "votes": 373
+        },
+        {
+          "to": "KUMAR, Tushar",
+          "votes": 1938
+        },
+        {
+          "to": "PATERAS, Paul",
+          "votes": 125
+        },
+        {
+          "to": "CLARK, Reece",
+          "votes": 170
+        },
+        {
+          "to": "LISTER, John",
+          "votes": 467
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "HOPPER, Paul",
+      "ballotPapers": 5036,
+      "flows": [
+        {
+          "to": "KUMAR, Tushar",
+          "votes": 1669
+        },
+        {
+          "to": "PATERAS, Paul",
+          "votes": 1084
+        },
+        {
+          "to": "CLARK, Reece",
+          "votes": 1279
+        },
+        {
+          "to": "LISTER, John",
+          "votes": 1004
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "KUMAR, Tushar",
+      "ballotPapers": 9578,
+      "flows": [
+        {
+          "to": "PATERAS, Paul",
+          "votes": 1402
+        },
+        {
+          "to": "CLARK, Reece",
+          "votes": 1785
+        },
+        {
+          "to": "LISTER, John",
+          "votes": 6391
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "PATERAS, Paul",
+      "ballotPapers": 15277,
+      "flows": [
+        {
+          "to": "CLARK, Reece",
+          "votes": 12870
+        },
+        {
+          "to": "LISTER, John",
+          "votes": 2407
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        4202,
+        5570,
+        12267,
+        13554,
+        1528,
+        11499,
+        392,
+        2798,
+        392,
+        0
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        4238,
+        5645,
+        12289,
+        13619,
+        1571,
+        11599,
+        0,
+        2833,
+        408,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        4302,
+        5729,
+        12303,
+        13670,
+        1604,
+        11657,
+        0,
+        2937,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        4663,
+        5971,
+        12666,
+        13901,
+        0,
+        11928,
+        0,
+        3073,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        5036,
+        7909,
+        12791,
+        14071,
+        0,
+        12395,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        9578,
+        13875,
+        15350,
+        0,
+        13399,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        0,
+        15277,
+        17135,
+        0,
+        19790,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    30005,
+    0,
+    22197,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 52202,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "CLARK, Reece",
+      "votes": 30005
+    },
+    {
+      "candidate": "LISTER, John",
+      "votes": 22197
+    }
+  ]
+}

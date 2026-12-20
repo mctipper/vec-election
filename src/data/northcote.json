@@ -1,0 +1,423 @@
+{
+  "electorate": "Northcote",
+  "scrapedAt": "2026-12-19T20:59:50.342Z",
+  "candidates": [
+    {
+      "name": "CIMBARO, Richard",
+      "party": "Family First"
+    },
+    {
+      "name": "PENMAN, Jim",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "LARKIN, Kath",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "PILLEY, Clive",
+      "party": "I&#39;m Voting to Avoid the Fine"
+    },
+    {
+      "name": "HILLMAN, Ian",
+      "party": "Independent"
+    },
+    {
+      "name": "BRADBURY, Christopher",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "AWAD, Lynda",
+      "party": "Liberal"
+    },
+    {
+      "name": "THEOPHANOUS, Kat",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "KAFEL, Hannah",
+      "party": "Free Palestine"
+    },
+    {
+      "name": "GOME, Campbell",
+      "party": "The Greens"
+    }
+  ],
+  "firstPreferences": [
+    440,
+    403,
+    6871,
+    168,
+    362,
+    2983,
+    7503,
+    10885,
+    168,
+    17445
+  ],
+  "totalFirstPreferences": 47228,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "PILLEY, Clive",
+      "ballotPapers": 168,
+      "flows": [
+        {
+          "to": "CIMBARO, Richard",
+          "votes": 33
+        },
+        {
+          "to": "PENMAN, Jim",
+          "votes": 13
+        },
+        {
+          "to": "LARKIN, Kath",
+          "votes": 11
+        },
+        {
+          "to": "HILLMAN, Ian",
+          "votes": 35
+        },
+        {
+          "to": "BRADBURY, Christopher",
+          "votes": 17
+        },
+        {
+          "to": "AWAD, Lynda",
+          "votes": 11
+        },
+        {
+          "to": "THEOPHANOUS, Kat",
+          "votes": 16
+        },
+        {
+          "to": "KAFEL, Hannah",
+          "votes": 14
+        },
+        {
+          "to": "GOME, Campbell",
+          "votes": 18
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "KAFEL, Hannah",
+      "ballotPapers": 182,
+      "flows": [
+        {
+          "to": "CIMBARO, Richard",
+          "votes": 15
+        },
+        {
+          "to": "PENMAN, Jim",
+          "votes": 6
+        },
+        {
+          "to": "LARKIN, Kath",
+          "votes": 33
+        },
+        {
+          "to": "HILLMAN, Ian",
+          "votes": 10
+        },
+        {
+          "to": "BRADBURY, Christopher",
+          "votes": 8
+        },
+        {
+          "to": "AWAD, Lynda",
+          "votes": 17
+        },
+        {
+          "to": "THEOPHANOUS, Kat",
+          "votes": 25
+        },
+        {
+          "to": "GOME, Campbell",
+          "votes": 68
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "HILLMAN, Ian",
+      "ballotPapers": 407,
+      "flows": [
+        {
+          "to": "CIMBARO, Richard",
+          "votes": 28
+        },
+        {
+          "to": "PENMAN, Jim",
+          "votes": 42
+        },
+        {
+          "to": "LARKIN, Kath",
+          "votes": 71
+        },
+        {
+          "to": "BRADBURY, Christopher",
+          "votes": 28
+        },
+        {
+          "to": "AWAD, Lynda",
+          "votes": 50
+        },
+        {
+          "to": "THEOPHANOUS, Kat",
+          "votes": 73
+        },
+        {
+          "to": "GOME, Campbell",
+          "votes": 115
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "PENMAN, Jim",
+      "ballotPapers": 464,
+      "flows": [
+        {
+          "to": "CIMBARO, Richard",
+          "votes": 88
+        },
+        {
+          "to": "LARKIN, Kath",
+          "votes": 29
+        },
+        {
+          "to": "BRADBURY, Christopher",
+          "votes": 163
+        },
+        {
+          "to": "AWAD, Lynda",
+          "votes": 109
+        },
+        {
+          "to": "THEOPHANOUS, Kat",
+          "votes": 32
+        },
+        {
+          "to": "GOME, Campbell",
+          "votes": 43
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "CIMBARO, Richard",
+      "ballotPapers": 604,
+      "flows": [
+        {
+          "to": "LARKIN, Kath",
+          "votes": 250
+        },
+        {
+          "to": "BRADBURY, Christopher",
+          "votes": 140
+        },
+        {
+          "to": "AWAD, Lynda",
+          "votes": 99
+        },
+        {
+          "to": "THEOPHANOUS, Kat",
+          "votes": 48
+        },
+        {
+          "to": "GOME, Campbell",
+          "votes": 67
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "BRADBURY, Christopher",
+      "ballotPapers": 3339,
+      "flows": [
+        {
+          "to": "LARKIN, Kath",
+          "votes": 303
+        },
+        {
+          "to": "AWAD, Lynda",
+          "votes": 2669
+        },
+        {
+          "to": "THEOPHANOUS, Kat",
+          "votes": 164
+        },
+        {
+          "to": "GOME, Campbell",
+          "votes": 203
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "LARKIN, Kath",
+      "ballotPapers": 7568,
+      "flows": [
+        {
+          "to": "AWAD, Lynda",
+          "votes": 490
+        },
+        {
+          "to": "THEOPHANOUS, Kat",
+          "votes": 601
+        },
+        {
+          "to": "GOME, Campbell",
+          "votes": 6477
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "AWAD, Lynda",
+      "ballotPapers": 10948,
+      "flows": [
+        {
+          "to": "THEOPHANOUS, Kat",
+          "votes": 6874
+        },
+        {
+          "to": "GOME, Campbell",
+          "votes": 4074
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        473,
+        416,
+        6882,
+        0,
+        397,
+        3000,
+        7514,
+        10901,
+        182,
+        17463
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        488,
+        422,
+        6915,
+        0,
+        407,
+        3008,
+        7531,
+        10926,
+        0,
+        17531
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        516,
+        464,
+        6986,
+        0,
+        0,
+        3036,
+        7581,
+        10999,
+        0,
+        17646
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        604,
+        0,
+        7015,
+        0,
+        0,
+        3199,
+        7690,
+        11031,
+        0,
+        17689
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        0,
+        7265,
+        0,
+        0,
+        3339,
+        7789,
+        11079,
+        0,
+        17756
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        0,
+        7568,
+        0,
+        0,
+        0,
+        10458,
+        11243,
+        0,
+        17959
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10948,
+        11844,
+        0,
+        24436
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    18718,
+    0,
+    28510
+  ],
+  "grandTotal": 47228,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "THEOPHANOUS, Kat",
+      "votes": 18718
+    },
+    {
+      "candidate": "GOME, Campbell",
+      "votes": 28510
+    }
+  ]
+}

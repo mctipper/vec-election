@@ -1,0 +1,179 @@
+{
+  "electorate": "Narracan",
+  "scrapedAt": "2026-12-19T20:59:46.221Z",
+  "candidates": [
+    {
+      "name": "DETHLEFS, Geoff",
+      "party": "Family First"
+    },
+    {
+      "name": "FARNHAM, Wayne",
+      "party": "Liberal"
+    },
+    {
+      "name": "WEAVER, Alyssa",
+      "party": "The Greens"
+    },
+    {
+      "name": "PAGE, Moss",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "LUCAS, Ben",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "LANGLEY, Jannette",
+      "party": "Australian Labor Party"
+    }
+  ],
+  "firstPreferences": [
+    1570,
+    17789,
+    5090,
+    1210,
+    19743,
+    4850
+  ],
+  "totalFirstPreferences": 50252,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "PAGE, Moss",
+      "ballotPapers": 1210,
+      "flows": [
+        {
+          "to": "DETHLEFS, Geoff",
+          "votes": 74
+        },
+        {
+          "to": "FARNHAM, Wayne",
+          "votes": 58
+        },
+        {
+          "to": "WEAVER, Alyssa",
+          "votes": 912
+        },
+        {
+          "to": "LUCAS, Ben",
+          "votes": 49
+        },
+        {
+          "to": "LANGLEY, Jannette",
+          "votes": 117
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "DETHLEFS, Geoff",
+      "ballotPapers": 1644,
+      "flows": [
+        {
+          "to": "FARNHAM, Wayne",
+          "votes": 428
+        },
+        {
+          "to": "WEAVER, Alyssa",
+          "votes": 263
+        },
+        {
+          "to": "LUCAS, Ben",
+          "votes": 829
+        },
+        {
+          "to": "LANGLEY, Jannette",
+          "votes": 124
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "LANGLEY, Jannette",
+      "ballotPapers": 5091,
+      "flows": [
+        {
+          "to": "FARNHAM, Wayne",
+          "votes": 895
+        },
+        {
+          "to": "WEAVER, Alyssa",
+          "votes": 3736
+        },
+        {
+          "to": "LUCAS, Ben",
+          "votes": 460
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "WEAVER, Alyssa",
+      "ballotPapers": 10001,
+      "flows": [
+        {
+          "to": "FARNHAM, Wayne",
+          "votes": 8881
+        },
+        {
+          "to": "LUCAS, Ben",
+          "votes": 1120
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1644,
+        17847,
+        6002,
+        0,
+        19792,
+        4967
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        0,
+        18275,
+        6265,
+        0,
+        20621,
+        5091
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        19170,
+        10001,
+        0,
+        21081,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    28051,
+    0,
+    0,
+    22201,
+    0
+  ],
+  "grandTotal": 50252,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "FARNHAM, Wayne",
+      "votes": 28051
+    },
+    {
+      "candidate": "LUCAS, Ben",
+      "votes": 22201
+    }
+  ]
+}

@@ -9,7 +9,7 @@
  * This script scrapes ONE electorate at a time (or all via 'all') to avoid spamming VEC websites.
  * Re-runable: if the website changes you fix the parser in this one file and re-run.
  *
- * Output: structured JSON at .scratch/vec-election/data/<slug>.json
+ * Output: structured JSON at src/data/<slug>.json
  */
 
 import {
@@ -20,7 +20,7 @@ import {
 } from "node:fs";
 import { join } from "node:path";
 
-const DATA_DIR = join(process.cwd(), ".scratch", "vec-election", "data");
+const DATA_DIR = join(process.cwd(), "src", "data");
 const INDEX_PATH = join(process.cwd(), "2026-electorates.json");
 
 // Default practice electorate (single run).

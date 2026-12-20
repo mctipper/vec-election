@@ -1,0 +1,289 @@
+{
+  "electorate": "Lowan",
+  "scrapedAt": "2026-12-19T20:59:35.978Z",
+  "candidates": [
+    {
+      "name": "BUTLER, Kieran",
+      "party": "Independent"
+    },
+    {
+      "name": "HYSLOP, Karen",
+      "party": "Australian Democrats"
+    },
+    {
+      "name": "KEALY, Emma",
+      "party": "The Nationals"
+    },
+    {
+      "name": "PAVLOVICH, Sue",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "ELMES, Lee-Ann",
+      "party": "Family First"
+    },
+    {
+      "name": "PARTRIDGE, Andrew",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "DOWNEY, Jos",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "MORAN, Jeff",
+      "party": "The Greens"
+    }
+  ],
+  "firstPreferences": [
+    875,
+    780,
+    18830,
+    3635,
+    1010,
+    14849,
+    534,
+    3681
+  ],
+  "totalFirstPreferences": 44194,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "DOWNEY, Jos",
+      "ballotPapers": 534,
+      "flows": [
+        {
+          "to": "BUTLER, Kieran",
+          "votes": 12
+        },
+        {
+          "to": "HYSLOP, Karen",
+          "votes": 55
+        },
+        {
+          "to": "KEALY, Emma",
+          "votes": 32
+        },
+        {
+          "to": "PAVLOVICH, Sue",
+          "votes": 37
+        },
+        {
+          "to": "ELMES, Lee-Ann",
+          "votes": 24
+        },
+        {
+          "to": "PARTRIDGE, Andrew",
+          "votes": 22
+        },
+        {
+          "to": "MORAN, Jeff",
+          "votes": 352
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "HYSLOP, Karen",
+      "ballotPapers": 835,
+      "flows": [
+        {
+          "to": "BUTLER, Kieran",
+          "votes": 106
+        },
+        {
+          "to": "KEALY, Emma",
+          "votes": 241
+        },
+        {
+          "to": "PAVLOVICH, Sue",
+          "votes": 115
+        },
+        {
+          "to": "ELMES, Lee-Ann",
+          "votes": 67
+        },
+        {
+          "to": "PARTRIDGE, Andrew",
+          "votes": 75
+        },
+        {
+          "to": "MORAN, Jeff",
+          "votes": 231
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "BUTLER, Kieran",
+      "ballotPapers": 993,
+      "flows": [
+        {
+          "to": "KEALY, Emma",
+          "votes": 494
+        },
+        {
+          "to": "PAVLOVICH, Sue",
+          "votes": 123
+        },
+        {
+          "to": "ELMES, Lee-Ann",
+          "votes": 106
+        },
+        {
+          "to": "PARTRIDGE, Andrew",
+          "votes": 117
+        },
+        {
+          "to": "MORAN, Jeff",
+          "votes": 153
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "ELMES, Lee-Ann",
+      "ballotPapers": 1207,
+      "flows": [
+        {
+          "to": "KEALY, Emma",
+          "votes": 389
+        },
+        {
+          "to": "PAVLOVICH, Sue",
+          "votes": 147
+        },
+        {
+          "to": "PARTRIDGE, Andrew",
+          "votes": 493
+        },
+        {
+          "to": "MORAN, Jeff",
+          "votes": 178
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "PAVLOVICH, Sue",
+      "ballotPapers": 4057,
+      "flows": [
+        {
+          "to": "KEALY, Emma",
+          "votes": 1183
+        },
+        {
+          "to": "PARTRIDGE, Andrew",
+          "votes": 494
+        },
+        {
+          "to": "MORAN, Jeff",
+          "votes": 2380
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "MORAN, Jeff",
+      "ballotPapers": 6975,
+      "flows": [
+        {
+          "to": "KEALY, Emma",
+          "votes": 6006
+        },
+        {
+          "to": "PARTRIDGE, Andrew",
+          "votes": 969
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        887,
+        835,
+        18862,
+        3672,
+        1034,
+        14871,
+        0,
+        4033
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        993,
+        0,
+        19103,
+        3787,
+        1101,
+        14946,
+        0,
+        4264
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        0,
+        19597,
+        3910,
+        1207,
+        15063,
+        0,
+        4417
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        0,
+        19986,
+        4057,
+        0,
+        15556,
+        0,
+        4595
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        0,
+        21169,
+        0,
+        0,
+        16050,
+        0,
+        6975
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    27175,
+    0,
+    0,
+    17019,
+    0,
+    0
+  ],
+  "grandTotal": 44194,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "KEALY, Emma",
+      "votes": 27175
+    },
+    {
+      "candidate": "PARTRIDGE, Andrew",
+      "votes": 17019
+    }
+  ]
+}

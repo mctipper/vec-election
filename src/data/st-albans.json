@@ -1,0 +1,353 @@
+{
+  "electorate": "St Albans",
+  "scrapedAt": "2026-12-19T21:00:04.962Z",
+  "candidates": [
+    {
+      "name": "WALKER, Lu&#226;n",
+      "party": "The West Party"
+    },
+    {
+      "name": "HUYNH, Thuc Bao",
+      "party": "The Greens"
+    },
+    {
+      "name": "NGUYEN, Leanna",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "SULEYMAN, Natalie",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "DUNSTAN, Rob",
+      "party": "Liberal"
+    },
+    {
+      "name": "JANTEN, Kerry",
+      "party": "Independent"
+    },
+    {
+      "name": "HAKIZIMANA, Alex",
+      "party": "Family First"
+    },
+    {
+      "name": "COWELL, John",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "DAVINDER KAUR",
+      "party": "The Republican"
+    }
+  ],
+  "firstPreferences": [
+    1496,
+    4555,
+    2702,
+    11336,
+    9878,
+    272,
+    744,
+    6908,
+    182
+  ],
+  "totalFirstPreferences": 38073,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "DAVINDER KAUR",
+      "ballotPapers": 182,
+      "flows": [
+        {
+          "to": "WALKER, Lu&#226;n",
+          "votes": 35
+        },
+        {
+          "to": "HUYNH, Thuc Bao",
+          "votes": 18
+        },
+        {
+          "to": "NGUYEN, Leanna",
+          "votes": 7
+        },
+        {
+          "to": "SULEYMAN, Natalie",
+          "votes": 17
+        },
+        {
+          "to": "DUNSTAN, Rob",
+          "votes": 16
+        },
+        {
+          "to": "JANTEN, Kerry",
+          "votes": 15
+        },
+        {
+          "to": "HAKIZIMANA, Alex",
+          "votes": 22
+        },
+        {
+          "to": "COWELL, John",
+          "votes": 52
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "JANTEN, Kerry",
+      "ballotPapers": 287,
+      "flows": [
+        {
+          "to": "WALKER, Lu&#226;n",
+          "votes": 49
+        },
+        {
+          "to": "HUYNH, Thuc Bao",
+          "votes": 44
+        },
+        {
+          "to": "NGUYEN, Leanna",
+          "votes": 29
+        },
+        {
+          "to": "SULEYMAN, Natalie",
+          "votes": 26
+        },
+        {
+          "to": "DUNSTAN, Rob",
+          "votes": 64
+        },
+        {
+          "to": "HAKIZIMANA, Alex",
+          "votes": 48
+        },
+        {
+          "to": "COWELL, John",
+          "votes": 27
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "HAKIZIMANA, Alex",
+      "ballotPapers": 814,
+      "flows": [
+        {
+          "to": "WALKER, Lu&#226;n",
+          "votes": 140
+        },
+        {
+          "to": "HUYNH, Thuc Bao",
+          "votes": 108
+        },
+        {
+          "to": "NGUYEN, Leanna",
+          "votes": 84
+        },
+        {
+          "to": "SULEYMAN, Natalie",
+          "votes": 126
+        },
+        {
+          "to": "DUNSTAN, Rob",
+          "votes": 115
+        },
+        {
+          "to": "COWELL, John",
+          "votes": 241
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "WALKER, Lu&#226;n",
+      "ballotPapers": 1720,
+      "flows": [
+        {
+          "to": "HUYNH, Thuc Bao",
+          "votes": 858
+        },
+        {
+          "to": "NGUYEN, Leanna",
+          "votes": 318
+        },
+        {
+          "to": "SULEYMAN, Natalie",
+          "votes": 162
+        },
+        {
+          "to": "DUNSTAN, Rob",
+          "votes": 207
+        },
+        {
+          "to": "COWELL, John",
+          "votes": 175
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "NGUYEN, Leanna",
+      "ballotPapers": 3140,
+      "flows": [
+        {
+          "to": "HUYNH, Thuc Bao",
+          "votes": 2234
+        },
+        {
+          "to": "SULEYMAN, Natalie",
+          "votes": 491
+        },
+        {
+          "to": "DUNSTAN, Rob",
+          "votes": 271
+        },
+        {
+          "to": "COWELL, John",
+          "votes": 144
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "COWELL, John",
+      "ballotPapers": 7547,
+      "flows": [
+        {
+          "to": "HUYNH, Thuc Bao",
+          "votes": 1262
+        },
+        {
+          "to": "SULEYMAN, Natalie",
+          "votes": 529
+        },
+        {
+          "to": "DUNSTAN, Rob",
+          "votes": 5756
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "HUYNH, Thuc Bao",
+      "ballotPapers": 9079,
+      "flows": [
+        {
+          "to": "SULEYMAN, Natalie",
+          "votes": 6732
+        },
+        {
+          "to": "DUNSTAN, Rob",
+          "votes": 2347
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1531,
+        4573,
+        2709,
+        11353,
+        9894,
+        287,
+        766,
+        6960,
+        0
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1580,
+        4617,
+        2738,
+        11379,
+        9958,
+        0,
+        814,
+        6987,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        1720,
+        4725,
+        2822,
+        11505,
+        10073,
+        0,
+        0,
+        7228,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        5583,
+        3140,
+        11667,
+        10280,
+        0,
+        0,
+        7403,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        7817,
+        0,
+        12158,
+        10551,
+        0,
+        0,
+        7547,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        9079,
+        0,
+        12687,
+        16307,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    19419,
+    18654,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 38073,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "SULEYMAN, Natalie",
+      "votes": 19419
+    },
+    {
+      "candidate": "DUNSTAN, Rob",
+      "votes": 18654
+    }
+  ]
+}

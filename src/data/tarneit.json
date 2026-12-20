@@ -1,0 +1,577 @@
+{
+  "electorate": "Tarneit",
+  "scrapedAt": "2026-12-19T21:00:07.333Z",
+  "candidates": [
+    {
+      "name": "MOINUDDIN, Aijaz",
+      "party": "Independent"
+    },
+    {
+      "name": "WIGHT, Dylan",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "ISLAM, SM Zaberul",
+      "party": "Independent"
+    },
+    {
+      "name": "ELSBURY, Andrew",
+      "party": "The West Party"
+    },
+    {
+      "name": "VAN KEULEN, Leah",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "NIYONGABIRE, Horizana",
+      "party": "Family First"
+    },
+    {
+      "name": "AHMED, Rahima Ibrahim",
+      "party": "Independent"
+    },
+    {
+      "name": "RAHN, Maurita",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "VILLAGONZALO, Walter",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "RIFAI, A. Raheem",
+      "party": "The Greens"
+    },
+    {
+      "name": "UPPARLAPALLE, Venkat Ram",
+      "party": "Liberal"
+    },
+    {
+      "name": "SUDHAGANI, Sindhu",
+      "party": "The Republican"
+    }
+  ],
+  "firstPreferences": [
+    669,
+    10767,
+    264,
+    1933,
+    2069,
+    986,
+    285,
+    469,
+    9683,
+    7714,
+    14073,
+    346
+  ],
+  "totalFirstPreferences": 49258,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "ISLAM, SM Zaberul",
+      "ballotPapers": 264,
+      "flows": [
+        {
+          "to": "MOINUDDIN, Aijaz",
+          "votes": 46
+        },
+        {
+          "to": "WIGHT, Dylan",
+          "votes": 64
+        },
+        {
+          "to": "ELSBURY, Andrew",
+          "votes": 16
+        },
+        {
+          "to": "VAN KEULEN, Leah",
+          "votes": 13
+        },
+        {
+          "to": "NIYONGABIRE, Horizana",
+          "votes": 13
+        },
+        {
+          "to": "AHMED, Rahima Ibrahim",
+          "votes": 64
+        },
+        {
+          "to": "RAHN, Maurita",
+          "votes": 5
+        },
+        {
+          "to": "VILLAGONZALO, Walter",
+          "votes": 2
+        },
+        {
+          "to": "RIFAI, A. Raheem",
+          "votes": 34
+        },
+        {
+          "to": "UPPARLAPALLE, Venkat Ram",
+          "votes": 7
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "SUDHAGANI, Sindhu",
+      "ballotPapers": 346,
+      "flows": [
+        {
+          "to": "MOINUDDIN, Aijaz",
+          "votes": 15
+        },
+        {
+          "to": "WIGHT, Dylan",
+          "votes": 35
+        },
+        {
+          "to": "ELSBURY, Andrew",
+          "votes": 25
+        },
+        {
+          "to": "VAN KEULEN, Leah",
+          "votes": 13
+        },
+        {
+          "to": "NIYONGABIRE, Horizana",
+          "votes": 22
+        },
+        {
+          "to": "AHMED, Rahima Ibrahim",
+          "votes": 7
+        },
+        {
+          "to": "RAHN, Maurita",
+          "votes": 11
+        },
+        {
+          "to": "VILLAGONZALO, Walter",
+          "votes": 18
+        },
+        {
+          "to": "RIFAI, A. Raheem",
+          "votes": 41
+        },
+        {
+          "to": "UPPARLAPALLE, Venkat Ram",
+          "votes": 159
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "AHMED, Rahima Ibrahim",
+      "ballotPapers": 356,
+      "flows": [
+        {
+          "to": "MOINUDDIN, Aijaz",
+          "votes": 86
+        },
+        {
+          "to": "WIGHT, Dylan",
+          "votes": 47
+        },
+        {
+          "to": "ELSBURY, Andrew",
+          "votes": 19
+        },
+        {
+          "to": "VAN KEULEN, Leah",
+          "votes": 9
+        },
+        {
+          "to": "NIYONGABIRE, Horizana",
+          "votes": 26
+        },
+        {
+          "to": "RAHN, Maurita",
+          "votes": 26
+        },
+        {
+          "to": "VILLAGONZALO, Walter",
+          "votes": 7
+        },
+        {
+          "to": "RIFAI, A. Raheem",
+          "votes": 123
+        },
+        {
+          "to": "UPPARLAPALLE, Venkat Ram",
+          "votes": 13
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "RAHN, Maurita",
+      "ballotPapers": 511,
+      "flows": [
+        {
+          "to": "MOINUDDIN, Aijaz",
+          "votes": 29
+        },
+        {
+          "to": "WIGHT, Dylan",
+          "votes": 49
+        },
+        {
+          "to": "ELSBURY, Andrew",
+          "votes": 63
+        },
+        {
+          "to": "VAN KEULEN, Leah",
+          "votes": 55
+        },
+        {
+          "to": "NIYONGABIRE, Horizana",
+          "votes": 72
+        },
+        {
+          "to": "VILLAGONZALO, Walter",
+          "votes": 63
+        },
+        {
+          "to": "RIFAI, A. Raheem",
+          "votes": 140
+        },
+        {
+          "to": "UPPARLAPALLE, Venkat Ram",
+          "votes": 40
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "MOINUDDIN, Aijaz",
+      "ballotPapers": 845,
+      "flows": [
+        {
+          "to": "WIGHT, Dylan",
+          "votes": 415
+        },
+        {
+          "to": "ELSBURY, Andrew",
+          "votes": 63
+        },
+        {
+          "to": "VAN KEULEN, Leah",
+          "votes": 47
+        },
+        {
+          "to": "NIYONGABIRE, Horizana",
+          "votes": 42
+        },
+        {
+          "to": "VILLAGONZALO, Walter",
+          "votes": 19
+        },
+        {
+          "to": "RIFAI, A. Raheem",
+          "votes": 216
+        },
+        {
+          "to": "UPPARLAPALLE, Venkat Ram",
+          "votes": 43
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "NIYONGABIRE, Horizana",
+      "ballotPapers": 1161,
+      "flows": [
+        {
+          "to": "WIGHT, Dylan",
+          "votes": 166
+        },
+        {
+          "to": "ELSBURY, Andrew",
+          "votes": 153
+        },
+        {
+          "to": "VAN KEULEN, Leah",
+          "votes": 151
+        },
+        {
+          "to": "VILLAGONZALO, Walter",
+          "votes": 345
+        },
+        {
+          "to": "RIFAI, A. Raheem",
+          "votes": 177
+        },
+        {
+          "to": "UPPARLAPALLE, Venkat Ram",
+          "votes": 169
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "ELSBURY, Andrew",
+      "ballotPapers": 2272,
+      "flows": [
+        {
+          "to": "WIGHT, Dylan",
+          "votes": 515
+        },
+        {
+          "to": "VAN KEULEN, Leah",
+          "votes": 327
+        },
+        {
+          "to": "VILLAGONZALO, Walter",
+          "votes": 420
+        },
+        {
+          "to": "RIFAI, A. Raheem",
+          "votes": 313
+        },
+        {
+          "to": "UPPARLAPALLE, Venkat Ram",
+          "votes": 697
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "VAN KEULEN, Leah",
+      "ballotPapers": 2684,
+      "flows": [
+        {
+          "to": "WIGHT, Dylan",
+          "votes": 600
+        },
+        {
+          "to": "VILLAGONZALO, Walter",
+          "votes": 245
+        },
+        {
+          "to": "RIFAI, A. Raheem",
+          "votes": 1580
+        },
+        {
+          "to": "UPPARLAPALLE, Venkat Ram",
+          "votes": 259
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "excluded": "RIFAI, A. Raheem",
+      "ballotPapers": 10338,
+      "flows": [
+        {
+          "to": "WIGHT, Dylan",
+          "votes": 7448
+        },
+        {
+          "to": "VILLAGONZALO, Walter",
+          "votes": 706
+        },
+        {
+          "to": "UPPARLAPALLE, Venkat Ram",
+          "votes": 2184
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "excluded": "VILLAGONZALO, Walter",
+      "ballotPapers": 11508,
+      "flows": [
+        {
+          "to": "WIGHT, Dylan",
+          "votes": 2247
+        },
+        {
+          "to": "UPPARLAPALLE, Venkat Ram",
+          "votes": 9261
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        715,
+        10831,
+        0,
+        1949,
+        2082,
+        999,
+        349,
+        474,
+        9685,
+        7748,
+        14080,
+        346
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        730,
+        10866,
+        0,
+        1974,
+        2095,
+        1021,
+        356,
+        485,
+        9703,
+        7789,
+        14239,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        816,
+        10913,
+        0,
+        1993,
+        2104,
+        1047,
+        0,
+        511,
+        9710,
+        7912,
+        14252,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        845,
+        10962,
+        0,
+        2056,
+        2159,
+        1119,
+        0,
+        0,
+        9773,
+        8052,
+        14292,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        11377,
+        0,
+        2119,
+        2206,
+        1161,
+        0,
+        0,
+        9792,
+        8268,
+        14335,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        11543,
+        0,
+        2272,
+        2357,
+        0,
+        0,
+        0,
+        10137,
+        8445,
+        14504,
+        0
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        12058,
+        0,
+        0,
+        2684,
+        0,
+        0,
+        0,
+        10557,
+        8758,
+        15201,
+        0
+      ]
+    },
+    {
+      "afterRound": 8,
+      "totals": [
+        0,
+        12658,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10802,
+        10338,
+        15460,
+        0
+      ]
+    },
+    {
+      "afterRound": 9,
+      "totals": [
+        0,
+        20106,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11508,
+        0,
+        17644,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    22353,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    26905,
+    0
+  ],
+  "grandTotal": 49258,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "WIGHT, Dylan",
+      "votes": 22353
+    },
+    {
+      "candidate": "UPPARLAPALLE, Venkat Ram",
+      "votes": 26905
+    }
+  ]
+}

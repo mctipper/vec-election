@@ -1,0 +1,353 @@
+{
+  "electorate": "Williamstown",
+  "scrapedAt": "2026-12-19T21:00:11.725Z",
+  "candidates": [
+    {
+      "name": "MARTIN, Oskar",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "HOCKING, Ben",
+      "party": "The Greens"
+    },
+    {
+      "name": "O&#39;REGAN, Bruce",
+      "party": "Family First"
+    },
+    {
+      "name": "LOUGHNAN, Catherine",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "YARRA, Sagar Reddy",
+      "party": "The Republican"
+    },
+    {
+      "name": "GANNON, Gill",
+      "party": "The West Party"
+    },
+    {
+      "name": "HORNE, Melissa",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "BRIFFA, Tony",
+      "party": "Independent"
+    },
+    {
+      "name": "LINDEMANN, Paul",
+      "party": "Liberal"
+    }
+  ],
+  "firstPreferences": [
+    3082,
+    7433,
+    607,
+    6870,
+    69,
+    3364,
+    9121,
+    3281,
+    9417
+  ],
+  "totalFirstPreferences": 43244,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "YARRA, Sagar Reddy",
+      "ballotPapers": 69,
+      "flows": [
+        {
+          "to": "MARTIN, Oskar",
+          "votes": 9
+        },
+        {
+          "to": "HOCKING, Ben",
+          "votes": 3
+        },
+        {
+          "to": "O&#39;REGAN, Bruce",
+          "votes": 6
+        },
+        {
+          "to": "LOUGHNAN, Catherine",
+          "votes": 11
+        },
+        {
+          "to": "GANNON, Gill",
+          "votes": 23
+        },
+        {
+          "to": "HORNE, Melissa",
+          "votes": 7
+        },
+        {
+          "to": "BRIFFA, Tony",
+          "votes": 4
+        },
+        {
+          "to": "LINDEMANN, Paul",
+          "votes": 6
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "O&#39;REGAN, Bruce",
+      "ballotPapers": 613,
+      "flows": [
+        {
+          "to": "MARTIN, Oskar",
+          "votes": 50
+        },
+        {
+          "to": "HOCKING, Ben",
+          "votes": 91
+        },
+        {
+          "to": "LOUGHNAN, Catherine",
+          "votes": 218
+        },
+        {
+          "to": "GANNON, Gill",
+          "votes": 94
+        },
+        {
+          "to": "HORNE, Melissa",
+          "votes": 45
+        },
+        {
+          "to": "BRIFFA, Tony",
+          "votes": 31
+        },
+        {
+          "to": "LINDEMANN, Paul",
+          "votes": 84
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "MARTIN, Oskar",
+      "ballotPapers": 3141,
+      "flows": [
+        {
+          "to": "HOCKING, Ben",
+          "votes": 2472
+        },
+        {
+          "to": "LOUGHNAN, Catherine",
+          "votes": 49
+        },
+        {
+          "to": "GANNON, Gill",
+          "votes": 145
+        },
+        {
+          "to": "HORNE, Melissa",
+          "votes": 227
+        },
+        {
+          "to": "BRIFFA, Tony",
+          "votes": 198
+        },
+        {
+          "to": "LINDEMANN, Paul",
+          "votes": 50
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "BRIFFA, Tony",
+      "ballotPapers": 3514,
+      "flows": [
+        {
+          "to": "HOCKING, Ben",
+          "votes": 1123
+        },
+        {
+          "to": "LOUGHNAN, Catherine",
+          "votes": 219
+        },
+        {
+          "to": "GANNON, Gill",
+          "votes": 1180
+        },
+        {
+          "to": "HORNE, Melissa",
+          "votes": 607
+        },
+        {
+          "to": "LINDEMANN, Paul",
+          "votes": 385
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "GANNON, Gill",
+      "ballotPapers": 4806,
+      "flows": [
+        {
+          "to": "HOCKING, Ben",
+          "votes": 2546
+        },
+        {
+          "to": "LOUGHNAN, Catherine",
+          "votes": 603
+        },
+        {
+          "to": "HORNE, Melissa",
+          "votes": 941
+        },
+        {
+          "to": "LINDEMANN, Paul",
+          "votes": 716
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "LOUGHNAN, Catherine",
+      "ballotPapers": 7970,
+      "flows": [
+        {
+          "to": "HOCKING, Ben",
+          "votes": 1170
+        },
+        {
+          "to": "HORNE, Melissa",
+          "votes": 498
+        },
+        {
+          "to": "LINDEMANN, Paul",
+          "votes": 6302
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "HORNE, Melissa",
+      "ballotPapers": 11446,
+      "flows": [
+        {
+          "to": "HOCKING, Ben",
+          "votes": 9823
+        },
+        {
+          "to": "LINDEMANN, Paul",
+          "votes": 1623
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        3091,
+        7436,
+        613,
+        6881,
+        0,
+        3387,
+        9128,
+        3285,
+        9423
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        3141,
+        7527,
+        0,
+        7099,
+        0,
+        3481,
+        9173,
+        3316,
+        9507
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        9999,
+        0,
+        7148,
+        0,
+        3626,
+        9400,
+        3514,
+        9557
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        11122,
+        0,
+        7367,
+        0,
+        4806,
+        10007,
+        0,
+        9942
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        13668,
+        0,
+        7970,
+        0,
+        0,
+        10948,
+        0,
+        10658
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        14838,
+        0,
+        0,
+        0,
+        0,
+        11446,
+        0,
+        16960
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    24661,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    18583
+  ],
+  "grandTotal": 43244,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "HOCKING, Ben",
+      "votes": 24661
+    },
+    {
+      "candidate": "LINDEMANN, Paul",
+      "votes": 18583
+    }
+  ]
+}

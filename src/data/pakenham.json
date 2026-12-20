@@ -1,0 +1,423 @@
+{
+  "electorate": "Pakenham",
+  "scrapedAt": "2026-12-19T20:59:52.791Z",
+  "candidates": [
+    {
+      "name": "HAMALAINEN, Jesse",
+      "party": "Labour DLP"
+    },
+    {
+      "name": "FRENCH, Raymond",
+      "party": "Independent"
+    },
+    {
+      "name": "HANDS, Kate",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "OGDEN, Lucas",
+      "party": "Independent"
+    },
+    {
+      "name": "GRIGG, Stephanie",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "SOLIVEN, Alessandra",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "DYSON, Radmila",
+      "party": "Liberal"
+    },
+    {
+      "name": "YAWARI, Nasser",
+      "party": "The Greens"
+    },
+    {
+      "name": "PICKERING, Warren",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "DAVIES, Stephanie",
+      "party": "Independent"
+    }
+  ],
+  "firstPreferences": [
+    944,
+    411,
+    704,
+    526,
+    1072,
+    6611,
+    15494,
+    5970,
+    15384,
+    543
+  ],
+  "totalFirstPreferences": 47659,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "FRENCH, Raymond",
+      "ballotPapers": 411,
+      "flows": [
+        {
+          "to": "HAMALAINEN, Jesse",
+          "votes": 40
+        },
+        {
+          "to": "HANDS, Kate",
+          "votes": 41
+        },
+        {
+          "to": "OGDEN, Lucas",
+          "votes": 129
+        },
+        {
+          "to": "GRIGG, Stephanie",
+          "votes": 16
+        },
+        {
+          "to": "SOLIVEN, Alessandra",
+          "votes": 22
+        },
+        {
+          "to": "DYSON, Radmila",
+          "votes": 32
+        },
+        {
+          "to": "YAWARI, Nasser",
+          "votes": 23
+        },
+        {
+          "to": "PICKERING, Warren",
+          "votes": 42
+        },
+        {
+          "to": "DAVIES, Stephanie",
+          "votes": 66
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "DAVIES, Stephanie",
+      "ballotPapers": 609,
+      "flows": [
+        {
+          "to": "HAMALAINEN, Jesse",
+          "votes": 24
+        },
+        {
+          "to": "HANDS, Kate",
+          "votes": 40
+        },
+        {
+          "to": "OGDEN, Lucas",
+          "votes": 207
+        },
+        {
+          "to": "GRIGG, Stephanie",
+          "votes": 45
+        },
+        {
+          "to": "SOLIVEN, Alessandra",
+          "votes": 37
+        },
+        {
+          "to": "DYSON, Radmila",
+          "votes": 61
+        },
+        {
+          "to": "YAWARI, Nasser",
+          "votes": 63
+        },
+        {
+          "to": "PICKERING, Warren",
+          "votes": 132
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "HANDS, Kate",
+      "ballotPapers": 785,
+      "flows": [
+        {
+          "to": "HAMALAINEN, Jesse",
+          "votes": 98
+        },
+        {
+          "to": "OGDEN, Lucas",
+          "votes": 122
+        },
+        {
+          "to": "GRIGG, Stephanie",
+          "votes": 67
+        },
+        {
+          "to": "SOLIVEN, Alessandra",
+          "votes": 46
+        },
+        {
+          "to": "DYSON, Radmila",
+          "votes": 190
+        },
+        {
+          "to": "YAWARI, Nasser",
+          "votes": 69
+        },
+        {
+          "to": "PICKERING, Warren",
+          "votes": 193
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "OGDEN, Lucas",
+      "ballotPapers": 984,
+      "flows": [
+        {
+          "to": "HAMALAINEN, Jesse",
+          "votes": 120
+        },
+        {
+          "to": "GRIGG, Stephanie",
+          "votes": 320
+        },
+        {
+          "to": "SOLIVEN, Alessandra",
+          "votes": 94
+        },
+        {
+          "to": "DYSON, Radmila",
+          "votes": 135
+        },
+        {
+          "to": "YAWARI, Nasser",
+          "votes": 222
+        },
+        {
+          "to": "PICKERING, Warren",
+          "votes": 93
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "HAMALAINEN, Jesse",
+      "ballotPapers": 1226,
+      "flows": [
+        {
+          "to": "GRIGG, Stephanie",
+          "votes": 401
+        },
+        {
+          "to": "SOLIVEN, Alessandra",
+          "votes": 341
+        },
+        {
+          "to": "DYSON, Radmila",
+          "votes": 182
+        },
+        {
+          "to": "YAWARI, Nasser",
+          "votes": 159
+        },
+        {
+          "to": "PICKERING, Warren",
+          "votes": 143
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "GRIGG, Stephanie",
+      "ballotPapers": 1921,
+      "flows": [
+        {
+          "to": "SOLIVEN, Alessandra",
+          "votes": 518
+        },
+        {
+          "to": "DYSON, Radmila",
+          "votes": 188
+        },
+        {
+          "to": "YAWARI, Nasser",
+          "votes": 1110
+        },
+        {
+          "to": "PICKERING, Warren",
+          "votes": 105
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "YAWARI, Nasser",
+      "ballotPapers": 7616,
+      "flows": [
+        {
+          "to": "SOLIVEN, Alessandra",
+          "votes": 5418
+        },
+        {
+          "to": "DYSON, Radmila",
+          "votes": 1533
+        },
+        {
+          "to": "PICKERING, Warren",
+          "votes": 665
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "SOLIVEN, Alessandra",
+      "ballotPapers": 13087,
+      "flows": [
+        {
+          "to": "DYSON, Radmila",
+          "votes": 11670
+        },
+        {
+          "to": "PICKERING, Warren",
+          "votes": 1417
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        984,
+        0,
+        745,
+        655,
+        1088,
+        6633,
+        15526,
+        5993,
+        15426,
+        609
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1008,
+        0,
+        785,
+        862,
+        1133,
+        6670,
+        15587,
+        6056,
+        15558,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        1106,
+        0,
+        0,
+        984,
+        1200,
+        6716,
+        15777,
+        6125,
+        15751,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        1226,
+        0,
+        0,
+        0,
+        1520,
+        6810,
+        15912,
+        6347,
+        15844,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        1921,
+        7151,
+        16094,
+        6506,
+        15987,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        7669,
+        16282,
+        7616,
+        16092,
+        0
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        13087,
+        17815,
+        0,
+        16757,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    29485,
+    0,
+    18174,
+    0
+  ],
+  "grandTotal": 47659,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "DYSON, Radmila",
+      "votes": 29485
+    },
+    {
+      "candidate": "PICKERING, Warren",
+      "votes": 18174
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "electorate": "Caulfield",
+  "scrapedAt": "2026-12-19T20:59:15.103Z",
+  "candidates": [
+    {
+      "name": "DOLEJŠ&#205;, Angel",
+      "party": "The Greens"
+    },
+    {
+      "name": "SHROOT, Yaakov Ziv",
+      "party": "Independent"
+    },
+    {
+      "name": "ABABNEH, Malak",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "STAFRACE, Mikaela",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "GILBERT, Genevi&#232;ve",
+      "party": "Family First"
+    },
+    {
+      "name": "SOUTHWICK, David",
+      "party": "Liberal"
+    },
+    {
+      "name": "ABELMAN, Michael",
+      "party": "One Nation Victoria"
+    }
+  ],
+  "firstPreferences": [
+    8519,
+    589,
+    1793,
+    6118,
+    319,
+    23138,
+    3657
+  ],
+  "totalFirstPreferences": 44133,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "GILBERT, Genevi&#232;ve",
+      "ballotPapers": 319,
+      "flows": [
+        {
+          "to": "DOLEJŠ&#205;, Angel",
+          "votes": 59
+        },
+        {
+          "to": "SHROOT, Yaakov Ziv",
+          "votes": 17
+        },
+        {
+          "to": "ABABNEH, Malak",
+          "votes": 27
+        },
+        {
+          "to": "STAFRACE, Mikaela",
+          "votes": 37
+        },
+        {
+          "to": "SOUTHWICK, David",
+          "votes": 69
+        },
+        {
+          "to": "ABELMAN, Michael",
+          "votes": 110
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "SHROOT, Yaakov Ziv",
+      "ballotPapers": 606,
+      "flows": [
+        {
+          "to": "DOLEJŠ&#205;, Angel",
+          "votes": 100
+        },
+        {
+          "to": "ABABNEH, Malak",
+          "votes": 77
+        },
+        {
+          "to": "STAFRACE, Mikaela",
+          "votes": 136
+        },
+        {
+          "to": "SOUTHWICK, David",
+          "votes": 226
+        },
+        {
+          "to": "ABELMAN, Michael",
+          "votes": 67
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "ABABNEH, Malak",
+      "ballotPapers": 1897,
+      "flows": [
+        {
+          "to": "DOLEJŠ&#205;, Angel",
+          "votes": 1617
+        },
+        {
+          "to": "STAFRACE, Mikaela",
+          "votes": 206
+        },
+        {
+          "to": "SOUTHWICK, David",
+          "votes": 57
+        },
+        {
+          "to": "ABELMAN, Michael",
+          "votes": 17
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "ABELMAN, Michael",
+      "ballotPapers": 3851,
+      "flows": [
+        {
+          "to": "DOLEJŠ&#205;, Angel",
+          "votes": 284
+        },
+        {
+          "to": "STAFRACE, Mikaela",
+          "votes": 108
+        },
+        {
+          "to": "SOUTHWICK, David",
+          "votes": 3459
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "STAFRACE, Mikaela",
+      "ballotPapers": 6605,
+      "flows": [
+        {
+          "to": "DOLEJŠ&#205;, Angel",
+          "votes": 5022
+        },
+        {
+          "to": "SOUTHWICK, David",
+          "votes": 1583
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        8578,
+        606,
+        1820,
+        6155,
+        0,
+        23207,
+        3767
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        8678,
+        0,
+        1897,
+        6291,
+        0,
+        23433,
+        3834
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        10295,
+        0,
+        0,
+        6497,
+        0,
+        23490,
+        3851
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        10579,
+        0,
+        0,
+        6605,
+        0,
+        26949,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    15601,
+    0,
+    0,
+    0,
+    0,
+    28532,
+    0
+  ],
+  "grandTotal": 44133,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "DOLEJŠ&#205;, Angel",
+      "votes": 15601
+    },
+    {
+      "candidate": "SOUTHWICK, David",
+      "votes": 28532
+    }
+  ]
+}

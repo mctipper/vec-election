@@ -1,0 +1,353 @@
+{
+  "electorate": "Benambra",
+  "scrapedAt": "2026-12-19T20:59:04.952Z",
+  "candidates": [
+    {
+      "name": "FUERY, Mike",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "PARTON, Graham",
+      "party": "The Greens"
+    },
+    {
+      "name": "YOUNG, Oliver",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "VANGALEN, Alex",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "McKEEMAN, Lachie",
+      "party": "Independent"
+    },
+    {
+      "name": "MARTIN, Steve",
+      "party": "Liberal"
+    },
+    {
+      "name": "SHEPPARD, Kellie",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "PEPPER, Evette",
+      "party": "Family First"
+    },
+    {
+      "name": "QUILTY, Tim",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    }
+  ],
+  "firstPreferences": [
+    929,
+    1936,
+    1753,
+    430,
+    13964,
+    12206,
+    11915,
+    572,
+    343
+  ],
+  "totalFirstPreferences": 44048,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "QUILTY, Tim",
+      "ballotPapers": 343,
+      "flows": [
+        {
+          "to": "FUERY, Mike",
+          "votes": 25
+        },
+        {
+          "to": "PARTON, Graham",
+          "votes": 12
+        },
+        {
+          "to": "YOUNG, Oliver",
+          "votes": 17
+        },
+        {
+          "to": "VANGALEN, Alex",
+          "votes": 9
+        },
+        {
+          "to": "McKEEMAN, Lachie",
+          "votes": 45
+        },
+        {
+          "to": "MARTIN, Steve",
+          "votes": 62
+        },
+        {
+          "to": "SHEPPARD, Kellie",
+          "votes": 82
+        },
+        {
+          "to": "PEPPER, Evette",
+          "votes": 91
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "VANGALEN, Alex",
+      "ballotPapers": 439,
+      "flows": [
+        {
+          "to": "FUERY, Mike",
+          "votes": 70
+        },
+        {
+          "to": "PARTON, Graham",
+          "votes": 214
+        },
+        {
+          "to": "YOUNG, Oliver",
+          "votes": 33
+        },
+        {
+          "to": "McKEEMAN, Lachie",
+          "votes": 93
+        },
+        {
+          "to": "MARTIN, Steve",
+          "votes": 13
+        },
+        {
+          "to": "SHEPPARD, Kellie",
+          "votes": 9
+        },
+        {
+          "to": "PEPPER, Evette",
+          "votes": 7
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "PEPPER, Evette",
+      "ballotPapers": 670,
+      "flows": [
+        {
+          "to": "FUERY, Mike",
+          "votes": 75
+        },
+        {
+          "to": "PARTON, Graham",
+          "votes": 33
+        },
+        {
+          "to": "YOUNG, Oliver",
+          "votes": 34
+        },
+        {
+          "to": "McKEEMAN, Lachie",
+          "votes": 80
+        },
+        {
+          "to": "MARTIN, Steve",
+          "votes": 102
+        },
+        {
+          "to": "SHEPPARD, Kellie",
+          "votes": 346
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "FUERY, Mike",
+      "ballotPapers": 1099,
+      "flows": [
+        {
+          "to": "PARTON, Graham",
+          "votes": 546
+        },
+        {
+          "to": "YOUNG, Oliver",
+          "votes": 129
+        },
+        {
+          "to": "McKEEMAN, Lachie",
+          "votes": 230
+        },
+        {
+          "to": "MARTIN, Steve",
+          "votes": 91
+        },
+        {
+          "to": "SHEPPARD, Kellie",
+          "votes": 103
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "YOUNG, Oliver",
+      "ballotPapers": 1966,
+      "flows": [
+        {
+          "to": "PARTON, Graham",
+          "votes": 939
+        },
+        {
+          "to": "McKEEMAN, Lachie",
+          "votes": 620
+        },
+        {
+          "to": "MARTIN, Steve",
+          "votes": 259
+        },
+        {
+          "to": "SHEPPARD, Kellie",
+          "votes": 148
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "PARTON, Graham",
+      "ballotPapers": 3680,
+      "flows": [
+        {
+          "to": "McKEEMAN, Lachie",
+          "votes": 2843
+        },
+        {
+          "to": "MARTIN, Steve",
+          "votes": 596
+        },
+        {
+          "to": "SHEPPARD, Kellie",
+          "votes": 241
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "SHEPPARD, Kellie",
+      "ballotPapers": 12844,
+      "flows": [
+        {
+          "to": "McKEEMAN, Lachie",
+          "votes": 4091
+        },
+        {
+          "to": "MARTIN, Steve",
+          "votes": 8753
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        954,
+        1948,
+        1770,
+        439,
+        14009,
+        12268,
+        11997,
+        663,
+        0
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1024,
+        2162,
+        1803,
+        0,
+        14102,
+        12281,
+        12006,
+        670,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        1099,
+        2195,
+        1837,
+        0,
+        14182,
+        12383,
+        12352,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        2741,
+        1966,
+        0,
+        14412,
+        12474,
+        12455,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        3680,
+        0,
+        0,
+        15032,
+        12733,
+        12603,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        17875,
+        13329,
+        12844,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    21966,
+    22082,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 44048,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "McKEEMAN, Lachie",
+      "votes": 21966
+    },
+    {
+      "candidate": "MARTIN, Steve",
+      "votes": 22082
+    }
+  ]
+}
