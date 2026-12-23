@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Total State — 2026 Victorian Election (Prototype)</title>
   <script src="data-bundle.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.min.js"></script>
   <script src="data-helpers.js"></script>
+  <script src="sankey-model.js"></script>
+  <script src="sankey-render.js"></script>
   <style>
     :root {
       --bg: #f6f7f9;
@@ -88,18 +91,7 @@
       color: #ffffff;
     }
 
-    /* 2 x 2 grid */
-    main {
-      flex: 1;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      grid-template-rows: auto auto;
-      gap: 16px;
-      padding: 16px 24px;
-      max-width: 1600px;
-      width: 100%;
-      margin: 0 auto;
-    }
+    main { flex: 1; width: 100%; max-width: 1600px; margin: 0 auto; padding: 16px 24px; }
 
     .panel {
       background: var(--surface);
@@ -131,291 +123,6 @@
       color: var(--muted);
     }
 
-    /* Q1: Hex map */
-    #hex-map {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    .hex-link {
-      cursor: pointer;
-    }
-
-    .hex-link:hover polygon.hex-main {
-      stroke-width: 3;
-      filter: brightness(1.06);
-    }
-
-    /* Q2: Parliament chamber */
-    .toggle-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text);
-      cursor: pointer;
-      user-select: none;
-    }
-
-    .toggle-label input {
-      accent-color: var(--accent);
-      width: 15px;
-      height: 15px;
-      cursor: pointer;
-    }
-
-    #chamber-svg {
-      width: 100%;
-      height: auto;
-      display: block;
-      max-height: 335px;
-    }
-
-    .seat-dot {
-      cursor: pointer;
-      transition: fill 0.2s ease, stroke 0.2s ease;
-    }
-
-    .seat-dot:hover {
-      stroke: #111;
-      stroke-width: 2;
-    }
-
-    .chamber-summary {
-      margin-top: 8px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 14px;
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    .swatch {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      display: inline-block;
-      vertical-align: middle;
-      margin-right: 4px;
-    }
-
-    /* Q3: Preference preferences cross-ref matrix */
-    .matrix-scroll {
-      overflow: auto;
-      max-height: 440px;
-    }
-
-    .matrix-layout {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .axis-y-label {
-      writing-mode: vertical-rl;
-      transform: rotate(180deg);
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
-      text-align: center;
-      flex-shrink: 0;
-    }
-
-    .matrix-inner {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .axis-x-label {
-      text-align: center;
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
-      margin-bottom: 4px;
-    }
-
-    table.matrix-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 11px;
-      table-layout: fixed;
-    }
-
-    table.matrix-table.expanded {
-      table-layout: auto;
-      font-size: 10px;
-    }
-
-    table.matrix-table th,
-    table.matrix-table td {
-      border: 1px solid #e6eaef;
-      padding: 7px 4px;
-      text-align: center;
-      white-space: nowrap;
-    }
-
-    table.matrix-table th {
-      font-size: 11px;
-      font-weight: 700;
-      background: #fafbfc;
-      color: var(--text);
-    }
-
-    table.matrix-table th.oth-toggle {
-      cursor: pointer;
-      color: #1E64B7;
-      text-decoration: underline dotted;
-    }
-
-    table.matrix-table th.oth-toggle:hover {
-      background: #eef4fc;
-    }
-
-    table.matrix-table th.sub-party {
-      font-weight: 600;
-      color: #445060;
-      font-size: 10px;
-    }
-
-    table.matrix-table td.matrix-cell {
-      cursor: default;
-      font-variant-numeric: tabular-nums;
-      font-weight: 600;
-    }
-
-    table.matrix-table td.matrix-cell:hover {
-      outline: 2px solid #1c2430;
-      outline-offset: -2px;
-    }
-
-    table.matrix-table td.diag-cell {
-      background: #f5f7fa;
-      padding: 0;
-    }
-
-    table.matrix-table td.diag-cell svg {
-      display: block;
-      width: 100%;
-      height: 28px;
-    }
-
-    table.matrix-table td.zero-cell {
-      color: #8b95a5;
-      font-weight: 400;
-    }
-
-    /* Q4: Rank-position frequency table */
-    .table-wrap {
-      overflow-x: auto;
-      flex: 1;
-    }
-
-    table.rank-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 11px;
-    }
-
-    table.rank-table th,
-    table.rank-table td {
-      padding: 6px 5px;
-      text-align: right;
-      border-bottom: 1px solid #eceff3;
-      white-space: nowrap;
-      font-variant-numeric: tabular-nums;
-    }
-
-    table.rank-table th:first-child,
-    table.rank-table td:first-child {
-      text-align: left;
-      font-weight: 700;
-      position: sticky;
-      left: 0;
-      background: var(--surface);
-    }
-
-    table.rank-table thead th {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--text);
-      border-bottom: 2px solid var(--border);
-      background: #fafbfc;
-    }
-
-    table.rank-table thead th:first-child {
-      background: #fafbfc;
-    }
-
-    table.rank-table tbody tr:hover td {
-      background: #f5f7fa;
-    }
-
-    table.rank-table tr.oth-row {
-      cursor: pointer;
-    }
-
-    table.rank-table tr.oth-row td:first-child {
-      color: #1E64B7;
-      text-decoration: underline dotted;
-    }
-
-    table.rank-table tr.sub-row td {
-      font-size: 10.5px;
-      color: #445060;
-      background: #fbfcfd;
-    }
-
-    table.rank-table tr.sub-row td:first-child {
-      font-weight: 500;
-      padding-left: 14px;
-      background: #fbfcfd;
-    }
-
-    table.rank-table td.empty-cell {
-      color: #a4acb8;
-    }
-
-    table.rank-table tfoot td {
-      font-weight: 700;
-      border-top: 2px solid var(--border);
-      border-bottom: none;
-      background: #fafbfc;
-    }
-
-    table.rank-table tfoot td:first-child {
-      background: #fafbfc;
-    }
-
-    table.rank-table th.total-col,
-    table.rank-table td.total-col {
-      font-weight: 700;
-      background: #fafbfc;
-      border-left: 1px solid var(--border);
-    }
-
-    /* Floating tooltip */
-    #tooltip {
-      position: fixed;
-      pointer-events: none;
-      background: rgba(255, 255, 255, 0.98);
-      border: 1px solid #cfd5dd;
-      border-radius: 6px;
-      padding: 8px 10px;
-      font-size: 12px;
-      color: var(--text);
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
-      z-index: 1000;
-      display: none;
-      max-width: 280px;
-      line-height: 1.45;
-    }
-
     footer {
       padding: 12px 24px 18px;
       font-size: 12px;
@@ -424,6 +131,12 @@
       width: 100%;
       margin: 0 auto;
     }
+
+    /* Sankey variant controls */
+    .options { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+    .options select { font: inherit; color: var(--text); padding: 3px 6px; }
+    .shade-key { display: inline-block; width: 22px; height: 10px; vertical-align: -1px; margin-right: 4px; }
+    @media (max-width: 900px) { main { display: block !important; padding: 8px !important; } }
   </style>
 </head>
 <body>
@@ -439,594 +152,101 @@
   </header>
 
   <main>
-    <!-- Q1: Top-left — Hexagon map (no legend) -->
+    <!-- State-wide party sankey (ticket 09) -->
     <section class="panel">
       <div class="panel-header">
-        <div>
-          <h2 class="panel-title">All 88 electorates</h2>
-          <div class="panel-subtitle">Winner + runner-up band</div>
-        </div>
+        <h2 class="panel-title">Where did their preferences go?</h2>
+        <label>Party <select id="party-select" style="font: inherit; padding: 4px 8px;"></select></label>
       </div>
-      <svg id="hex-map" viewBox="0 0 660 400"></svg>
-    </section>
-
-    <!-- Q2: Top-right — Parliament chamber -->
-    <section class="panel">
-      <div class="panel-header">
-        <div>
-          <h2 class="panel-title">Parliament chamber</h2>
-          <div class="panel-subtitle" id="chamber-subtitle">Solid = primary lead · lighter = won on prefs</div>
-        </div>
-        <label class="toggle-label">
-          <input type="checkbox" id="primary-only-toggle" />
-          Show primary-only seats
-        </label>
+      <div class="options">
+        <label><input type="checkbox" id="include-own" /> Include primary votes and votes kept to the final two</label>
+        <label><input type="checkbox" id="expand-other" /> Show every minor party (expand OTH)</label>
       </div>
-      <svg id="chamber-svg" viewBox="0 0 620 315"></svg>
-      <div class="chamber-summary" id="chamber-summary"></div>
-    </section>
-
-    <!-- Q3: Bottom-left — Preference preferences -->
-    <section class="panel">
-      <div class="panel-header">
-        <div>
-          <h2 class="panel-title">Preference preferences</h2>
-          <div class="panel-subtitle" id="matrix-subtitle">Click OTH to expand</div>
-        </div>
-      </div>
-      <div class="matrix-scroll">
-        <div class="matrix-layout">
-          <div class="axis-y-label">To</div>
-          <div class="matrix-inner">
-            <div class="axis-x-label">From</div>
-            <table class="matrix-table" id="pref-matrix-table"></table>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Q4: Bottom-right — Rank-position frequency table -->
-    <section class="panel">
-      <div class="panel-header">
-        <div>
-          <h2 class="panel-title">Rank-position frequency</h2>
-          <div class="panel-subtitle">Click OTH to expand</div>
-        </div>
-      </div>
-      <div class="table-wrap">
-        <table class="rank-table" id="rank-table"></table>
-      </div>
+      <div id="party-sankey" style="height: 460px;"></div>
+      <div class="panel-subtitle" id="party-note" style="margin-top: 8px;"></div>
     </section>
   </main>
 
   <footer>Source: Victorian Electoral Commission (VEC)</footer>
-  <div id="tooltip"></div>
 
   <script>
     (function () {
       "use strict";
       const H = window.VECHelpers;
-      const SVG_NS = "http://www.w3.org/2000/svg";
-      const tooltip = document.getElementById("tooltip");
 
-      function showTooltip(evt, html) {
-        tooltip.innerHTML = html;
-        tooltip.style.display = "block";
-        moveTooltip(evt);
-      }
+      // ---- State-wide party sankey ----
+      const partySelect = document.getElementById("party-select");
+      const includeOwn = document.getElementById("include-own");
+      const expandOther = document.getElementById("expand-other");
+      const partyNote = document.getElementById("party-note");
+      const partyChart = echarts.init(document.getElementById("party-sankey"));
+      const collapsedLedgers = SankeyModel.stateLedgers(H.ELECTORATES);
+      const expandedLedgers = SankeyModel.stateLedgers(H.ELECTORATES, true);
+      const isGroup = (key) => key in SankeyModel.DICT.groups;
 
-      function moveTooltip(evt) {
-        const pad = 12;
-        let x = evt.clientX + pad;
-        let y = evt.clientY + pad;
-        if (x + 260 > window.innerWidth) x = evt.clientX - 250;
-        if (y + 120 > window.innerHeight) y = evt.clientY - 100;
-        tooltip.style.left = x + "px";
-        tooltip.style.top = y + "px";
-      }
-
-      function hideTooltip() {
-        tooltip.style.display = "none";
-      }
-
-      function elSvg(tag, attrs) {
-        const node = document.createElementNS(SVG_NS, tag);
-        for (const [k, v] of Object.entries(attrs || {})) {
-          node.setAttribute(k, String(v));
+      /**
+       * Rebuilds the party dropdown for the current OTH setting, keeping the selection where it exists.
+       * Expanding from OTH lands on the minor party that gave the most preferences; collapsing
+       * from a minor party lands back on OTH.
+       */
+      function fillParties(wanted) {
+        const ledgers = expandOther.checked ? expandedLedgers : collapsedLedgers;
+        const keys = Object.keys(ledgers);
+        const minors = keys.filter((key) => !isGroup(key))
+          .sort((a, b) => ledgers[b].passed - ledgers[a].passed);
+        const option = (key) => new Option(`${SankeyModel.unitInfo(key).name} (${key})`, key);
+        partySelect.replaceChildren(...keys.filter(isGroup).map(option));
+        if (minors.length) {
+          const group = document.createElement("optgroup");
+          group.label = "Other Parties (OTH)";
+          group.append(...minors.map(option));
+          partySelect.append(group);
         }
-        return node;
+        partySelect.value = keys.includes(wanted) ? wanted : minors[0] ?? "OTH";
       }
 
-      function shortAbbrev(name) {
-        const cleaned = name.replace(/[^A-Za-z ]/g, "").trim();
-        const words = cleaned.split(/\s+/);
-        if (words.length >= 2) return (words[0][0] + words[1].slice(0, 2)).toUpperCase();
-        return cleaned.slice(0, 3).toUpperCase();
-      }
+      fillParties(new URLSearchParams(location.search).get("party") ?? "ON");
+      let variant = SankeyRender.mountSwitcher(
+        { A: "Votes passed on", B: "Votes in and out", C: "Every party at once" },
+        (key) => { variant = key; renderParty(); }
+      );
 
-      // ---- Q1: 11 x 8 Staggered Hexagon Map (no legend) ----
-      const hexSvg = document.getElementById("hex-map");
-      const cols = 11;
-      const r = 26;
-      const hexW = Math.sqrt(3) * r;
-      const hexH = 2 * r;
-      const gapX = 4;
-      const gapY = 3;
-      const stepX = hexW + gapX;
-      const stepY = hexH * 0.75 + gapY;
-      const offsetX = 44;
-      const offsetY = 44;
-
-      function hexPoints(cx, cy, radius) {
-        const pts = [];
-        for (let i = 0; i < 6; i++) {
-          const angle = (Math.PI / 180) * (60 * i - 30);
-          pts.push(`${(cx + radius * Math.cos(angle)).toFixed(2)},${(cy + radius * Math.sin(angle)).toFixed(2)}`);
+      /** Draws the active state-wide variant and the note on what can be traced. */
+      function renderParty() {
+        // Only the chosen view understands minor-party keys; the rejected variants work by group.
+        const view = variant ?? "B";
+        expandOther.disabled = view !== "B";
+        if (expandOther.disabled && expandOther.checked) {
+          expandOther.checked = false;
+          fillParties(partySelect.value);
         }
-        return pts.join(" ");
+        const ledgers = expandOther.checked ? expandedLedgers : collapsedLedgers;
+        const party = partySelect.value;
+        // Taller when expanded, as each extra party needs its own label line.
+        document.getElementById("party-sankey").style.height = expandOther.checked ? "680px" : "480px";
+        partyChart.resize();
+        const ledger = ledgers[party];
+        partyChart.setOption(SankeyRender.state[view](
+          ledgers,
+          { party, percent: "passed", includeOwn: includeOwn.checked },
+          { width: partyChart.getWidth(), height: partyChart.getHeight() }
+        ), true);
+        partyNote.textContent = `${party} candidates were excluded ${ledger.exclusions} times, passing on ` +
+          `${H.fmt(ledger.passed)} votes. ${H.pct1(ledger.passedOwn, ledger.passed)} were their own primary votes; ` +
+          `the rest came from candidates excluded earlier, and the two cannot be told apart once passed on.` +
+          (party === "IND" ? " Independents are not a party, so this is not evidence of party behaviour." : "");
       }
 
-      const defs = elSvg("defs", {});
-      hexSvg.appendChild(defs);
-
-      H.ELECTORATES.forEach((e, idx) => {
-        const seat = H.SEAT_RESULTS[e.slug];
-        const row = Math.floor(idx / cols);
-        const col = idx % cols;
-        const cx = offsetX + col * stepX + (row % 2 === 1 ? stepX / 2 : 0);
-        const cy = offsetY + row * stepY;
-
-        const clipId = `hex-clip-${idx}`;
-        const clipPath = elSvg("clipPath", { id: clipId });
-        clipPath.appendChild(elSvg("polygon", { points: hexPoints(cx, cy, r - 1) }));
-        defs.appendChild(clipPath);
-
-        const a = elSvg("a", {
-          href: `electorate-page.html?electorate=${encodeURIComponent(e.slug)}`,
-          class: "hex-link",
-        });
-
-        a.appendChild(
-          elSvg("polygon", {
-            points: hexPoints(cx, cy, r - 0.5),
-            fill: seat.winner.color,
-            stroke: seat.winner.color,
-            "stroke-width": 2,
-            class: "hex-main",
-          })
-        );
-
-        a.appendChild(
-          elSvg("rect", {
-            x: cx - r,
-            y: cy + r * 0.28,
-            width: r * 2,
-            height: r * 0.85,
-            fill: seat.runnerUp.prefColor,
-            "clip-path": `url(#${clipId})`,
-          })
-        );
-
-        a.appendChild(
-          elSvg("line", {
-            x1: cx - r,
-            y1: cy + r * 0.28,
-            x2: cx + r,
-            y2: cy + r * 0.28,
-            stroke: "rgba(255,255,255,0.7)",
-            "stroke-width": 1,
-            "clip-path": `url(#${clipId})`,
-          })
-        );
-
-        const label = elSvg("text", {
-          x: cx,
-          y: cy + 1,
-          "text-anchor": "middle",
-          "font-size": 10,
-          "font-weight": 700,
-          fill: "#ffffff",
-        });
-        label.textContent = shortAbbrev(e.electorate);
-        a.appendChild(label);
-
-        const total2cp = seat.winner.votes + seat.runnerUp.votes;
-        const tipHtml =
-          `<strong>${e.electorate} District</strong><br/>` +
-          `1st: ${seat.winner.abbrev} — ${H.fmt(seat.winner.votes)} (${H.pct1(seat.winner.votes, total2cp)})<br/>` +
-          `2nd: ${seat.runnerUp.abbrev} — ${H.fmt(seat.runnerUp.votes)} (${H.pct1(seat.runnerUp.votes, total2cp)})`;
-
-        a.addEventListener("mouseenter", (evt) => showTooltip(evt, tipHtml));
-        a.addEventListener("mousemove", moveTooltip);
-        a.addEventListener("mouseleave", hideTooltip);
-
-        hexSvg.appendChild(a);
+      partySelect.addEventListener("change", renderParty);
+      includeOwn.addEventListener("change", renderParty);
+      expandOther.addEventListener("change", () => { fillParties(partySelect.value); renderParty(); });
+      window.addEventListener("resize", renderParty);
+      partyChart.on("click", (event) => {
+        if (!event.data?.group) return;
+        partySelect.value = event.data.group;
+        renderParty();
       });
-
-      // ---- Q2: Parliament Chamber (Top-right, grouped by party, front row -> outwards, larger dots) ----
-      const chamberSvg = document.getElementById("chamber-svg");
-      const chamberSubtitle = document.getElementById("chamber-subtitle");
-      const chamberSummary = document.getElementById("chamber-summary");
-      const primaryToggle = document.getElementById("primary-only-toggle");
-
-      const arcCounts = [16, 20, 24, 28]; // sum = 88
-      const arcRadii = [120, 162, 204, 246];
-      const cx0 = 310;
-      const cy0 = 285;
-      const seatCoords = [];
-      arcCounts.forEach((count, rowIdx) => {
-        const radius = arcRadii[rowIdx];
-        for (let i = 0; i < count; i++) {
-          const t = count === 1 ? 0.5 : i / (count - 1); // 0 = left, 1 = right
-          const angle = Math.PI - t * Math.PI;
-          seatCoords.push({
-            x: cx0 + radius * Math.cos(angle),
-            y: cy0 - radius * Math.sin(angle),
-            t,
-            rowIdx,
-          });
-        }
-      });
-
-      // Column-by-column sweep from left -> right, filling each column front row -> outwards
-      seatCoords.sort((a, b) => {
-        if (Math.abs(a.t - b.t) > 1e-4) return a.t - b.t;
-        return a.rowIdx - b.rowIdx;
-      });
-
-      const seatGroup = elSvg("g", {});
-      chamberSvg.appendChild(seatGroup);
-
-      const centerText = elSvg("text", {
-        x: cx0,
-        y: cy0 - 30,
-        "text-anchor": "middle",
-        "font-size": 28,
-        "font-weight": 700,
-        fill: "#1c2430",
-      });
-      centerText.textContent = "88";
-      chamberSvg.appendChild(centerText);
-
-      const centerSub = elSvg("text", {
-        x: cx0,
-        y: cy0 - 10,
-        "text-anchor": "middle",
-        "font-size": 12,
-        fill: "#5c6675",
-      });
-      chamberSvg.appendChild(centerSub);
-
-      function renderChamber(primaryOnly) {
-        seatGroup.innerHTML = "";
-        const tally = Object.create(null);
-
-        const entries = H.ELECTORATES.map((e) => {
-          const seat = H.SEAT_RESULTS[e.slug];
-          const subject = primaryOnly ? seat.primaryLeader : seat.winner;
-          const isSolid = primaryOnly ? !seat.primaryLeaderLost : seat.wonWithPrimaryLead;
-          tally[subject.partyKey] = (tally[subject.partyKey] || 0) + 1;
-          return { e, seat, subject, isSolid };
-        });
-
-        // Sort by total seats won (descending), then party name, then solid before lighter, then electorate name
-        entries.sort((a, b) => {
-          const diff = tally[b.subject.partyKey] - tally[a.subject.partyKey];
-          if (diff !== 0) return diff;
-          if (a.subject.partyKey !== b.subject.partyKey) {
-            return a.subject.partyKey.localeCompare(b.subject.partyKey);
-          }
-          if (a.isSolid !== b.isSolid) return a.isSolid ? -1 : 1;
-          return a.e.electorate.localeCompare(b.e.electorate);
-        });
-
-        let solidCount = 0;
-        let prefCount = 0;
-
-        entries.forEach(({ e, seat, subject, isSolid }, idx) => {
-          const pos = seatCoords[idx];
-          if (isSolid) solidCount += 1;
-          else prefCount += 1;
-
-          const fill = isSolid ? subject.color : subject.prefColor;
-          const a = elSvg("a", {
-            href: `electorate-page.html?electorate=${encodeURIComponent(e.slug)}`,
-          });
-          const circle = elSvg("circle", {
-            cx: pos.x.toFixed(1),
-            cy: pos.y.toFixed(1),
-            r: 11.2,
-            fill,
-            stroke: subject.color,
-            "stroke-width": isSolid ? "1" : "1.6",
-            class: "seat-dot",
-          });
-
-          const statusLine = primaryOnly
-            ? isSolid
-              ? "Led primary & won seat"
-              : `Led primary, lost to ${seat.winner.abbrev}`
-            : isSolid
-            ? "Primary lead & won"
-            : `Won on prefs (${seat.primaryLeader.abbrev} led primary)`;
-
-          const tipHtml =
-            `<strong>${e.electorate} District</strong><br/>` +
-            `<span class="swatch" style="background:${fill}"></span>${subject.abbrev} (${subject.rawParty})<br/>` +
-            `${statusLine}`;
-
-          circle.addEventListener("mouseenter", (evt) => showTooltip(evt, tipHtml));
-          circle.addEventListener("mousemove", moveTooltip);
-          circle.addEventListener("mouseleave", hideTooltip);
-
-          a.appendChild(circle);
-          seatGroup.appendChild(a);
-        });
-
-        if (primaryOnly) {
-          chamberSubtitle.textContent = "Solid = primary lead won · lighter = flipped by prefs";
-          centerSub.textContent = `${prefCount} flipped by prefs`;
-        } else {
-          chamberSubtitle.textContent = "Solid = primary lead · lighter = won on prefs";
-          centerSub.textContent = `${prefCount} won via prefs`;
-        }
-
-        const chips = Object.entries(tally)
-          .sort((a, b) => b[1] - a[1])
-          .map(
-            ([party, count]) =>
-              `<span><span class="swatch" style="background:${H.PARTY_COLORS[party]}"></span><strong>${H.PARTY_ABBREV[party]}</strong>: ${count}</span>`
-          )
-          .join("");
-
-        chamberSummary.innerHTML =
-          chips + `<span style="margin-left:auto;">Solid: ${solidCount} · Lighter: ${prefCount}</span>`;
-      }
-
-      primaryToggle.addEventListener("change", () => {
-        renderChamber(primaryToggle.checked);
-      });
-      renderChamber(false);
-
-      // ---- Q3: Preference preferences (From on TOP, To on LEFT, base tint by To party, expandable OTH) ----
-      const matrixTable = document.getElementById("pref-matrix-table");
-      const matrixSubtitle = document.getElementById("matrix-subtitle");
-      let matrixExpanded = false;
-
-      function fmtCompact(v) {
-        if (v >= 100000) return Math.round(v / 1000) + "k";
-        if (v >= 1000) return (v / 1000).toFixed(1) + "k";
-        return String(v);
-      }
-
-      function renderMatrix() {
-        matrixTable.innerHTML = "";
-        matrixTable.classList.toggle("expanded", matrixExpanded);
-        matrixSubtitle.textContent = matrixExpanded
-          ? "OTH expanded — click OTH to collapse"
-          : "Click OTH to expand";
-
-        const baseParties = H.TABLE_PARTIES.filter((k) => k !== "Other Candidates");
-        const keys = matrixExpanded
-          ? baseParties.concat(["__OTH_HEADER__"], H.OTHER_PARTIES)
-          : H.TABLE_PARTIES.slice();
-
-        const getMatrix = (fromK, toK) =>
-          matrixExpanded
-            ? H.PREF_MATRIX_DETAILED[fromK][toK]
-            : H.PREF_MATRIX[fromK][toK];
-
-        const getFromTotal = (fromK) =>
-          matrixExpanded
-            ? H.PREF_FROM_TOTALS_DETAILED[fromK]
-            : H.PREF_FROM_TOTALS[fromK];
-
-        const getLabel = (k) => {
-          if (k === "__OTH_HEADER__") return "OTH ▾";
-          if (H.PARTY_ABBREV[k]) return H.PARTY_ABBREV[k];
-          return H.OTHER_PARTY_ABBREV[k] || k;
-        };
-
-        const getFullName = (k) =>
-          H.PARTY_FULL_NAMES[k] || k;
-
-        const getColor = (k) =>
-          H.PARTY_COLORS[k] || "#000000";
-
-        let maxCellVal = 0;
-        for (const fromP of keys) {
-          if (fromP === "__OTH_HEADER__") continue;
-          for (const toP of keys) {
-            if (toP === "__OTH_HEADER__" || fromP === toP) continue;
-            const v = getMatrix(fromP, toP);
-            if (v > maxCellVal) maxCellVal = v;
-          }
-        }
-
-        // THEAD: From (X-axis) on TOP
-        const thead = document.createElement("thead");
-        const hr = document.createElement("tr");
-        hr.innerHTML = `<th>To \\ From</th>`;
-        for (const fromP of keys) {
-          const th = document.createElement("th");
-          const isOth = fromP === "Other Candidates" || fromP === "__OTH_HEADER__";
-          th.textContent = fromP === "Other Candidates" ? "OTH ▸" : getLabel(fromP);
-          th.title = isOth ? "Click to toggle Other Candidates" : getFullName(fromP);
-          if (isOth) {
-            th.className = "oth-toggle";
-            th.addEventListener("click", () => {
-              matrixExpanded = !matrixExpanded;
-              renderMatrix();
-            });
-          } else if (!H.PARTY_ABBREV[fromP]) {
-            th.className = "sub-party";
-          }
-          hr.appendChild(th);
-        }
-        thead.appendChild(hr);
-        matrixTable.appendChild(thead);
-
-        // TBODY: To (Y-axis) on LEFT
-        const tbody = document.createElement("tbody");
-        for (const toP of keys) {
-          if (toP === "__OTH_HEADER__") {
-            const tr = document.createElement("tr");
-            const th = document.createElement("th");
-            th.className = "oth-toggle";
-            th.textContent = "OTH ▾";
-            th.title = "Click to collapse Other Candidates";
-            th.addEventListener("click", () => {
-              matrixExpanded = false;
-              renderMatrix();
-            });
-            tr.appendChild(th);
-            const td = document.createElement("td");
-            td.colSpan = keys.length;
-            td.style.background = "#f5f7fa";
-            td.style.color = "#5c6675";
-            td.style.fontSize = "10px";
-            td.textContent = "Individual parties in OTH";
-            tr.appendChild(td);
-            tbody.appendChild(tr);
-            continue;
-          }
-
-          const tr = document.createElement("tr");
-          const th = document.createElement("th");
-          const isOth = toP === "Other Candidates";
-          th.textContent = isOth ? "OTH ▸" : getLabel(toP);
-          th.title = isOth ? "Click to expand Other Candidates" : getFullName(toP);
-          if (isOth) {
-            th.className = "oth-toggle";
-            th.addEventListener("click", () => {
-              matrixExpanded = true;
-              renderMatrix();
-            });
-          } else if (!H.PARTY_ABBREV[toP]) {
-            th.className = "sub-party";
-          }
-          tr.appendChild(th);
-
-          const toColor = getColor(toP);
-
-          for (const fromP of keys) {
-            const td = document.createElement("td");
-            if (fromP === "__OTH_HEADER__") {
-              td.style.background = "#f5f7fa";
-              tr.appendChild(td);
-              continue;
-            }
-            if (fromP === toP) {
-              td.className = "diag-cell";
-              td.innerHTML =
-                `<svg viewBox="0 0 60 28" preserveAspectRatio="none">` +
-                `<line x1="2" y1="2" x2="58" y2="26" stroke="#9aa3b2" stroke-width="1.5" stroke-dasharray="4 3"/>` +
-                `</svg>`;
-            } else {
-              const val = getMatrix(fromP, toP);
-              td.className = val === 0 ? "matrix-cell zero-cell" : "matrix-cell";
-              // Base faint tint matching the 'To' party, intensifying as a heatmap
-              const ratio = val > 0 && maxCellVal > 0 ? Math.min(1, Math.pow(val / maxCellVal, 0.58)) : 0;
-              const whiteRatio = val === 0 ? 0.90 : 0.86 - ratio * 0.56;
-              td.style.background = H.tintHex(toColor, whiteRatio);
-              if (val > 0) {
-                td.style.color =
-                  ratio > 0.68 && (toP === "Liberal" || toP === "Other Candidates" || toP === "Nationals" || toP === "ALP" || !H.PARTY_ABBREV[toP])
-                    ? "#ffffff"
-                    : "#1c2430";
-                td.textContent = fmtCompact(val);
-              } else {
-                td.textContent = "—";
-              }
-
-              const fromTotal = getFromTotal(fromP);
-              const tipHtml =
-                `<strong>${getLabel(fromP)} → ${getLabel(toP)}</strong><br/>` +
-                `${getFullName(fromP)} → ${getFullName(toP)}<br/>` +
-                `<strong>${H.fmt(val)}</strong> votes` +
-                (fromTotal > 0 ? ` (${H.pct1(val, fromTotal)} of ${getLabel(fromP)} prefs)` : "");
-
-              td.addEventListener("mouseenter", (evt) => showTooltip(evt, tipHtml));
-              td.addEventListener("mousemove", moveTooltip);
-              td.addEventListener("mouseleave", hideTooltip);
-            }
-            tr.appendChild(td);
-          }
-          tbody.appendChild(tr);
-        }
-        matrixTable.appendChild(tbody);
-      }
-
-      renderMatrix();
-
-      // ---- Q4: Rank-Position Frequency Table (no dots, 1st/2nd/3/4..., expandable OTH last) ----
-      const rankTable = document.getElementById("rank-table");
-      let rankExpanded = false;
-
-      const rankHeaderLabel = (n) => (n === 1 ? "1st" : n === 2 ? "2nd" : String(n));
-
-      function renderRankTable() {
-        rankTable.innerHTML = "";
-
-        const thead = document.createElement("thead");
-        const hr = document.createElement("tr");
-        hr.innerHTML =
-          `<th>Party</th>` +
-          H.RANK_FREQUENCY.map((row) => `<th>${rankHeaderLabel(row.rank)}</th>`).join("") +
-          `<th class="total-col">Total</th>`;
-        thead.appendChild(hr);
-        rankTable.appendChild(thead);
-
-        const tbody = document.createElement("tbody");
-        for (const p of H.TABLE_PARTIES) {
-          const isOth = p === "Other Candidates";
-          const tr = document.createElement("tr");
-          if (isOth) {
-            tr.className = "oth-row";
-            tr.title = rankExpanded ? "Click to collapse" : "Click to expand";
-            tr.addEventListener("click", () => {
-              rankExpanded = !rankExpanded;
-              renderRankTable();
-            });
-          }
-
-          let html = `<td>${isOth ? (rankExpanded ? "OTH ▾" : "OTH ▸") : H.PARTY_ABBREV[p]}</td>`;
-          for (const row of H.RANK_FREQUENCY) {
-            const val = row.counts[p];
-            html += val === 0 ? `<td class="empty-cell">—</td>` : `<td>${val}</td>`;
-          }
-          const pTotal = H.RANK_COLUMN_TOTALS[p];
-          html += `<td class="total-col">${pTotal === 0 ? "—" : pTotal}</td>`;
-          tr.innerHTML = html;
-          tbody.appendChild(tr);
-
-          if (isOth && rankExpanded) {
-            for (const sub of H.RANK_OTHER_ROWS) {
-              const str = document.createElement("tr");
-              str.className = "sub-row";
-              let shtml = `<td title="${sub.name}">${sub.abbrev}</td>`;
-              for (const val of sub.counts) {
-                shtml += val === 0 ? `<td class="empty-cell">—</td>` : `<td>${val}</td>`;
-              }
-              shtml += `<td class="total-col">${sub.total === 0 ? "—" : sub.total}</td>`;
-              str.innerHTML = shtml;
-              tbody.appendChild(str);
-            }
-          }
-        }
-        rankTable.appendChild(tbody);
-
-        const tfoot = document.createElement("tfoot");
-        const fr = document.createElement("tr");
-        fr.innerHTML =
-          `<td>Total</td>` +
-          H.RANK_FREQUENCY.map((row) => `<td>${row.rowTotal}</td>`).join("") +
-          `<td class="total-col">${H.RANK_GRAND_TOTAL}</td>`;
-        tfoot.appendChild(fr);
-        rankTable.appendChild(tfoot);
-      }
-
-      renderRankTable();
+      renderParty();
     })();
   </script>
 </body>

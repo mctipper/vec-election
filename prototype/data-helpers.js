@@ -9,9 +9,9 @@
     "Greens": "#00A85A",
     "Nationals": "#006A44",
     "One Nation": "#FF8800",
-    "Animal Justice": "#B284BE",
-    "Independents": "#9AA0A6",
-    "Other Candidates": "#000000",
+    "Victorian Socialists": "#000000",
+    "Independents": "#3F8F8F",
+    "Other Candidates": "#A3A6AA",
   });
 
   const PARTY_FULL_NAMES = Object.freeze({
@@ -20,7 +20,7 @@
     "Greens": "The Greens",
     "Nationals": "The Nationals",
     "One Nation": "One Nation",
-    "Animal Justice": "Animal Justice",
+    "Victorian Socialists": "Victorian Socialists",
     "Independents": "Independents",
     "Other Candidates": "Other Candidates",
   });
@@ -28,7 +28,7 @@
   /** Abbreviations: IND, AJ, GRN, ON, LIB, ALP, NAT, OTH. */
   const PARTY_ABBREV = Object.freeze({
     "ALP": "ALP",
-    "Animal Justice": "AJ",
+    "Victorian Socialists": "VS",
     "Greens": "GRN",
     "Independents": "IND",
     "Liberal": "LIB",
@@ -40,12 +40,12 @@
   /** Canonical party keys — Other Candidates kept LAST to allow expand/collapse. */
   const TABLE_PARTIES = Object.freeze([
     "ALP",
-    "Animal Justice",
     "Greens",
     "Independents",
     "Liberal",
     "Nationals",
     "One Nation",
+    "Victorian Socialists",
     "Other Candidates",
   ]);
 
@@ -93,7 +93,7 @@
     if (p === "The Greens") return "Greens";
     if (p === "The Nationals") return "Nationals";
     if (p === "One Nation Victoria" || p === "One Nation") return "One Nation";
-    if (p === "Animal Justice Party" || p === "Animal Justice") return "Animal Justice";
+    if (p === "Victorian Socialists") return "Victorian Socialists";
     return "Other Candidates";
   }
 

@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "scrape": "node scripts/scrape-vec-data.ts",
+    "prototype": "node prototype/build-bundle.mjs",
     "scrape:dev": "node scripts/scrape-vec-data.ts Albert-Park"
   },
   "devDependencies": {

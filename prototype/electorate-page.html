@@ -7,6 +7,8 @@
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.min.js"></script>
   <script src="data-bundle.js"></script>
   <script src="data-helpers.js"></script>
+  <script src="sankey-model.js"></script>
+  <script src="sankey-render.js"></script>
   <style>
     :root {
       --bg: #f6f7f9;
@@ -186,46 +188,6 @@
       min-height: 500px;
     }
 
-    .step-detail {
-      margin-top: 10px;
-      padding: 10px 12px;
-      border-radius: 8px;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      font-size: 13px;
-      min-height: 44px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px 14px;
-    }
-
-    .flow-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 12px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 2px 8px;
-    }
-
-    .swatch {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      display: inline-block;
-      flex-shrink: 0;
-    }
-
-    .right-col {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      min-width: 0;
-    }
-
     .selector-row {
       display: flex;
       flex-direction: column;
@@ -240,7 +202,7 @@
       color: var(--muted);
     }
 
-    select {
+    #electorate-select {
       font-family: inherit;
       font-size: 14px;
       font-weight: 600;
@@ -302,21 +264,6 @@
       font-weight: 700;
     }
 
-    .legend-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px 14px;
-      font-size: 11px;
-      color: var(--muted);
-      margin-top: 8px;
-    }
-
-    .legend-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-    }
-
     footer {
       padding: 12px 24px 18px;
       font-size: 12px;
@@ -325,6 +272,19 @@
       width: 100%;
       margin: 0 auto;
     }
+
+    .right-col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-width: 0;
+    }
+
+    /* Sankey variant controls */
+    .options { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+    .options select { font: inherit; color: var(--text); padding: 3px 6px; }
+    .shade-key { display: inline-block; width: 22px; height: 10px; vertical-align: -1px; margin-right: 4px; }
+    @media (max-width: 900px) { main { display: block !important; padding: 8px !important; } header { flex-wrap: wrap; } }
   </style>
 </head>
 <body>
@@ -354,11 +314,13 @@
         </div>
       </div>
 
+      <div class="options">
+        <span><span class="shade-key" style="background:#1E64B7"></span>Primary</span>
+        <span><span class="shade-key" style="background:#8fb2db"></span>Preferences</span>
+      </div>
       <div id="sankey-chart"></div>
 
-      <div class="step-detail" id="step-detail"></div>
 
-      <div class="legend-bar" id="party-legend"></div>
     </section>
 
     <!-- Right column (1/3): Controls & Stats -->
@@ -367,15 +329,9 @@
       <section class="panel">
         <div class="selector-row">
           <label for="electorate-select">Electorate</label>
-          <select id="electorate-select"></select>
+          <input id="electorate-select" list="electorate-options" autocomplete="off" placeholder="Search electorates" />
+          <datalist id="electorate-options"></datalist>
         </div>
-      </section>
-
-      <!-- Upper half: 2PP half-gauge (compact single-line semicircle) -->
-      <section class="panel gauge-panel">
-        <h2 class="panel-title" style="margin-bottom: 0;">2PP total votes</h2>
-        <div id="gauge-chart"></div>
-        <div class="gauge-caption" id="gauge-caption"></div>
       </section>
 
       <!-- Lower half: Order eliminated ONLY (expanded) -->
@@ -398,33 +354,14 @@
       const btnForward = document.getElementById("btn-forward");
       const btnReset = document.getElementById("btn-reset");
       const stepStatus = document.getElementById("step-status");
-      const stepDetail = document.getElementById("step-detail");
       const sankeyTitle = document.getElementById("sankey-title");
-      const gaugeCaption = document.getElementById("gauge-caption");
       const elimList = document.getElementById("elim-list");
-      const partyLegend = document.getElementById("party-legend");
 
       const sankeyChart = echarts.init(document.getElementById("sankey-chart"));
-      const gaugeChart = echarts.init(document.getElementById("gauge-chart"));
-
-      // Populate party legend with abbreviations + main/pref swatches
-      for (const p of H.PARTY_TOTALS) {
-        const span = document.createElement("span");
-        span.className = "legend-item";
-        span.innerHTML =
-          `<span class="swatch" style="background:${p.color}" title="${p.fullName} primary"></span>` +
-          `<span class="swatch" style="background:${p.prefColor}" title="${p.fullName} preferences"></span>` +
-          `${p.abbrev}`;
-        partyLegend.appendChild(span);
-      }
 
       // Populate electorate dropdown alphabetically
-      for (const e of H.ELECTORATES) {
-        const opt = document.createElement("option");
-        opt.value = e.slug;
-        opt.textContent = e.electorate + " District";
-        selectEl.appendChild(opt);
-      }
+      const options = document.getElementById("electorate-options");
+      for (const e of H.ELECTORATES) options.append(new Option("", e.electorate));
 
       const params = new URLSearchParams(window.location.search);
       const initialSlug = params.get("electorate");
@@ -433,398 +370,40 @@
         : H.ELECTORATES[0].slug;
       let currentStep = 0; // 0 = full view, 1..rounds.length = highlight round N
 
-      selectEl.value = currentSlug;
+      selectEl.value = H.BY_SLUG[currentSlug].electorate;
 
-      function shortName(fullName) {
-        const decoded = H.decodeEntities(fullName);
-        const parts = decoded.split(",");
-        if (parts.length < 2) return decoded;
-        const surname = parts[0].trim();
-        const first = parts[1].trim().split(" ")[0];
-        return `${first} ${surname.charAt(0) + surname.slice(1).toLowerCase()}`;
-      }
+      const VARIANT_NAMES = { A: "All rounds across", B: "All rounds down", C: "One round at a time" };
+      const chartEl = document.getElementById("sankey-chart");
+      let variant = SankeyRender.mountSwitcher(VARIANT_NAMES, (key) => { variant = key; renderAll(); });
 
-      /**
-       * Build Sankey nodes & links ordered HIGH -> LOW per vertical round column
-       * (with the eliminated candidate pinned at the bottom).
-       * Default/full view shows NO names or numbers on the chart.
-       * When stepping through a round, highlights ONLY:
-       *  - the eliminated candidate node from this round
-       *  - the next round's remaining candidate nodes (with incoming vote count)
-       *  - the preference transfer links from that eliminated candidate (with numbers)
-       */
-      function buildSankeyData(e, activeStep) {
-        const candMap = Object.create(null);
-        e.candidates.forEach((c, idx) => {
-          const partyKey = H.normalizeParty(c.party);
-          candMap[c.name] = {
-            index: idx,
-            label: shortName(c.name),
-            fullName: H.decodeEntities(c.name),
-            rawParty: H.decodeEntities(c.party || "Independent"),
-            partyKey,
-            abbrev: H.PARTY_ABBREV[partyKey],
-            color: H.PARTY_COLORS[partyKey],
-            prefColor: H.PARTY_PREF_COLORS[partyKey],
-          };
-        });
-
-        const nodes = [];
-        const links = [];
-        const nodeKey = (stage, rawName) => `${stage}::${rawName}`;
-        const maxStage = e.rounds.length;
-
-        // Precompute active candidates & totals per stage
-        const stages = [];
-        let activeCandidates = e.candidates.map((c) => c.name);
-        let stageTotals = Object.create(null);
-        e.candidates.forEach((c, idx) => {
-          stageTotals[c.name] = e.firstPreferences[idx] || 0;
-        });
-
-        stages.push({
-          candidates: activeCandidates.slice(),
-          totals: { ...stageTotals },
-          excludedHere: e.rounds[0] ? e.rounds[0].excluded : null,
-          roundObj: e.rounds[0] || null,
-        });
-
-        e.rounds.forEach((round, rIdx) => {
-          const nextCandidates = activeCandidates.filter((n) => n !== round.excluded);
-          const nextTotals = Object.create(null);
-          const progEntry = e.progressiveTotals[rIdx];
-          nextCandidates.forEach((name) => {
-            const idx = candMap[name].index;
-            nextTotals[name] = progEntry ? progEntry.totals[idx] : e.finalTotals[idx];
-          });
-          stages.push({
-            candidates: nextCandidates.slice(),
-            totals: nextTotals,
-            excludedHere: e.rounds[rIdx + 1] ? e.rounds[rIdx + 1].excluded : null,
-            roundObj: e.rounds[rIdx + 1] || null,
-          });
-          activeCandidates = nextCandidates;
-          stageTotals = nextTotals;
-        });
-
-        // For activeStep > 0: map receiving votes from the excluded candidate of that round
-        const activeRound = activeStep > 0 ? e.rounds[activeStep - 1] : null;
-        const incomingByCandidate = Object.create(null);
-        if (activeRound) {
-          for (const f of activeRound.flows) {
-            incomingByCandidate[f.to] = f.votes;
-          }
-        }
-
-        // Push nodes stage by stage, sorted DESCENDING by vote total, excluded pinned LAST (bottom)
-        stages.forEach((st, stageIdx) => {
-          const ordered = st.candidates.slice().sort((a, b) => {
-            if (a === st.excludedHere) return 1;
-            if (b === st.excludedHere) return -1;
-            return st.totals[b] - st.totals[a];
-          });
-
-          const stageLabel =
-            stageIdx === 0
-              ? "1st Pref"
-              : stageIdx === maxStage
-              ? "2CP Final"
-              : `After Rd ${stageIdx}`;
-
-          for (const rawName of ordered) {
-            const info = candMap[rawName];
-            const val = st.totals[rawName];
-            const isExcludedHere = rawName === st.excludedHere;
-
-            // Highlight logic when stepping
-            const isActiveExcluded =
-              activeStep > 0 &&
-              stageIdx === activeStep - 1 &&
-              rawName === activeRound.excluded;
-            const isActiveReceiver =
-              activeStep > 0 &&
-              stageIdx === activeStep;
-            const isHighlighted =
-              activeStep === 0 || isActiveExcluded || isActiveReceiver;
-
-            const incoming = isActiveReceiver ? (incomingByCandidate[rawName] || 0) : 0;
-
-            let labelText = "";
-            if (isActiveReceiver && incoming > 0) {
-              labelText = `+${H.fmt(incoming)}`;
-            } else if (isActiveExcluded) {
-              labelText = H.fmt(val);
-            }
-
-            // Build breakdown lines if this node is excluded at this stage
-            let flowBreakdown = [];
-            if (isExcludedHere && st.roundObj) {
-              flowBreakdown = st.roundObj.flows
-                .slice()
-                .sort((a, b) => b.votes - a.votes)
-                .map((f) => {
-                  const dest = candMap[f.to];
-                  return {
-                    toLabel: `${dest.fullName} (${dest.abbrev})`,
-                    color: dest.color,
-                    votes: f.votes,
-                  };
-                });
-            }
-
-            nodes.push({
-              name: nodeKey(stageIdx, rawName),
-              depth: stageIdx,
-              itemStyle: {
-                color: info.color,
-                borderColor: isActiveExcluded
-                  ? "#111"
-                  : isExcludedHere && activeStep === 0
-                  ? "#333"
-                  : "#fff",
-                borderWidth: isActiveExcluded ? 2 : 1,
-                opacity: isHighlighted ? 1 : 0.14,
-              },
-              label: {
-                show: labelText !== "",
-                formatter: () => labelText,
-                fontSize: 11,
-                fontWeight: 700,
-                color: "#1c2430",
-                position: isActiveExcluded ? "left" : "right",
-              },
-              _displayName: info.fullName,
-              _party: info.rawParty,
-              _abbrev: info.abbrev,
-              _stageLabel: stageLabel,
-              _votes: val,
-              _excluded: isExcludedHere,
-              _roundNum: st.roundObj ? st.roundObj.order : null,
-              _flowBreakdown: flowBreakdown,
-            });
-          }
-        });
-
-        // Push links: carry-overs (main party colour) + transfers (lighter preference colour)
-        e.rounds.forEach((round, rIdx) => {
-          const fromStage = rIdx;
-          const toStage = rIdx + 1;
-          const isCurrentRound = activeStep === round.order;
-          const nextCandidates = stages[toStage].candidates;
-          const exclInfo = candMap[round.excluded];
-
-          // Carry-over links
-          for (const name of nextCandidates) {
-            const carry = stages[fromStage].totals[name];
-            if (carry <= 0) continue;
-            const info = candMap[name];
-            links.push({
-              source: nodeKey(fromStage, name),
-              target: nodeKey(toStage, name),
-              value: carry,
-              lineStyle: {
-                color: info.color,
-                opacity: activeStep === 0 ? 0.52 : 0.04,
-              },
-              label: { show: false },
-              _kind: "carry",
-              _fromLabel: `${info.fullName} (${info.abbrev})`,
-              _toLabel: `${info.fullName} (${info.abbrev})`,
-              _round: round.order,
-            });
-          }
-
-          // Preference transfer links (lighter/preference version of receiving party's colour)
-          for (const f of round.flows) {
-            if (f.votes <= 0) continue;
-            const destInfo = candMap[f.to];
-            links.push({
-              source: nodeKey(fromStage, round.excluded),
-              target: nodeKey(toStage, f.to),
-              value: f.votes,
-              lineStyle: {
-                color: destInfo.prefColor,
-                opacity: isCurrentRound ? 0.92 : activeStep > 0 ? 0.04 : 0.72,
-              },
-              label: {
-                show: isCurrentRound,
-                formatter: () => H.fmt(f.votes),
-                fontSize: 10,
-                fontWeight: 700,
-                color: "#1c2430",
-              },
-              _kind: "transfer",
-              _fromLabel: `${exclInfo.fullName} (${exclInfo.abbrev})`,
-              _toLabel: `${destInfo.fullName} (${destInfo.abbrev})`,
-              _round: round.order,
-            });
-          }
-        });
-
-        return { nodes, links };
-      }
-
+      /** Draws the active variant and refreshes the step controls. Side effect: resizes the chart box. */
       function renderSankey(e) {
-        const { nodes, links } = buildSankeyData(e, currentStep);
+        // Narrow screens keep the unlabelled overview but step one round at a time,
+        // as per-round labels do not fit across every round at once.
+        const narrow = chartEl.clientWidth < 560;
+        const view = variant ?? (narrow && currentStep > 0 ? "C" : "A");
+        // Variant C has no overview, so when forced it always sits on a round.
+        if (variant === "C" && currentStep === 0) currentStep = 1;
+        const rounds = e.rounds.length;
+        chartEl.style.flex = "none";
+        chartEl.style.minHeight = "0";
+        chartEl.style.height = (view === "B" ? 90 + rounds * 92 : narrow ? 540 : 620) + "px";
+        sankeyChart.resize();
         sankeyTitle.textContent = `${e.electorate} District — Preference flow`;
+        const state = { step: currentStep, gaps: "even", percent: "round" };
+        const size = { width: sankeyChart.getWidth(), height: sankeyChart.getHeight() };
+        sankeyChart.setOption(SankeyRender.electorate[view](e, state, size), true);
 
-        sankeyChart.setOption(
-          {
-            animationDuration: 320,
-            animationDurationUpdate: 280,
-            tooltip: {
-              trigger: "item",
-              triggerOn: "mousemove",
-              formatter: (params) => {
-                if (params.dataType === "edge") {
-                  const d = params.data;
-                  const kind =
-                    d._kind === "transfer"
-                      ? `<strong>Round ${d._round} preference flow</strong>`
-                      : `Carried forward`;
-                  return `${kind}<br/>${d._fromLabel}<br/>→ ${d._toLabel}<br/><strong>${H.fmt(d.value)} votes</strong>`;
-                }
-                const d = params.data;
-                let html =
-                  `<strong>${d._displayName}</strong> (${d._abbrev})<br/>` +
-                  `${d._party}<br/>${d._stageLabel}: <strong>${H.fmt(d._votes)} votes</strong>`;
-                if (d._excluded && d._flowBreakdown.length > 0) {
-                  html += `<br/><div style="margin-top:6px;border-top:1px solid #e2e6ec;padding-top:4px;">` +
-                    `<strong>Excluded in Round ${d._roundNum} — votes to:</strong><br/>` +
-                    d._flowBreakdown
-                      .map(
-                        (f) =>
-                          `<span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${f.color};margin-right:5px;"></span>${f.toLabel}: <strong>${H.fmt(f.votes)}</strong>`
-                      )
-                      .join("<br/>") +
-                    `</div>`;
-                }
-                return html;
-              },
-            },
-            series: [
-              {
-                type: "sankey",
-                left: 38,
-                right: 68,
-                top: 14,
-                bottom: 14,
-                nodeWidth: 16,
-                nodeGap: 10,
-                layoutIterations: 0, // preserve exact high->low ordering per round
-                draggable: false,
-                emphasis: { focus: "adjacency" },
-                lineStyle: { curveness: 0.45 },
-                data: nodes,
-                links,
-              },
-            ],
-          },
-          true
-        );
-
-        // Update step controls & detail strip
+        // Update step controls
         const totalRounds = e.rounds.length;
-        btnBack.disabled = currentStep === 0;
+        const floor = variant === "C" ? 1 : 0;
+        btnBack.disabled = currentStep <= floor;
         btnForward.disabled = currentStep >= totalRounds;
-        btnReset.disabled = currentStep === 0;
+        btnReset.disabled = currentStep <= floor;
         stepStatus.textContent =
           currentStep === 0
             ? "Full view"
             : `Round ${currentStep} / ${totalRounds}`;
-
-        const elim = H.ORDER_ELIMINATED[e.slug];
-        if (currentStep === 0) {
-          stepDetail.innerHTML =
-            `<span><strong>Full view</strong> — hover a bar for transfers, or step through with <strong>Forward</strong>.</span>`;
-        } else {
-          const r = elim[currentStep - 1];
-          const sortedFlows = r.flows.slice().sort((a, b) => b.votes - a.votes);
-          const chips = sortedFlows
-            .map(
-              (f) =>
-                `<span class="flow-chip"><span class="swatch" style="background:${f.prefColor}"></span>${shortName(f.to)} (${f.abbrev}): <strong>${H.fmt(f.votes)}</strong> (${H.pct(f.votes, r.ballotPapers)})</span>`
-            )
-            .join("");
-          stepDetail.innerHTML =
-            `<span><strong>Round ${r.order}:</strong> ${r.name} (${r.abbrev}) excluded — <strong>${H.fmt(r.ballotPapers)}</strong> distributed:</span>` +
-            chips;
-        }
-      }
-
-      /**
-       * 2PP single-line semicircle:
-       * Winner Primary : Winner Preferences : 2nd Place Preferences : 2nd Place Primary
-       */
-      function renderGauge(e) {
-        const seat = H.SEAT_RESULTS[e.slug];
-        const w = seat.winner;
-        const r = seat.runnerUp;
-        const total2cp = w.votes + r.votes;
-
-        gaugeChart.setOption(
-          {
-            tooltip: {
-              trigger: "item",
-              formatter: (p) =>
-                `<strong>${p.data._cand} (${p.data._abbrev})</strong><br/>` +
-                `${p.data._kind}: <strong>${H.fmt(p.value)}</strong> (${H.pct1(p.value, total2cp)})`,
-            },
-            series: [
-              {
-                name: "2PP",
-                type: "pie",
-                radius: ["68%", "96%"],
-                center: ["50%", "96%"],
-                startAngle: 180,
-                endAngle: 360,
-                padAngle: 0.6,
-                label: { show: false },
-                emphasis: { scale: false },
-                data: [
-                  {
-                    value: w.firstPref,
-                    name: `${w.abbrev} Primary`,
-                    itemStyle: { color: w.color },
-                    _cand: w.name,
-                    _abbrev: w.abbrev,
-                    _kind: "Primary",
-                  },
-                  {
-                    value: w.prefVotes,
-                    name: `${w.abbrev} Preferences`,
-                    itemStyle: { color: w.prefColor },
-                    _cand: w.name,
-                    _abbrev: w.abbrev,
-                    _kind: "Preferences",
-                  },
-                  {
-                    value: r.prefVotes,
-                    name: `${r.abbrev} Preferences`,
-                    itemStyle: { color: r.prefColor },
-                    _cand: r.name,
-                    _abbrev: r.abbrev,
-                    _kind: "Preferences",
-                  },
-                  {
-                    value: r.firstPref,
-                    name: `${r.abbrev} Primary`,
-                    itemStyle: { color: r.color },
-                    _cand: r.name,
-                    _abbrev: r.abbrev,
-                    _kind: "Primary",
-                  },
-                ],
-              },
-            ],
-          },
-          true
-        );
-
-        gaugeCaption.innerHTML =
-          `<div><strong>${w.abbrev}</strong> ${H.fmt(w.votes)} (${H.pct(w.votes, total2cp)}) &nbsp;·&nbsp; ` +
-          `<strong>${r.abbrev}</strong> ${H.fmt(r.votes)} (${H.pct(r.votes, total2cp)})</div>` +
-          `<div class="sub">${H.fmt(w.firstPref)} : ${H.fmt(w.prefVotes)} : ${H.fmt(r.prefVotes)} : ${H.fmt(r.firstPref)}</div>`;
       }
 
       function renderElimList(e) {
@@ -846,17 +425,31 @@
       function renderAll() {
         const e = H.BY_SLUG[currentSlug];
         renderSankey(e);
-        renderGauge(e);
         renderElimList(e);
       }
 
+      /** Finds an electorate by exact name, or by a search that matches only one. */
+      function findElectorate(text) {
+        const query = text.trim().toLowerCase();
+        if (!query) return null;
+        const matches = H.ELECTORATES.filter((e) => e.electorate.toLowerCase().includes(query));
+        return matches.find((e) => e.electorate.toLowerCase() === query) ?? (matches.length === 1 ? matches[0] : null);
+      }
+
+      // Emptied on focus because a datalist only suggests options matching the current text.
+      selectEl.addEventListener("focus", () => { selectEl.value = ""; });
+      // An unfinished or unknown search falls back to the electorate on screen.
+      selectEl.addEventListener("blur", () => { selectEl.value = H.BY_SLUG[currentSlug].electorate; });
       selectEl.addEventListener("change", () => {
-        currentSlug = selectEl.value;
+        const match = findElectorate(selectEl.value);
+        if (!match) return;
+        currentSlug = match.slug;
         currentStep = 0;
         const url = new URL(window.location.href);
         url.searchParams.set("electorate", currentSlug);
         window.history.replaceState(null, "", url.toString());
         renderAll();
+        selectEl.blur();
       });
 
       btnForward.addEventListener("click", () => {
@@ -885,8 +478,7 @@
       });
 
       window.addEventListener("resize", () => {
-        sankeyChart.resize();
-        gaugeChart.resize();
+        renderAll();
       });
 
       renderAll();
