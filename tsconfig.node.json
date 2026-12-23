@@ -1,0 +1,12 @@
+// Code that runs in Node: the scripts and the build. "nodenext" resolves imports as Node will.
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "nodenext",
+    "lib": ["ES2022"],
+    "types": ["node"],
+    "tsBuildInfoFile": "node_modules/.cache/tsc/node.tsbuildinfo"
+  },
+  // src/frame is listed because the build renders the header and footer from it.
+  "include": ["scripts/**/*.ts", "vite/**/*.ts", "vite.config.ts", "src/frame/**/*.ts"]
+}

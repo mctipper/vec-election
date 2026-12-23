@@ -1,17 +1,4 @@
 {
-  "compilerOptions": {
-    "target": "ES2022",
-    "module": "ESNext",
-    "moduleResolution": "bundler",
-    "strict": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
-    "noFallthroughCasesInSwitch": true,
-    "skipLibCheck": true,
-    "forceConsistentCasingInFileNames": true,
-    "resolveJsonModule": true,
-    "esModuleInterop": true,
-    "types": ["node"]
-  },
-  "include": ["scripts/**/*.ts"]
+  "files": [],
+  "references": [{ "path": "./tsconfig.site.json" }, { "path": "./tsconfig.node.json" }]
 }
