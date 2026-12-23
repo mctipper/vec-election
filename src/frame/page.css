@@ -73,6 +73,11 @@ main { flex: 1 0 auto; display: flex; flex-direction: column; width: 100%; max-w
   color: var(--muted);
 }
 
+.panel-note { margin: 8px 0 0; }
+.panel-note + .panel-note { margin-top: 6px; }
+
+.picker { align-self: flex-start; max-width: 100%; font: inherit; padding: 4px 8px; margin-bottom: 12px; }
+
 footer {
   padding: 12px 24px 18px;
   font-size: 12px;
@@ -94,5 +99,7 @@ main > .panel { flex: 1 0 auto; }
   .header-inner { padding-left: 25px; padding-right: 25px; }
   footer { padding-left: 8px; padding-right: 8px; }
 }
+/* Matches the width at which the sankey switches to its phone layout. */
+@media (max-width: 609px) { .picker { align-self: center; font-size: 14px; } }
 /* Below this the footer no longer fits on one line, so the credit takes a second and the divider goes. */
 @media (max-width: 500px) { .footer-divider { display: none; } .footer-credit { display: block; width: fit-content; margin-top: 4px; } }

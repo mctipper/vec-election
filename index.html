@@ -14,9 +14,12 @@
       <div class="panel-header">
         <h2 class="panel-title">How did preferences flow for a single party?</h2>
       </div>
-      <!-- Party dropdown goes here. -->
-      <div id="party-sankey" class="sankey-box" style="--sankey-min: 460px;"></div>
-      <!-- Exclusions note, preference ratio and options go here. -->
+      <select id="party-select" class="picker" aria-label="Party" autocomplete="off"></select>
+      <!-- The chart's description is set as its label, which only a role makes screen readers announce. -->
+      <div id="party-sankey" class="sankey-box" role="img" style="--sankey-min: 460px;"></div>
+      <p class="panel-subtitle panel-note" id="party-note"></p>
+      <p class="panel-subtitle panel-note" id="party-ratio"></p>
+      <!-- Options go here. -->
     </section>
   </main>
 
