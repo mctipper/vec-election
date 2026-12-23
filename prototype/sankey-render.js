@@ -318,6 +318,27 @@
     label: { show: true, position, color: INK, fontSize: 12, formatter: text },
   });
 
+  /** Rendered width of some text, in pixels. */
+  function textWidth(text, font) {
+    const context = document.createElement("canvas").getContext("2d");
+    context.font = font;
+    return context.measureText(text).width;
+  }
+
+  /** Widest label in a column, in pixels. Measured so the flows get all the width the labels do not need. */
+  const labelWidth = (nodes, fontSize) =>
+    Math.max(0, ...nodes.map((node) => textWidth(node.label.formatter, `${fontSize}px sans-serif`)));
+
+  /** Black or white, whichever has the higher WCAG contrast against a hex colour. */
+  function inkOn(hex) {
+    const [r, g, b] = [1, 3, 5].map((start) => {
+      const channel = parseInt(hex.slice(start, start + 2), 16) / 255;
+      return channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4;
+    });
+    const luminance = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    return 1.05 / (luminance + 0.05) >= (luminance + 0.05) / 0.05 ? "#ffffff" : "#000000";
+  }
+
   // State-wide bars stay one solid colour. Splitting them into own and received votes
   // would line each segment up with particular outgoing flows, implying a trace the data lacks.
 
@@ -364,64 +385,119 @@
     const ledger = ledgers[key];
     const { colour, name } = M.unitInfo(key);
     const narrow = size.width < 560;
-    const box = { left: narrow ? 118 : 170, right: narrow ? 146 : 190, top: 52, bottom: 12 };
+    // Labels beside the bars show only the %; full names and counts live in the tooltips.
+    // Own votes are not preferences, so they have no % and get a word instead.
     const left = [];
     const right = [];
     const links = [];
+    const allReceived = Object.values(ledger.receivedFrom).reduce((total, votes) => total + votes, 0);
     const own = { color: colour, opacity: 0.35, curveness: 0.5 };
 
     if (state.includeOwn && ledger.primary > 0) {
       const tip = `${fmt(ledger.primary)} primary votes for ${name}`;
-      left.push(stateNode("primary", 0, ledger.primary, colour, "left", `${key} primary  ${fmt(ledger.primary)}`, tip));
+      left.push(stateNode("primary", 0, ledger.primary, colour, "left", "Primary", tip));
       links.push({ source: "primary", target: "party", value: ledger.primary, lineStyle: own, tip });
     }
     for (const [from, votes] of ranked(ledger.receivedFrom)) {
       const source = M.unitInfo(from);
-      const label = from === key ? `Other ${key}` : from;
-      const tip = `<strong>${source.name} → ${name}</strong><br/>${fmt(votes)} votes`;
-      left.push(stateNode(`from|${from}`, 0, votes, source.colour, "left", `${label}  ${fmt(votes)}`, tip));
+      const tip = `<strong>${source.name} → ${name}</strong><br/>${fmt(votes)} votes<br/>` +
+        `${pct1(votes, allReceived)} of all preferences received`;
+      left.push(stateNode(`from|${from}`, 0, votes, source.colour, "left", pct1(votes, allReceived), tip));
       links.push({ source: `from|${from}`, target: "party", value: votes, tip,
         lineStyle: { color: blend(source.colour, colour, false), opacity: 0.6, curveness: 0.5 } });
     }
 
     if (state.includeOwn && ledger.kept > 0) {
       const tip = `${fmt(ledger.kept)} votes stayed with ${name} candidates in the final two`;
-      right.push(stateNode("kept", 2, ledger.kept, colour, "right", `${key}  ${fmt(ledger.kept)}`, tip));
+      right.push(stateNode("kept", 2, ledger.kept, colour, "right", "Kept", tip));
       links.push({ source: "party", target: "kept", value: ledger.kept, lineStyle: own, tip });
     }
     for (const [to, votes] of ranked(ledger.passedTo)) {
       const target = M.unitInfo(to);
-      const label = to === key ? `Other ${key}` : to;
       const tip = `<strong>${name} → ${target.name}</strong><br/>${fmt(votes)} votes<br/>` +
         `${pct1(votes, ledger.passed)} of all preferences given<br/>` +
         `${pct1(votes, ledger.eligible[to])} where ${to} was still in the count ` +
         `(${ledger.available[to]} of ${ledger.exclusions} exclusions)`;
       right.push(stateNode(`to|${to}`, 2, votes, target.colour, "right",
-        `${label}  ${fmt(votes)} · ${pct1(votes, ledger.passed)}`, tip));
+        pct1(votes, ledger.passed), tip));
       links.push({ source: "party", target: `to|${to}`, value: votes, tip,
         lineStyle: { color: blend(colour, target.colour, false), opacity: 0.6, curveness: 0.5 } });
     }
 
     const sum = (nodes) => nodes.reduce((total, node) => total + node.value, 0);
-    // Totals cover preferences only, so they stay the same whether or not own votes are drawn.
-    const receivedTotal = sum(left) - (state.includeOwn ? ledger.primary : 0);
     const middle = stateNode("party", 1, Math.max(sum(left), sum(right)), colour, "inside", "",
-      `<strong>${name}</strong><br/>Preferences received: ${fmt(receivedTotal)}` +
+      `<strong>${name}</strong><br/>Preferences received: ${fmt(allReceived)}` +
       `<br/>Preferences given: ${fmt(ledger.passed)}`);
     const columns = [left, [middle], right].filter((nodes) => nodes.length > 0);
     const gap = 15; // one label line, so slivers stay readable
-    spreadColumns(columns, size.height - box.top - box.bottom, gap, false, 28);
+    const nodeWidth = narrow ? 28 : 34; // wide enough for a three-letter party code
+    const labelRoom = narrow ? 6 : 24;
+    const fontSize = narrow ? 11 : 12;
+    // On a phone the dropdown sits right above the chart, so the party name is not repeated.
+    const top = narrow ? 8 : 30;
+    const bottom = 12;
+    const extent = size.height - top - bottom;
+    const scale = spreadColumns(columns, extent, gap, false, 28);
+
+    const codeSize = fontSize - 1;
+    const codeFont = `700 ${codeSize}px sans-serif`;
+    /** Party code of an outer bar. Own-vote bars belong to the selected party. */
+    const codeOf = (node) => node.name.split("|")[1] ?? key;
+    /** Whether a bar is big enough to hold its party code. */
+    const holdsCode = (node) =>
+      node.value * scale >= codeSize + 2 && textWidth(codeOf(node), codeFont) <= nodeWidth - 2;
+    // Expanding OTH is for telling minor parties apart, so there a code that misses out moves beside the %.
+    if (state.expanded) {
+      for (const node of [...left, ...right]) {
+        if (!holdsCode(node)) node.label.formatter = `${codeOf(node)} ${node.label.formatter}`;
+      }
+    }
+
+    // Measured last, once every label has its final text.
+    const box = {
+      left: labelWidth(left, fontSize) + labelRoom, right: labelWidth(right, fontSize) + labelRoom, top, bottom,
+    };
     const data = columns.flat();
     if (narrow) for (const node of data) node.label.fontSize = 11;
 
-    // Headings hug the outer edges so they sit over the labels they describe.
+    const centre = box.left + (size.width - box.left - box.right) / 2;
+
+    /**
+     * Party codes inside one side's bars, skipping any bar too small to hold its text.
+     * Drawn as graphics because a sankey node has only one label, which the % already uses.
+     */
+    const partyCodes = (nodes, x) => nodes.filter(holdsCode).map((node) => {
+      const item = heading(codeOf(node), { x, y: box.top + node.localY * extent + node.value * scale / 2 });
+      Object.assign(item.style, { fill: inkOn(node.itemStyle.color), font: codeFont });
+      return { ...item, z: 10 };
+    });
+
+    /**
+     * Total placed against the party bar, level with the middle of that side's flows where they meet it.
+     * Own votes are skipped: the totals cover preferences only, whether or not own votes are drawn.
+     */
+    const flowTotal = (title, votes, ownVotes, direction) => {
+      if (votes === 0) return [];
+      const flowMiddle = middle.localY * extent + (ownVotes + votes / 2) * scale;
+      const item = heading(`${title}\n${fmt(votes)}`,
+        { x: centre + direction * (nodeWidth / 2 + (narrow ? 2 : 4)), y: box.top + flowMiddle },
+        direction < 0 ? "right" : "left");
+      item.z = 10; // above the flows, which otherwise paint over it
+      Object.assign(item.style, { backgroundColor: "rgba(255,255,255,0.85)", padding: narrow ? 3 : [5, 9], borderRadius: 6 });
+      return [item];
+    };
     const headings = [
-      heading(`Preferences received\n${fmt(receivedTotal)}`, { x: 4, y: 20 }, "left"),
-      heading(narrow ? key : name, { x: box.left + (size.width - box.left - box.right) / 2, y: 20 }),
-      heading(`Preferences given\n${fmt(ledger.passed)}`, { x: size.width - 4, y: 20 }, "right"),
+      ...(narrow ? [] : [heading(`${name} (${key})`, { x: centre, y: 12 })]),
+      ...flowTotal("Received", allReceived, state.includeOwn ? ledger.primary : 0, -1),
+      ...flowTotal("Given", ledger.passed, state.includeOwn ? ledger.kept : 0, 1),
     ];
-    for (const item of headings) item.style = { ...item.style, fill: INK, font: `700 ${narrow ? 12 : 14}px sans-serif`, lineHeight: 18 };
-    return chartOption(baseSeries({ ...box, nodeGap: gap, data, links }), headings);
+    for (const item of headings) item.style = { ...item.style, fill: INK, font: `700 ${narrow ? 11 : 14}px sans-serif`, lineHeight: narrow ? 15 : 18 };
+    // Added after the heading styles above, which would otherwise overwrite the codes' colours.
+    const codes = [
+      ...partyCodes(left, box.left + nodeWidth / 2),
+      ...partyCodes(right, size.width - box.right - nodeWidth / 2),
+    ];
+    return chartOption(baseSeries({ ...box, nodeWidth, nodeGap: gap, data, links }), [...headings, ...codes]);
   }
 
   /** Variant C: every group's transfers together, with the selected party lit. */

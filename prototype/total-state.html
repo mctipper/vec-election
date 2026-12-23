@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Total State — 2026 Victorian Election (Prototype)</title>
+  <title>Statewide Preference Flow — 2026 Victorian Election (Prototype)</title>
   <script src="data-bundle.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.min.js"></script>
   <script src="data-helpers.js"></script>
@@ -27,19 +27,15 @@
       background: var(--bg);
       color: var(--text);
       min-height: 100vh;
+      min-height: 100svh; /* excludes a phone's collapsible toolbar, so the chart does not resize while scrolling */
       display: flex;
       flex-direction: column;
     }
 
-    header {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 12px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
+    header { background: var(--surface); border-bottom: 1px solid var(--border); }
+
+    /* main's side padding plus the card's border and padding, so header text lines up with the card's text. */
+    .header-inner { width: 100%; max-width: 1600px; margin: 0 auto; padding: 12px 41px; }
 
     .brand {
       display: flex;
@@ -54,6 +50,9 @@
       letter-spacing: -0.01em;
     }
 
+    .subheader { margin: 2px 0 0; font-size: 14px; color: var(--muted); }
+    .subheader a { color: var(--accent); }
+
     .proto-badge {
       font-size: 11px;
       font-weight: 600;
@@ -66,32 +65,12 @@
       border-radius: 999px;
     }
 
-    nav {
-      display: flex;
-      gap: 8px;
-    }
-
-    nav a {
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-      padding: 6px 12px;
-      border-radius: 6px;
-      color: var(--muted);
-      border: 1px solid transparent;
-    }
-
-    nav a:hover {
-      background: var(--bg);
-      color: var(--text);
-    }
-
-    nav a.active {
-      background: var(--accent);
-      color: #ffffff;
-    }
-
-    main { flex: 1; width: 100%; max-width: 1600px; margin: 0 auto; padding: 16px 24px; }
+    /*
+     * The page is a column: header and footer keep their size, and main, the card and then the
+     * sankey take whatever height is left. Nothing shrinks, so a short window scrolls instead.
+     */
+    header, footer { flex: none; }
+    main { flex: 1 0 auto; display: flex; flex-direction: column; width: 100%; max-width: 1600px; margin: 0 auto; padding: 16px 24px; }
 
     .panel {
       background: var(--surface);
@@ -132,42 +111,59 @@
       margin: 0 auto;
     }
 
+    footer a { color: var(--accent); }
+
+    main > .panel { flex: 1 0 auto; }
+    /* The fixed basis stops the chart's own canvas from holding the box open when the window shrinks. */
+    #party-sankey { flex: 1 0 var(--sankey-min); min-height: var(--sankey-min); overflow: hidden; }
+
     /* Sankey variant controls */
+    #party-select { align-self: flex-start; max-width: 100%; font: inherit; padding: 4px 8px; margin-bottom: 12px; }
+    .options-title { margin: 16px 0 6px; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
     .options { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 12px; color: var(--muted); margin-bottom: 8px; }
     .options select { font: inherit; color: var(--text); padding: 3px 6px; }
     .shade-key { display: inline-block; width: 22px; height: 10px; vertical-align: -1px; margin-right: 4px; }
-    @media (max-width: 900px) { main { display: block !important; padding: 8px !important; } }
+    @media (max-width: 900px) { main { padding: 8px; } .header-inner { padding-left: 25px; padding-right: 25px; } footer { padding-left: 8px; padding-right: 8px; } }
+    /* Matches the width at which the sankey switches to its phone layout. */
+    @media (max-width: 609px) { #party-select { align-self: center; font-size: 14px; } }
+    /* Below this the footer no longer fits on one line, so the credit takes a second and the divider goes. */
+    @media (max-width: 500px) { .footer-divider { display: none; } .footer-credit { display: block; width: fit-content; margin-top: 4px; } }
   </style>
 </head>
 <body>
   <header>
-    <div class="brand">
-      <h1>2026 Victorian Election — Total State</h1>
-      <span class="proto-badge">Prototype</span>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>2026 Victorian Election</h1>
+        <span class="proto-badge">Prototype</span>
+      </div>
+      <p class="subheader">Statewide Preference Flow <span aria-hidden="true">•</span> <a href="electorate-page.html">Per Electorate</a></p>
     </div>
-    <nav>
-      <a href="electorate-page.html">Per Electorate</a>
-      <a href="total-state.html" class="active">Total State</a>
-    </nav>
   </header>
 
   <main>
     <!-- State-wide party sankey (ticket 09) -->
     <section class="panel">
       <div class="panel-header">
-        <h2 class="panel-title">Where did their preferences go?</h2>
-        <label>Party <select id="party-select" style="font: inherit; padding: 4px 8px;"></select></label>
+        <h2 class="panel-title">How did preferences flow for a single party?</h2>
       </div>
+      <select id="party-select" aria-label="Party"></select>
+      <div id="party-sankey" style="--sankey-min: 460px;"></div>
+      <div class="panel-subtitle" id="party-note" style="margin-top: 8px;"></div>
+      <div class="panel-subtitle" id="party-ratio" style="margin-top: 6px;"></div>
+      <h3 class="options-title">Options</h3>
       <div class="options">
         <label><input type="checkbox" id="include-own" /> Include primary votes and votes kept to the final two</label>
         <label><input type="checkbox" id="expand-other" /> Show every minor party (expand OTH)</label>
       </div>
-      <div id="party-sankey" style="height: 460px;"></div>
-      <div class="panel-subtitle" id="party-note" style="margin-top: 8px;"></div>
     </section>
   </main>
 
-  <footer>Source: Victorian Electoral Commission (VEC)</footer>
+  <footer>
+    <span>Source: Victorian Electoral Commission (VEC)</span>
+    <span class="footer-divider" aria-hidden="true">|</span>
+    <span class="footer-credit">Slopped together by <a href="https://github.com/mctipper/vec-election">mctipper</a></span>
+  </footer>
 
   <script>
     (function () {
@@ -179,6 +175,7 @@
       const includeOwn = document.getElementById("include-own");
       const expandOther = document.getElementById("expand-other");
       const partyNote = document.getElementById("party-note");
+      const partyRatio = document.getElementById("party-ratio");
       const partyChart = echarts.init(document.getElementById("party-sankey"));
       const collapsedLedgers = SankeyModel.stateLedgers(H.ELECTORATES);
       const expandedLedgers = SankeyModel.stateLedgers(H.ELECTORATES, true);
@@ -222,19 +219,24 @@
         }
         const ledgers = expandOther.checked ? expandedLedgers : collapsedLedgers;
         const party = partySelect.value;
-        // Taller when expanded, as each extra party needs its own label line.
-        document.getElementById("party-sankey").style.height = expandOther.checked ? "680px" : "480px";
-        partyChart.resize();
         const ledger = ledgers[party];
-        partyChart.setOption(SankeyRender.state[view](
-          ledgers,
-          { party, percent: "passed", includeOwn: includeOwn.checked },
-          { width: partyChart.getWidth(), height: partyChart.getHeight() }
-        ), true);
         partyNote.textContent = `${party} candidates were excluded ${ledger.exclusions} times, passing on ` +
           `${H.fmt(ledger.passed)} votes. ${H.pct1(ledger.passedOwn, ledger.passed)} were their own primary votes; ` +
           `the rest came from candidates excluded earlier, and the two cannot be told apart once passed on.` +
           (party === "IND" ? " Independents are not a party, so this is not evidence of party behaviour." : "");
+        const received = Object.values(ledger.receivedFrom).reduce((total, votes) => total + votes, 0);
+        partyRatio.textContent = "Preference ratio (given / received): " +
+          (received > 0 ? (ledger.passed / received).toFixed(2) : "none, as no preferences were received");
+
+        // Sized after the text above is set, as its line count decides how much height is left.
+        // Taller minimum when expanded, as each extra party needs its own label line.
+        document.getElementById("party-sankey").style.setProperty("--sankey-min", expandOther.checked ? "660px" : "460px");
+        partyChart.resize();
+        partyChart.setOption(SankeyRender.state[view](
+          ledgers,
+          { party, percent: "passed", includeOwn: includeOwn.checked, expanded: expandOther.checked },
+          { width: partyChart.getWidth(), height: partyChart.getHeight() }
+        ), true);
       }
 
       partySelect.addEventListener("change", renderParty);
