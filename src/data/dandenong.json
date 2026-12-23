@@ -27,7 +27,7 @@
       "party": "Libertarian (formerly Liberal Democrats)"
     },
     {
-      "name": "D&#39;ARCY, Catherine",
+      "name": "D'ARCY, Catherine",
       "party": "The Greens"
     },
     {
@@ -73,7 +73,7 @@
           "votes": 65
         },
         {
-          "to": "D&#39;ARCY, Catherine",
+          "to": "D'ARCY, Catherine",
           "votes": 49
         },
         {
@@ -104,7 +104,7 @@
           "votes": 203
         },
         {
-          "to": "D&#39;ARCY, Catherine",
+          "to": "D'ARCY, Catherine",
           "votes": 139
         },
         {
@@ -131,7 +131,7 @@
           "votes": 168
         },
         {
-          "to": "D&#39;ARCY, Catherine",
+          "to": "D'ARCY, Catherine",
           "votes": 829
         },
         {
@@ -154,7 +154,7 @@
           "votes": 354
         },
         {
-          "to": "D&#39;ARCY, Catherine",
+          "to": "D'ARCY, Catherine",
           "votes": 416
         },
         {
@@ -165,7 +165,7 @@
     },
     {
       "order": 5,
-      "excluded": "D&#39;ARCY, Catherine",
+      "excluded": "D'ARCY, Catherine",
       "ballotPapers": 7673,
       "flows": [
         {

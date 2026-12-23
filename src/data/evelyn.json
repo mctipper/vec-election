@@ -7,7 +7,7 @@
       "party": "Australian Labor Party"
     },
     {
-      "name": "O&#39;BRIEN, Michelle",
+      "name": "O'BRIEN, Michelle",
       "party": "Family First"
     },
     {
@@ -52,7 +52,7 @@
           "votes": 71
         },
         {
-          "to": "O&#39;BRIEN, Michelle",
+          "to": "O'BRIEN, Michelle",
           "votes": 138
         },
         {
@@ -75,7 +75,7 @@
     },
     {
       "order": 2,
-      "excluded": "O&#39;BRIEN, Michelle",
+      "excluded": "O'BRIEN, Michelle",
       "ballotPapers": 1439,
       "flows": [
         {

@@ -11,7 +11,7 @@
       "party": "Animal Justice Party"
     },
     {
-      "name": "O&#39;BRIEN, Danny",
+      "name": "O'BRIEN, Danny",
       "party": "The Nationals"
     },
     {
@@ -56,7 +56,7 @@
           "votes": 68
         },
         {
-          "to": "O&#39;BRIEN, Danny",
+          "to": "O'BRIEN, Danny",
           "votes": 128
         },
         {
@@ -87,7 +87,7 @@
           "votes": 139
         },
         {
-          "to": "O&#39;BRIEN, Danny",
+          "to": "O'BRIEN, Danny",
           "votes": 51
         },
         {
@@ -110,7 +110,7 @@
           "votes": 206
         },
         {
-          "to": "O&#39;BRIEN, Danny",
+          "to": "O'BRIEN, Danny",
           "votes": 247
         },
         {
@@ -129,7 +129,7 @@
       "ballotPapers": 5153,
       "flows": [
         {
-          "to": "O&#39;BRIEN, Danny",
+          "to": "O'BRIEN, Danny",
           "votes": 1441
         },
         {
@@ -148,7 +148,7 @@
       "ballotPapers": 9224,
       "flows": [
         {
-          "to": "O&#39;BRIEN, Danny",
+          "to": "O'BRIEN, Danny",
           "votes": 8473
         },
         {
@@ -220,7 +220,7 @@
   "grandTotal": 44444,
   "twoCandidatePreferred": [
     {
-      "candidate": "O&#39;BRIEN, Danny",
+      "candidate": "O'BRIEN, Danny",
       "votes": 27416
     },
     {

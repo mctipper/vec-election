@@ -3,7 +3,7 @@
   "scrapedAt": "2026-12-19T20:59:15.103Z",
   "candidates": [
     {
-      "name": "DOLEJŠ&#205;, Angel",
+      "name": "DOLEJŠÍ, Angel",
       "party": "The Greens"
     },
     {
@@ -19,7 +19,7 @@
       "party": "Australian Labor Party"
     },
     {
-      "name": "GILBERT, Genevi&#232;ve",
+      "name": "GILBERT, Geneviève",
       "party": "Family First"
     },
     {
@@ -44,11 +44,11 @@
   "rounds": [
     {
       "order": 1,
-      "excluded": "GILBERT, Genevi&#232;ve",
+      "excluded": "GILBERT, Geneviève",
       "ballotPapers": 319,
       "flows": [
         {
-          "to": "DOLEJŠ&#205;, Angel",
+          "to": "DOLEJŠÍ, Angel",
           "votes": 59
         },
         {
@@ -79,7 +79,7 @@
       "ballotPapers": 606,
       "flows": [
         {
-          "to": "DOLEJŠ&#205;, Angel",
+          "to": "DOLEJŠÍ, Angel",
           "votes": 100
         },
         {
@@ -106,7 +106,7 @@
       "ballotPapers": 1897,
       "flows": [
         {
-          "to": "DOLEJŠ&#205;, Angel",
+          "to": "DOLEJŠÍ, Angel",
           "votes": 1617
         },
         {
@@ -129,7 +129,7 @@
       "ballotPapers": 3851,
       "flows": [
         {
-          "to": "DOLEJŠ&#205;, Angel",
+          "to": "DOLEJŠÍ, Angel",
           "votes": 284
         },
         {
@@ -148,7 +148,7 @@
       "ballotPapers": 6605,
       "flows": [
         {
-          "to": "DOLEJŠ&#205;, Angel",
+          "to": "DOLEJŠÍ, Angel",
           "votes": 5022
         },
         {
@@ -220,7 +220,7 @@
   "grandTotal": 44133,
   "twoCandidatePreferred": [
     {
-      "candidate": "DOLEJŠ&#205;, Angel",
+      "candidate": "DOLEJŠÍ, Angel",
       "votes": 15601
     },
     {

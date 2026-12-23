@@ -3,7 +3,7 @@
   "scrapedAt": "2026-12-19T21:00:04.962Z",
   "candidates": [
     {
-      "name": "WALKER, Lu&#226;n",
+      "name": "WALKER, Luân",
       "party": "The West Party"
     },
     {
@@ -58,7 +58,7 @@
       "ballotPapers": 182,
       "flows": [
         {
-          "to": "WALKER, Lu&#226;n",
+          "to": "WALKER, Luân",
           "votes": 35
         },
         {
@@ -97,7 +97,7 @@
       "ballotPapers": 287,
       "flows": [
         {
-          "to": "WALKER, Lu&#226;n",
+          "to": "WALKER, Luân",
           "votes": 49
         },
         {
@@ -132,7 +132,7 @@
       "ballotPapers": 814,
       "flows": [
         {
-          "to": "WALKER, Lu&#226;n",
+          "to": "WALKER, Luân",
           "votes": 140
         },
         {
@@ -159,7 +159,7 @@
     },
     {
       "order": 4,
-      "excluded": "WALKER, Lu&#226;n",
+      "excluded": "WALKER, Luân",
       "ballotPapers": 1720,
       "flows": [
         {

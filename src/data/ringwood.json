@@ -27,7 +27,7 @@
       "party": "The Greens"
     },
     {
-      "name": "O&#39;CONNOR, John",
+      "name": "O'CONNOR, John",
       "party": "One Nation Victoria"
     },
     {
@@ -78,7 +78,7 @@
           "votes": 34
         },
         {
-          "to": "O&#39;CONNOR, John",
+          "to": "O'CONNOR, John",
           "votes": 30
         },
         {
@@ -117,7 +117,7 @@
           "votes": 253
         },
         {
-          "to": "O&#39;CONNOR, John",
+          "to": "O'CONNOR, John",
           "votes": 41
         },
         {
@@ -148,7 +148,7 @@
           "votes": 117
         },
         {
-          "to": "O&#39;CONNOR, John",
+          "to": "O'CONNOR, John",
           "votes": 383
         },
         {
@@ -179,7 +179,7 @@
           "votes": 1464
         },
         {
-          "to": "O&#39;CONNOR, John",
+          "to": "O'CONNOR, John",
           "votes": 53
         }
       ]
@@ -202,14 +202,14 @@
           "votes": 1692
         },
         {
-          "to": "O&#39;CONNOR, John",
+          "to": "O'CONNOR, John",
           "votes": 181
         }
       ]
     },
     {
       "order": 6,
-      "excluded": "O&#39;CONNOR, John",
+      "excluded": "O'CONNOR, John",
       "ballotPapers": 6118,
       "flows": [
         {

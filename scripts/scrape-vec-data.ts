@@ -73,12 +73,18 @@ function stripTags(html: string): string {
   return html.replace(/<[^>]*>/g, "");
 }
 
+/**
+ * Decode the HTML entities VEC uses in candidate and party names.
+ *
+ * `&amp;` is decoded first because VEC double-encodes some text (`&amp;#39;`);
+ * decoding it last would leave a literal `&#39;` in the output.
+ */
 function unescapeHtml(s: string): string {
   return s
+    .replace(/&amp;/g, "&")
     .replace(/&#(\d+);/g, (_, dec) => String.fromCodePoint(parseInt(dec, 10)))
     .replace(/&quot;/g, '"')
-    .replace(/&apos;/g, "'")
-    .replace(/&amp;/g, "&");
+    .replace(/&apos;/g, "'");
 }
 
 function parseNumber(s: string): number {
@@ -170,7 +176,8 @@ async function scrapeElectorate(slug: string): Promise<ElectorateResult> {
   const roundRegex = /^([\d,]+) ballot papers transferred from (\d+)\w{2} excluded candidate, (.+)$/;
 
   for (let r = 2; r < rows.length; r++) {
-    const row = rows[r].map((c: string): string => trim(stripTags(c)));
+    // Decode here too, so an excluded candidate's name matches its entry in `candidates`.
+    const row = rows[r].map((c: string): string => unescapeHtml(trim(stripTags(c))));
     const label = row[0];
 
     const roundMatch = label.match(roundRegex);
