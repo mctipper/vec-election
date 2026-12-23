@@ -9,6 +9,7 @@ import { electorateDescription, roundDescription } from "#src/electorate/elector
 import { electorateOption } from "#src/electorate/electorate-option.ts";
 import { electorateSummary } from "#src/electorate/electorate-summary.ts";
 import { preferenceShade } from "#src/electorate/preference-shade.ts";
+import { roundAnimation } from "#src/electorate/step-animation.ts";
 import { mountStepControls, type StepAction } from "#src/electorate/step-controls.ts";
 import { electorateChanged, nextStep, previousStep, resetStep, type StepState } from "#src/electorate/step-state.ts";
 import { PARTY_DICTIONARY } from "#src/party/victorian-parties.ts";
@@ -59,12 +60,16 @@ const controls = mountStepControls(
   (action) => {
     if (!shown) throw new Error("No electorate to step through");
     shown.state = TRANSITIONS[action](shown.state);
-    draw(shown);
+    // Only going forwards plays the round; Start asks for "next" too.
+    draw(shown, action === "next");
   },
 );
 
-/** Draws the current step: the controls, then the chart. */
-function draw({ electorate, stages, state: current }: Shown): void {
+/**
+ * Draws the current step: the controls, then the chart, playing the round if `animate`.
+ * The words are final at once; only the chart is revealed over time.
+ */
+function draw({ electorate, stages, state: current }: Shown, animate: boolean = false): void {
   const { step } = current;
   // Text first, as its line count decides how much height the chart has.
   controls.show(current, step ? roundOutcome(electorate, stages, step).excluded : null);
@@ -77,7 +82,7 @@ function draw({ electorate, stages, state: current }: Shown): void {
       ? roundDescription(electorate, stages, step)
       : electorateDescription(electorate, stages),
   };
-  chart.show((size) => electorateOption(view, size));
+  chart.show((size) => electorateOption(view, size), animate && step > 0 ? roundAnimation(step) : undefined);
 }
 
 /** Shows one electorate from its overview: the key and key point, then the controls and chart. */

@@ -24,12 +24,23 @@ export interface ChartSize {
 /** Lays out one view for the current size. Must be safe to call again on every resize. */
 export type OptionBuilder = (size: ChartSize) => SankeyChartOption;
 
+/**
+ * Plays something over a freshly drawn chart. `chart` is the ECharts instance, left untyped so
+ * callers need not know ECharts. Returns a way to stop early, or calls `done` on finishing. Either
+ * way the chart is redrawn, so a playback need not undo its changes. Throw only before changing
+ * anything.
+ */
+export type Playback = (chart: unknown, done: () => void) => () => void;
+
 export interface SankeyMount {
   /**
    * Draws a view from scratch and remembers it for resizes. Call after any text around the chart
    * has been updated, as its line count decides how much height is left.
+   *
+   * `play` runs once over this drawing, unless the device asks for reduced motion. Any later
+   * drawing, including a resize, ends it first. The chart ignores the pointer while it runs.
    */
-  show(build: OptionBuilder): void;
+  show(build: OptionBuilder, play?: Playback): void;
 }
 
 /**
@@ -40,14 +51,35 @@ export interface SankeyMount {
 export function mountSankey(element: HTMLElement): SankeyMount {
   const chart = init(element);
   let current: OptionBuilder | null = null;
+  let stopPlaying: (() => void) | null = null;
+
+  /** Ends any playback and gives the pointer back. Leaves the chart as the playback had it. */
+  const halt = (): void => {
+    element.style.pointerEvents = "";
+    stopPlaying?.();
+    stopPlaying = null;
+  };
 
   /** Fits the canvas to the box before laying out, as the labels and bars are placed in pixels. */
   const draw = (): void => {
     if (!current) return;
+    halt();
     chart.resize();
     const size = { width: chart.getWidth(), height: chart.getHeight(), narrow: matchMedia(PHONE_QUERY).matches };
     const option = current(size);
     chart.setOption(matchMedia(STILL_QUERY).matches ? { ...option, animation: false } : option, { notMerge: true });
+  };
+
+  /** Runs `playback` over the chart just drawn, keeping the finished picture if it cannot start. */
+  const start = (playback: Playback): void => {
+    // Hovering would fight the playback over opacity.
+    element.style.pointerEvents = "none";
+    try {
+      stopPlaying = playback(chart, draw);
+    } catch (error) {
+      console.warn("Showing the chart without animation", error);
+      draw();
+    }
   };
 
   // The observer also reports the size it starts with, and changes `show` has already drawn.
@@ -56,9 +88,11 @@ export function mountSankey(element: HTMLElement): SankeyMount {
   }).observe(element);
 
   return {
-    show(build) {
+    show(build: OptionBuilder, play?: Playback): void {
       current = build;
       draw();
+      // Asked at each call, as the setting can change while the page is open.
+      if (play && !matchMedia(STILL_QUERY).matches) start(play);
     },
   };
 }

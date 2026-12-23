@@ -1,0 +1,201 @@
+/**
+ * Reaches the bars and flows of an already drawn sankey, so they can be hidden and revealed.
+ * The only module that touches ECharts internals.
+ *
+ * ECharts is pinned to exactly 5.6.0 in package.json because of this file: there is no public way
+ * to get from a chart to its drawn elements, so any release, even a patch, may rename or reshape
+ * what is read here. Before changing the version, watch a round play on the electorate page.
+ *
+ * Nothing about the internals is trusted: each is checked before anything is changed, so an
+ * unexpected shape leaves the chart as drawn.
+ */
+import { graphic } from "echarts/core";
+
+/** Something drawn whose opacity can be changed. */
+export interface Fadeable {
+  setOpacity(opacity: number): void;
+  /** Eases to the opacity over `duration` milliseconds. */
+  fadeTo(opacity: number, duration: number): void;
+}
+
+/** One node's bar. Changes last only until the chart is next drawn. */
+export interface DrawnBar extends Fadeable {
+  /** The node's entry in the series data, as given to ECharts. */
+  readonly item: unknown;
+  /** The top edge and height, in the series' own pixels. */
+  readonly top: number;
+  readonly height: number;
+  /** The opacity it was drawn with. */
+  readonly opacity: number;
+  /** Null when the node has no label. */
+  readonly label: Fadeable | null;
+  /** Hides all but the top `height` pixels. This also cuts off the label. */
+  clipTo(height: number): void;
+  /** Eases a clipped bar back to its full height, then removes the clip. */
+  revealAll(duration: number): void;
+  unclip(): void;
+}
+
+/** One link's ribbon. Assumes a left-to-right sankey. */
+export interface DrawnFlow {
+  /** The link's entry in the series data, as given to ECharts. */
+  readonly item: unknown;
+  /** Hides the whole ribbon. */
+  close(): void;
+  /** Uncovers a closed ribbon from its source end; does nothing to one that was never closed. */
+  open(duration: number): void;
+}
+
+export interface DrawnSankey {
+  readonly bars: readonly DrawnBar[];
+  readonly flows: readonly DrawnFlow[];
+}
+
+/** The chart is not built the way this module expects. */
+export class DrawnSankeyError extends Error {
+  /** Says which part was unexpected, to show what an ECharts upgrade broke. */
+  constructor(problem: string) {
+    super(`Cannot reach the drawn sankey: ${problem}`);
+    this.name = "DrawnSankeyError";
+  }
+}
+
+// The slices of ECharts' private model and zrender's elements that are used here.
+interface ChartInternals {
+  getModel(): unknown;
+}
+interface ModelInternals {
+  getSeriesByIndex(index: number): unknown;
+}
+interface SeriesInternals {
+  getData(type?: "edge"): unknown;
+}
+interface DataInternals {
+  count(): unknown;
+  getRawDataItem(index: number): unknown;
+  getItemGraphicEl(index: number): unknown;
+}
+interface StyledElement {
+  setStyle(key: "opacity", value: number): unknown;
+  animateTo(target: { style: { opacity: number } }, config: { duration: number }): unknown;
+}
+interface ClippableElement extends StyledElement {
+  readonly shape: unknown;
+  readonly style: unknown;
+  setClipPath(clip: InstanceType<typeof graphic.Rect>): unknown;
+  removeClipPath(): unknown;
+  getTextContent(): unknown;
+}
+
+/** Narrows to an object whose properties can be inspected. */
+function isObject(value: unknown): value is Readonly<Record<string, unknown>> {
+  return typeof value === "object" && value !== null;
+}
+
+/** Narrows to an object offering each named method. */
+function hasMethods<T>(value: unknown, names: readonly (keyof T & string)[]): value is T {
+  return isObject(value) && names.every((name: keyof T & string): boolean => typeof value[name] === "function");
+}
+
+/** Returns `value` as a `T`, or throws `DrawnSankeyError` naming what was missing. */
+function expect<T>(value: unknown, names: readonly (keyof T & string)[], what: string): T {
+  if (!hasMethods<T>(value, names)) throw new DrawnSankeyError(`unexpected ${what}`);
+  return value;
+}
+
+/** Reads one number of an element's shape, throwing `DrawnSankeyError` if it is not there. */
+function shapeNumber({ shape }: ClippableElement, key: string): number {
+  const value = isObject(shape) ? shape[key] : undefined;
+  if (typeof value !== "number" || !Number.isFinite(value)) throw new DrawnSankeyError(`no shape.${key}`);
+  return value;
+}
+
+/** Narrows a drawn node or link element. */
+function element(value: unknown): ClippableElement {
+  return expect<ClippableElement>(
+    value,
+    ["setStyle", "animateTo", "setClipPath", "removeClipPath", "getTextContent"],
+    "element",
+  );
+}
+
+/** Wraps something with a style in the two ways its opacity is changed. */
+function fadeable(target: StyledElement): Fadeable {
+  return {
+    setOpacity: (opacity: number): void => {
+      target.setStyle("opacity", opacity);
+    },
+    fadeTo: (opacity: number, duration: number): void => {
+      target.animateTo({ style: { opacity } }, { duration });
+    },
+  };
+}
+
+/** Wraps a node's element. */
+function bar(item: unknown, el: ClippableElement): DrawnBar {
+  const x = shapeNumber(el, "x");
+  const top = shapeNumber(el, "y");
+  const width = shapeNumber(el, "width");
+  const height = shapeNumber(el, "height");
+  const opacity = isObject(el.style) && typeof el.style.opacity === "number" ? el.style.opacity : 1;
+  const text = el.getTextContent();
+  let clip: InstanceType<typeof graphic.Rect> | null = null;
+  return {
+    ...fadeable(el),
+    item,
+    top,
+    height,
+    opacity,
+    label: text ? fadeable(expect<StyledElement>(text, ["setStyle", "animateTo"], "label")) : null,
+    clipTo(shown: number): void {
+      clip = new graphic.Rect({ shape: { x, y: top, width, height: shown } });
+      el.setClipPath(clip);
+    },
+    revealAll(duration: number): void {
+      clip?.animateTo({ shape: { height } }, { duration, done: (): void => {
+        el.removeClipPath();
+      } });
+    },
+    unclip(): void {
+      el.removeClipPath();
+    },
+  };
+}
+
+/** Wraps a link's element. */
+function flow(item: unknown, el: ClippableElement): DrawnFlow {
+  const from = shapeNumber(el, "x1");
+  const to = shapeNumber(el, "x2");
+  let clip: InstanceType<typeof graphic.Rect> | null = null;
+  return {
+    item,
+    close(): void {
+      // Far taller than any chart, so only the width ever clips.
+      clip = new graphic.Rect({ shape: { x: from, y: -5000, width: 0, height: 10000 } });
+      el.setClipPath(clip);
+    },
+    open(duration: number): void {
+      clip?.animateTo({ shape: { width: to - from } }, { duration, easing: "cubicInOut" });
+    },
+  };
+}
+
+/** Pairs each drawn element of a node or edge list with the item that produced it. */
+function drawnItems<T>(value: unknown, wrap: (item: unknown, el: ClippableElement) => T): T[] {
+  const data = expect<DataInternals>(value, ["count", "getRawDataItem", "getItemGraphicEl"], "series data");
+  const count = data.count();
+  if (typeof count !== "number") throw new DrawnSankeyError("unexpected data count");
+  return Array.from({ length: count }, (_: unknown, index: number): T =>
+    wrap(data.getRawDataItem(index), element(data.getItemGraphicEl(index))));
+}
+
+/**
+ * Reads the first series of a drawn sankey chart, changing nothing.
+ * Throws `DrawnSankeyError` if the chart is not as expected.
+ */
+export function drawnSankey(chart: unknown): DrawnSankey {
+  const model = expect<ChartInternals>(chart, ["getModel"], "chart").getModel();
+  const series = expect<ModelInternals>(model, ["getSeriesByIndex"], "model").getSeriesByIndex(0);
+  const data = expect<SeriesInternals>(series, ["getData"], "series");
+  return { bars: drawnItems(data.getData(), bar), flows: drawnItems(data.getData("edge"), flow) };
+}
