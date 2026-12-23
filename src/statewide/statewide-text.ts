@@ -6,10 +6,19 @@ import type { StateLedger } from "#src/vote-model/state-ledgers.ts";
 
 /** How often the party was excluded, and how much of what it passed on can be traced. */
 export function exclusionsNote(partyKey: string, ledger: StateLedger): string {
+  // With nothing passed on there is no share or tracing to speak of.
+  if (ledger.exclusions === 0) {
+    return withCaveat(partyKey, `${partyKey} candidates were never excluded, so passed on no preferences.`);
+  }
   const times = ledger.exclusions === 1 ? "once" : `${ledger.exclusions} times`;
   const note = `${partyKey} candidates were excluded ${times}, passing on ${fmt(ledger.given)} votes. ` +
     `${pct1(ledger.givenOwnPrimary, ledger.given)} were their own primary votes; ` +
     `the rest came from candidates excluded earlier, and the two cannot be told apart once passed on.`;
+  return withCaveat(partyKey, note);
+}
+
+/** Warns against reading the Independents' combined figures as a party's. */
+function withCaveat(partyKey: string, note: string): string {
   return partyKey === "IND"
     ? `${note} Independents are not a party, so this is not evidence of party behaviour.`
     : note;
@@ -25,9 +34,15 @@ export function preferenceRatio(ledger: StateLedger): string {
 
 /**
  * Text stand-in for the chart: both sides' flows, which are otherwise only drawn, then the notes.
- * Covers preferences only, like the totals on the chart.
+ * The side totals cover preferences only, like the totals on the chart; `includeOwn` states the
+ * primary and kept votes separately, as the chart then draws them too.
  */
-export function chartDescription(partyKey: string, ledger: StateLedger, dictionary: PartyDictionary): string {
+export function chartDescription(
+  partyKey: string,
+  ledger: StateLedger,
+  dictionary: PartyDictionary,
+  includeOwn: boolean,
+): string {
   /** One side of the chart as a sentence. */
   const side = (title: string, totals: ReadonlyMap<string, number>, total: number): string => {
     const parts = ranked(totals).map(([key, votes]) =>
@@ -39,6 +54,9 @@ export function chartDescription(partyKey: string, ledger: StateLedger, dictiona
     `Sankey diagram of the preferences received and given by ${dictionary.unitInfo(partyKey).name} across the state.`,
     side("Received from", ledger.receivedFrom, ledger.received),
     side("Given to", ledger.givenTo, ledger.given),
+    ...(includeOwn
+      ? [`Also shown: ${fmt(ledger.primary)} primary votes, and ${fmt(ledger.kept)} votes kept to the final two.`]
+      : []),
     exclusionsNote(partyKey, ledger),
     preferenceRatio(ledger),
   ].join(" ");

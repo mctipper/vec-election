@@ -19,7 +19,11 @@
       <div id="party-sankey" class="sankey-box" role="img" style="--sankey-min: 460px;"></div>
       <p class="panel-subtitle panel-note" id="party-note"></p>
       <p class="panel-subtitle panel-note" id="party-ratio"></p>
-      <!-- Options go here. -->
+      <h3 class="options-title" id="options-title">Options</h3>
+      <div class="options" role="group" aria-labelledby="options-title">
+        <label><input type="checkbox" id="include-own" autocomplete="off" /> Include primary votes and votes kept to the final two</label>
+        <label><input type="checkbox" id="expand-other" autocomplete="off" /> Show every minor party (expand OTH)</label>
+      </div>
     </section>
   </main>
 

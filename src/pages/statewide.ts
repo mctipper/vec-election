@@ -5,45 +5,82 @@ import { requireElement } from "#src/dom/require-element.ts";
 import { PARTY_DICTIONARY } from "#src/party/victorian-parties.ts";
 import { mountSankey } from "#src/sankey/mount-chart.ts";
 import { loadElectorates } from "#src/site-data/electorates.ts";
+import { partyChoices, selectedParty } from "#src/statewide/party-choices.ts";
 import { fillPartyPicker } from "#src/statewide/party-picker.ts";
 import { statewideOption } from "#src/statewide/statewide-option.ts";
 import { chartDescription, exclusionsNote, preferenceRatio } from "#src/statewide/statewide-text.ts";
-import { stateLedgers } from "#src/vote-model/state-ledgers.ts";
+import { stateLedgers, type StateLedger } from "#src/vote-model/state-ledgers.ts";
 
 const PARTY_PARAM = "party";
 const DEFAULT_PARTY = "ON";
+const MIN_HEIGHT = "460px";
+const EXPANDED_MIN_HEIGHT = "660px"; // each extra party needs a label line of its own
 
 const select = requireElement("party-select", HTMLSelectElement);
+const includeOwn = requireElement("include-own", HTMLInputElement);
+const expandOther = requireElement("expand-other", HTMLInputElement);
 const note = requireElement("party-note", HTMLParagraphElement);
 const ratio = requireElement("party-ratio", HTMLParagraphElement);
-const chart = mountSankey(requireElement("party-sankey", HTMLDivElement));
+const chartBox = requireElement("party-sankey", HTMLDivElement);
+const chart = mountSankey(chartBox);
 
-// The data never changes while the page is open, so it is summed once.
-const ledgers = stateLedgers(loadElectorates(), PARTY_DICTIONARY, false);
+// The data never changes while the page is open, so both settings are summed once.
+const electorates = loadElectorates();
+const collapsedLedgers = stateLedgers(electorates, PARTY_DICTIONARY, false);
+const expandedLedgers = stateLedgers(electorates, PARTY_DICTIONARY, true);
+const everyMinor = partyChoices(expandedLedgers, PARTY_DICTIONARY).minors;
 
-/** Shows one party: its notes, then the chart. Throws for a key that has no ledger. */
-function render(partyKey: string): void {
-  const ledger = ledgers.get(partyKey);
+/** The ledgers matching the OTH checkbox, which is the only record of that setting. */
+function currentLedgers(): ReadonlyMap<string, StateLedger> {
+  return expandOther.checked ? expandedLedgers : collapsedLedgers;
+}
+
+/** Shows the selected party as the controls are set: its notes, then the chart. */
+function render(): void {
+  const partyKey = select.value;
+  const ledger = currentLedgers().get(partyKey);
   if (!ledger) throw new Error(`No state-wide ledger for "${partyKey}"`);
 
-  // Text first, as its line count decides how much height is left for the chart.
+  // Text and height first, as both decide how much room the chart has.
   note.textContent = exclusionsNote(partyKey, ledger);
   ratio.textContent = preferenceRatio(ledger);
+  chartBox.style.setProperty("--sankey-min", expandOther.checked ? EXPANDED_MIN_HEIGHT : MIN_HEIGHT);
 
   const view = {
     partyKey,
     ledger,
     dictionary: PARTY_DICTIONARY,
-    includeOwn: false,
-    expanded: false,
-    description: chartDescription(partyKey, ledger, PARTY_DICTIONARY),
+    includeOwn: includeOwn.checked,
+    expanded: expandOther.checked,
+    description: chartDescription(partyKey, ledger, PARTY_DICTIONARY, includeOwn.checked),
   };
   chart.show((size) => statewideOption(view, size));
 }
 
-const initial = fillPartyPicker(select, [...ledgers.keys()], PARTY_DICTIONARY, readParam(PARTY_PARAM), DEFAULT_PARTY);
+/** Rebuilds the dropdown for the OTH setting and selects the party that stands in for `wanted`. */
+function offerParties(wanted: string | null): string {
+  const choices = partyChoices(currentLedgers(), PARTY_DICTIONARY);
+  const selected = selectedParty(wanted, choices, everyMinor, DEFAULT_PARTY);
+  fillPartyPicker(select, choices, PARTY_DICTIONARY, selected);
+  return selected;
+}
+
 select.addEventListener("change", () => {
   replaceParam(PARTY_PARAM, select.value);
-  render(select.value);
+  render();
 });
-render(initial);
+includeOwn.addEventListener("change", render);
+expandOther.addEventListener("change", () => {
+  const previous = select.value;
+  const selected = offerParties(previous);
+  // Left alone otherwise, so an address without the parameter does not gain one.
+  if (selected !== previous) replaceParam(PARTY_PARAM, selected);
+  render();
+});
+
+// Set rather than read, so a state the browser restored cannot override the address.
+const shared = readParam(PARTY_PARAM);
+includeOwn.checked = false;
+expandOther.checked = shared !== null && everyMinor.includes(shared);
+offerParties(shared);
+render();
