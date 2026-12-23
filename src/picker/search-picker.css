@@ -1,0 +1,13 @@
+/* The searchable dropdown. Its input also takes .picker, for the frame's size and placement. */
+.search-picker { position: relative; width: 242px; max-width: 100%; }
+.search-picker input { width: 100%; color: var(--text); background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%231c2430' stroke-width='2'%3E%3Cpath d='M2 4l4 4 4-4'/%3E%3C/svg%3E") no-repeat right 6px center / 11px; padding: 4px 24px 4px 12px; border: 1px solid #767676; border-radius: 2px; text-overflow: ellipsis; }
+.search-picker ul { position: absolute; z-index: 20; top: 100%; left: 0; right: 0; max-height: 280px; overflow-y: auto; margin: 2px 0 0; padding: 4px 0; list-style: none; background: var(--surface); border: 1px solid #767676; box-shadow: 0 6px 18px #0003; }
+.search-picker li { padding: 6px 12px; cursor: pointer; }
+.search-picker li:hover { background: var(--bg); }
+.search-picker li[aria-selected="true"] { background: var(--accent); color: #ffffff; }
+.search-picker li.empty { background: none; color: var(--muted); cursor: default; }
+
+@media (max-width: 609px) {
+  .search-picker { width: 217px; font-size: 14px; }
+  .search-picker li { padding: 9px 12px; }
+}

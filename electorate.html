@@ -14,9 +14,20 @@
       <div class="panel-header">
         <h2 class="panel-title">How did preferences flow in a single electorate?</h2>
       </div>
-      <!-- Electorate picker and step controls go here. -->
-      <div id="sankey-chart" class="sankey-box" style="--sankey-min: 620px;"></div>
-      <!-- Primary / Preferences key and key point go here. -->
+      <div class="controls">
+        <div class="search-picker">
+          <input id="electorate-select" class="picker" type="text" role="combobox" aria-label="Electorate" aria-autocomplete="list"
+            aria-controls="electorate-list" aria-expanded="false" autocomplete="off" autocorrect="off" spellcheck="false" />
+          <ul id="electorate-list" role="listbox" aria-label="Electorates" hidden></ul>
+        </div>
+      </div>
+      <!-- The chart's description is set as its label, which only a role makes screen readers announce. -->
+      <div id="sankey-chart" class="sankey-box electorate-sankey" role="img"></div>
+      <div class="options shade-row">
+        <span><span class="shade-key" id="key-primary" aria-hidden="true"></span>Primary</span>
+        <span><span class="shade-key" id="key-preferences" aria-hidden="true"></span>Preferences</span>
+      </div>
+      <p class="panel-subtitle key-point" id="electorate-note"></p>
     </section>
   </main>
 

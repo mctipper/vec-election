@@ -1,0 +1,16 @@
+/* What only the electorate page has: its controls, chart height and key. */
+.controls { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin-bottom: 12px; }
+.controls .picker { margin-bottom: 0; }
+
+/* Set here rather than inline, so the minimum follows a resize across the phone breakpoint. */
+.electorate-sankey { --sankey-min: 620px; }
+
+.shade-row { margin: 8px 0 0; }
+.shade-key { display: inline-block; width: 22px; height: 10px; vertical-align: -1px; margin-right: 4px; }
+.key-point { margin: 4px 0 0; }
+
+/* Matches the width at which the sankey switches to its phone layout. */
+@media (max-width: 609px) {
+  .controls { align-items: center; }
+  .electorate-sankey { --sankey-min: 540px; }
+}

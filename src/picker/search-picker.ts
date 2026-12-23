@@ -1,0 +1,135 @@
+/**
+ * A dropdown that can be searched, following the combobox pattern.
+ * Hand-built as browsers' own datalists behave differently on phones.
+ */
+
+export interface PickerOption {
+  readonly value: string;
+  /** Shown in the list and the input, and searched. */
+  readonly label: string;
+}
+
+export interface SearchPickerSettings {
+  /** Has `role="combobox"` and controls `list`. */
+  readonly input: HTMLInputElement;
+  /** Has `role="listbox"`, an id, and starts hidden. */
+  readonly list: HTMLUListElement;
+  readonly options: readonly PickerOption[];
+  /** The initial choice; must be the value of one of the options. */
+  readonly value: string;
+  /** Runs only when the choice changes. */
+  readonly onPick: (value: string) => void;
+}
+
+/**
+ * Turns an input and an empty list into a searchable dropdown. Search matches any part of a label.
+ *
+ * Invariant: when closed, the input shows the current choice; an unfinished search is dropped.
+ * Side effects: fills the list, sets the input's text and listens on both elements.
+ * Throws if `value` is not one of the options.
+ */
+export function mountSearchPicker({ input, list, options, value, onPick }: SearchPickerSettings): void {
+  const initial = options.find((option) => option.value === value);
+  if (!initial) throw new Error(`Search picker: "${value}" is not one of the options`);
+  let current: PickerOption = initial;
+  let shown: readonly PickerOption[] = [];
+  let active = -1;
+
+  /** Highlights one result and keeps it in view; an index with no result highlights nothing. */
+  const highlight = (index: number): void => {
+    active = index;
+    const target = shown[index] ? list.children[index] : undefined;
+    for (const item of list.children) item.setAttribute("aria-selected", String(item === target));
+    if (target) {
+      input.setAttribute("aria-activedescendant", target.id);
+      target.scrollIntoView({ block: "nearest" });
+    } else {
+      input.removeAttribute("aria-activedescendant");
+    }
+  };
+
+  /** One row of the list. */
+  const row = (text: string, index: number): HTMLLIElement => {
+    const item = document.createElement("li");
+    item.id = `${list.id}-${index}`;
+    item.role = "option";
+    item.textContent = text;
+    return item;
+  };
+
+  /** The row standing in for an empty result, which cannot be chosen. */
+  const noMatches = (): HTMLLIElement => {
+    const item = row("No matches", 0);
+    item.className = "empty";
+    item.setAttribute("aria-disabled", "true");
+    return item;
+  };
+
+  /** Shows the options containing the search text anywhere in their label. */
+  const open = (query: string): void => {
+    const text = query.trim().toLowerCase();
+    shown = options.filter((option) => option.label.toLowerCase().includes(text));
+    list.replaceChildren(...(shown.length > 0 ? shown.map((option, i) => row(option.label, i)) : [noMatches()]));
+    list.hidden = false;
+    input.setAttribute("aria-expanded", "true");
+    // A search starts at its first result; browsing starts at the current choice.
+    highlight(text ? 0 : shown.indexOf(current));
+  };
+
+  /** Hides the list and drops any unfinished search. */
+  const close = (): void => {
+    list.hidden = true;
+    input.setAttribute("aria-expanded", "false");
+    input.removeAttribute("aria-activedescendant");
+    input.value = current.label;
+  };
+
+  /** Opens the whole list. Selecting the text means typing replaces the current name straight away. */
+  const browse = (): void => {
+    open("");
+    input.select();
+  };
+
+  /** Closes on `option`, or on the current choice when there is none. */
+  const pick = (option: PickerOption | undefined): void => {
+    const changed = option !== undefined && option !== current;
+    if (option) current = option;
+    close();
+    input.blur(); // also puts a phone's keyboard away
+    if (changed) onPick(current.value);
+  };
+
+  input.addEventListener("focus", browse);
+  input.addEventListener("click", () => {
+    if (list.hidden) browse();
+  });
+  input.addEventListener("input", () => open(input.value));
+  input.addEventListener("blur", close);
+  input.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      close();
+      input.blur();
+      return;
+    }
+    if (event.key === "Enter") {
+      if (!list.hidden) pick(shown[active]);
+      return;
+    }
+    if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
+    event.preventDefault(); // the arrows would otherwise move the text cursor
+    if (list.hidden) {
+      open("");
+    } else if (shown.length > 0) {
+      const step = event.key === "ArrowDown" ? 1 : -1;
+      highlight(Math.min(shown.length - 1, Math.max(0, active + step)));
+    }
+  });
+  // Without this, pressing an option blurs the input and closes the list before the click lands.
+  list.addEventListener("mousedown", (event) => event.preventDefault());
+  list.addEventListener("click", (event) => {
+    const item = event.target instanceof Element ? event.target.closest("li") : null;
+    const option = item ? shown[[...list.children].indexOf(item)] : undefined;
+    if (option) pick(option);
+  });
+  close();
+}
