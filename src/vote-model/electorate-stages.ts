@@ -76,6 +76,29 @@ export function finalTwo(electorate: ElectorateResult, stages: readonly Stage[])
   return [winner, runnerUp];
 }
 
+/** What one round did: who went out, the parcel they held, and where everyone stood afterwards. */
+export interface RoundOutcome {
+  readonly excluded: Standing;
+  /** The votes shared out, which is the denominator for every gain in the round. */
+  readonly ballotPapers: number;
+  /** The stage the round led to, in display order. */
+  readonly after: readonly Standing[];
+}
+
+/**
+ * Looks up round `order`, counting from 1, in the stages of `electorate`.
+ * Throws `StagesError` for a round the count did not have.
+ */
+export function roundOutcome(electorate: ElectorateResult, stages: readonly Stage[], order: number): RoundOutcome {
+  const before = stages[order - 1];
+  const after = stages[order];
+  const excluded = before?.candidates.find((candidate) => candidate.excluded);
+  if (!before?.round || !after || !excluded) {
+    throw new StagesError(electorate.electorate, `there is no round ${order}`);
+  }
+  return { excluded, ballotPapers: before.round.ballotPapers, after: after.candidates };
+}
+
 /** Everyone on the ballot with their first preferences, in ballot order. */
 function entrants(electorate: ElectorateResult, dictionary: PartyDictionary): Standing[] {
   return electorate.candidates.map((candidate, index) => {

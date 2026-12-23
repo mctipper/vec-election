@@ -19,12 +19,15 @@ export interface FinalistLabel {
   readonly rich: { readonly b: typeof BOLD; readonly rule: typeof RULE };
 }
 
-/** Name, then total and share, then a rule with the preferences gained beneath it. */
-export function finalistLabel(candidate: Standing, totalVotes: number): FinalistLabel {
-  const { surname, abbreviation, total, primary } = candidate;
+/**
+ * Name, then total and share, then a rule with a gain beneath it. The caller supplies the gain, as
+ * it covers one round when stepping and the whole count otherwise; it must be free of markup.
+ */
+export function finalistLabel(candidate: Standing, totalVotes: number, gain: string): FinalistLabel {
+  const { surname, abbreviation, total } = candidate;
   return label(
     `{b|${labelText(`${surname} ${abbreviation}`)}}\n{b|${fmt(total)} · ${pct1(total, totalVotes)}}` +
-    `\n{rule|}\n+${fmt(total - primary)} prefs`,
+    `\n{rule|}\n${gain}`,
   );
 }
 
