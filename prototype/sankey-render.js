@@ -89,12 +89,15 @@
   const percentOf = (votes, round, electorate, base) =>
     pct1(votes, base === "round" ? round.ballotPapers : electorate.grandTotal);
 
-  /** Tooltip for a candidate's bar, itemising the split. */
-  function candidateTip(c, electorate) {
+  /** Tooltip for a candidate's bar, itemising the split at that point in the count. */
+  function candidateTip(c) {
+    const preferences = c.earlier + c.received;
     return `<strong>${c.name}</strong> (${c.abbreviation})<br/>` +
-      `Total: <strong>${fmt(c.total)}</strong> (${pct1(c.total, electorate.grandTotal)})<br/>` +
-      `Primary: ${fmt(c.primary)}<br/>Earlier preferences: ${fmt(c.earlier)}<br/>` +
-      `Just received: ${fmt(c.received)}`;
+      `Total: <strong>${fmt(c.total)}</strong><br/>` +
+      `Primary: ${fmt(c.primary)}<br/>` +
+      `Just received: ${fmt(c.received)}<br/>` +
+      `Total preferences: ${fmt(preferences)}<br/>` +
+      `% Pref of Total: ${pct1(preferences, c.total)}`;
   }
 
   /**
@@ -115,7 +118,7 @@
           candidate: c,
           stage: s,
           lit,
-          tip: candidateTip(c, electorate),
+          tip: candidateTip(c),
           itemStyle: {
             color: segmented([
               { votes: c.primary, colour: c.colour },
@@ -174,23 +177,25 @@
     const last = stages.length - 1;
     const stepping = state.step > 0;
     const narrow = size.width < 560;
-    const box = { left: narrow ? 8 : 104, right: 136, top: 30, bottom: 14 };
+    const box = { left: narrow ? 8 : 104, right: narrow ? 58 : 136, top: 30, bottom: 14 };
     const width = size.width - box.left - box.right;
     const extent = size.height - box.top - box.bottom;
     const gap = state.gaps === "even" ? MIN_GAP : 0;
     const graph = electorateGraph(electorate, stages, 0, last, state.step, state.percent, false);
     const scale = spreadColumns(graph.columns, extent, gap, false);
-    const columnStep = (width - NODE_WIDTH) / last;
+    // Thinner bars when many rounds share little width, so the flows between them stay visible.
+    const nodeWidth = Math.min(NODE_WIDTH, Math.max(3, Math.floor((width / last) * 0.35)));
+    const columnStep = (width - nodeWidth) / last;
 
     for (const node of graph.columns.flat()) {
       const { candidate: c, stage } = node;
       const gain = `+${fmt(c.received)} · ${graph.percent(c.received, Math.max(1, stage))}`;
       if (stage === last && (!stepping || state.step === last)) {
-        node.label = finalistLabel(c, electorate, stepping ? gain : `+${fmt(c.total - c.primary)} prefs`);
+        node.label = narrow && !stepping ? finalistLabelNarrow(c, electorate) : finalistLabel(c, electorate, stepping ? gain : `+${fmt(c.total - c.primary)} prefs`);
       } else if (stepping && stage === state.step && c.received > 0) {
         // Anchored to the received segment, not the bar's centre.
         const middle = (c.total - c.received / 2) * scale;
-        node.label = { show: true, position: [NODE_WIDTH + 4, middle], verticalAlign: "middle",
+        node.label = { show: true, position: [nodeWidth + 4, middle], verticalAlign: "middle",
           color: INK, fontSize: 11, fontWeight: 700, ...HALO, formatter: `${c.abbreviation} ${gain}` };
       } else if (stepping && stage === state.step - 1 && c.excluded) {
         // Bottom-anchored: the eliminated bar sits on the chart's lower edge.
@@ -202,13 +207,16 @@
 
     const headings = stepping
       ? stages.map((_, s) => heading(
-          s === 0 ? "Primary" : s === last ? "Final two" : `Rd ${s}`,
-          { x: box.left + s * columnStep + NODE_WIDTH / 2, y: 12 }))
+          s === 0 ? "Primary" : s === last ? "Final" : `Rd ${s}`,
+          { x: box.left + s * columnStep + nodeWidth / 2, y: 12 }))
       : [];
     return chartOption(
-      baseSeries({ ...box, nodeGap: gap, data: graph.columns.flat(), links: graph.links }), headings
+      baseSeries({ ...box, nodeWidth, nodeGap: gap, data: graph.columns.flat(), links: graph.links }), headings
     );
   }
+
+  /** Thin line between a finalist's result and their preferences. */
+  const LABEL_RULE = { borderColor: MUTED, borderWidth: 0.5, width: "100%", height: 0, lineHeight: 7 };
 
   /**
    * Label for a finalist: name, then total, then a rule with the gain beneath it.
@@ -220,8 +228,16 @@
       `\n{rule|}\n${gain}`,
     rich: {
       b: { fontWeight: 700, fontSize: 12, lineHeight: 17 },
-      rule: { borderColor: MUTED, borderWidth: 0.5, width: "100%", height: 0, lineHeight: 7 },
+      rule: LABEL_RULE,
     },
+  });
+
+  /** Shorter finalist label for the phone overview, where every round shares the width: party, share of the vote, then how much of that total was preferences. */
+  const finalistLabelNarrow = (c, electorate) => ({
+    show: true, position: "right", color: INK, fontSize: 12, lineHeight: 17,
+    formatter: `{b|${c.abbreviation}}\n{b|${pct1(c.total, electorate.grandTotal)}}` +
+      `\n{rule|}\n${pct1(c.total - c.primary, c.total)}\nprefs`,
+    rich: { b: { fontWeight: 700, fontSize: 12, lineHeight: 17 }, rule: LABEL_RULE },
   });
 
   /** Variant B: rounds run top to bottom, naming who went out beside each row. */
@@ -298,8 +314,9 @@
     const headings = [
       ...(narrow ? [heading(`${out.surname} ${out.abbreviation} out: ${fmt(out.total)} votes`,
         { x: size.width / 2, y: size.height - 12 })] : []),
-      heading(active === 1 ? "Primary" : `After round ${active - 1}`, { x: box.left + NODE_WIDTH / 2, y: 12 }),
-      heading(`After round ${active}`, { x: size.width - box.right - NODE_WIDTH / 2, y: 12 }),
+      // Aligned outwards from the bars, as centred headings collide on a phone.
+      heading(active === 1 ? "Primary" : `After round ${active - 1}`, { x: box.left + NODE_WIDTH, y: 12 }, "right"),
+      heading(`After round ${active}`, { x: size.width - box.right - NODE_WIDTH, y: 12 }, "left"),
     ];
     return chartOption(
       baseSeries({ ...box, nodeGap: gap, data: graph.columns.flat(), links: graph.links }), headings
@@ -589,5 +606,6 @@
     electorate: { A: electorateAcross, B: electorateDown, C: electorateRound },
     state: { A: statePassedOn, B: stateInAndOut, C: stateEveryParty },
     mountSwitcher,
+    prefShade,
   });
 })();

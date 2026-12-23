@@ -9,126 +9,7 @@
   <script src="data-helpers.js"></script>
   <script src="sankey-model.js"></script>
   <script src="sankey-render.js"></script>
-  <style>
-    :root {
-      --bg: #f6f7f9;
-      --surface: #ffffff;
-      --border: #dfe3e8;
-      --text: #1c2430;
-      --muted: #5c6675;
-      --accent: #1E64B7;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
-      min-height: 100svh; /* excludes a phone's collapsible toolbar, so the chart does not resize while scrolling */
-      display: flex;
-      flex-direction: column;
-    }
-
-    header { background: var(--surface); border-bottom: 1px solid var(--border); }
-
-    /* main's side padding plus the card's border and padding, so header text lines up with the card's text. */
-    .header-inner { width: 100%; max-width: 1600px; margin: 0 auto; padding: 12px 41px; }
-
-    .brand {
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-    }
-
-    .brand h1 {
-      margin: 0;
-      font-size: 18px;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-    }
-
-    .subheader { margin: 2px 0 0; font-size: 14px; color: var(--muted); }
-    .subheader a { color: var(--accent); }
-
-    .proto-badge {
-      font-size: 11px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      background: #fff3cd;
-      color: #7c5200;
-      border: 1px solid #f0d37a;
-      padding: 2px 7px;
-      border-radius: 999px;
-    }
-
-    /*
-     * The page is a column: header and footer keep their size, and main, the card and then the
-     * sankey take whatever height is left. Nothing shrinks, so a short window scrolls instead.
-     */
-    header, footer { flex: none; }
-    main { flex: 1 0 auto; display: flex; flex-direction: column; width: 100%; max-width: 1600px; margin: 0 auto; padding: 16px 24px; }
-
-    .panel {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .panel-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 10px;
-      flex-wrap: wrap;
-    }
-
-    .panel-title {
-      margin: 0;
-      font-size: 15px;
-      font-weight: 700;
-    }
-
-    .panel-subtitle {
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    footer {
-      padding: 12px 24px 18px;
-      font-size: 12px;
-      color: var(--muted);
-      max-width: 1600px;
-      width: 100%;
-      margin: 0 auto;
-    }
-
-    footer a { color: var(--accent); }
-
-    main > .panel { flex: 1 0 auto; }
-    /* The fixed basis stops the chart's own canvas from holding the box open when the window shrinks. */
-    #party-sankey { flex: 1 0 var(--sankey-min); min-height: var(--sankey-min); overflow: hidden; }
-
-    /* Sankey variant controls */
-    #party-select { align-self: flex-start; max-width: 100%; font: inherit; padding: 4px 8px; margin-bottom: 12px; }
-    .options-title { margin: 16px 0 6px; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
-    .options { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 12px; color: var(--muted); margin-bottom: 8px; }
-    .options select { font: inherit; color: var(--text); padding: 3px 6px; }
-    .shade-key { display: inline-block; width: 22px; height: 10px; vertical-align: -1px; margin-right: 4px; }
-    @media (max-width: 900px) { main { padding: 8px; } .header-inner { padding-left: 25px; padding-right: 25px; } footer { padding-left: 8px; padding-right: 8px; } }
-    /* Matches the width at which the sankey switches to its phone layout. */
-    @media (max-width: 609px) { #party-select { align-self: center; font-size: 14px; } }
-    /* Below this the footer no longer fits on one line, so the credit takes a second and the divider goes. */
-    @media (max-width: 500px) { .footer-divider { display: none; } .footer-credit { display: block; width: fit-content; margin-top: 4px; } }
-  </style>
+  <link rel="stylesheet" href="page.css" />
 </head>
 <body>
   <header>
@@ -147,8 +28,8 @@
       <div class="panel-header">
         <h2 class="panel-title">How did preferences flow for a single party?</h2>
       </div>
-      <select id="party-select" aria-label="Party"></select>
-      <div id="party-sankey" style="--sankey-min: 460px;"></div>
+      <select id="party-select" class="picker" aria-label="Party"></select>
+      <div id="party-sankey" class="sankey-box" style="--sankey-min: 460px;"></div>
       <div class="panel-subtitle" id="party-note" style="margin-top: 8px;"></div>
       <div class="panel-subtitle" id="party-ratio" style="margin-top: 6px;"></div>
       <h3 class="options-title">Options</h3>

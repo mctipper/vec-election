@@ -3,365 +3,114 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Per Electorate — 2026 Victorian Election (Prototype)</title>
+  <title>Electorate Preference Flow — 2026 Victorian Election (Prototype)</title>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.min.js"></script>
   <script src="data-bundle.js"></script>
   <script src="data-helpers.js"></script>
   <script src="sankey-model.js"></script>
   <script src="sankey-render.js"></script>
+  <script src="electorate-summary.js"></script>
+  <script src="search-picker.js"></script>
+  <link rel="stylesheet" href="page.css" />
   <style>
-    :root {
-      --bg: #f6f7f9;
-      --surface: #ffffff;
-      --border: #dfe3e8;
-      --text: #1c2430;
-      --muted: #5c6675;
-      --accent: #1E64B7;
+    /* Picker, then stepping beneath it; centred on a phone. */
+    .controls { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin-bottom: 12px; }
+    .controls .picker { margin-bottom: 0; }
+    .search-picker { position: relative; width: 242px; max-width: 100%; }
+    .search-picker input { width: 100%; color: var(--text); background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%231c2430' stroke-width='2'%3E%3Cpath d='M2 4l4 4 4-4'/%3E%3C/svg%3E") no-repeat right 6px center / 11px; padding: 4px 24px 4px 12px; border: 1px solid #767676; border-radius: 2px; text-overflow: ellipsis; }
+    .search-picker ul { position: absolute; z-index: 20; top: 100%; left: 0; right: 0; max-height: 280px; overflow-y: auto; margin: 2px 0 0; padding: 4px 0; list-style: none; background: var(--surface); border: 1px solid #767676; box-shadow: 0 6px 18px #0003; }
+    .search-picker li { padding: 6px 12px; cursor: pointer; }
+    .search-picker li:hover { background: var(--bg); }
+    .search-picker li[aria-selected="true"] { background: var(--accent); color: #ffffff; }
+    .search-picker li.empty { background: none; color: var(--muted); cursor: default; }
+    .step-title { margin: 4px 0 0; font-size: 12px; font-weight: 400; color: var(--muted); }
+    .step-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .step-status { margin: 0 4px; font-size: 12px; font-weight: 600; color: var(--muted); }
+    button { font-family: inherit; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; }
+    button:hover:not(:disabled) { background: #eef1f5; border-color: #c6cdd6; }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+    button.primary { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    button.primary:hover:not(:disabled) { background: #175296; }
+    .shade-row { margin: 8px 0 0; }
+    /*
+     * With room for words, the overview offers one way in, and the rest appears once stepping.
+     * Previous stays, disabled, and Start and Next share a width, so Next lands exactly where Start was.
+     */
+    @media (min-width: 610px) {
+      .step-status { min-width: var(--status-width, 0); }
+      #btn-start, #btn-forward { width: 76px; }
+      .phone-only, .step-controls.overview > :not(#btn-start, #btn-back), .step-controls:not(.overview) > #btn-start { display: none; }
     }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
+    /* A phone has room for arrows only, so they stay put and the heading does the explaining. */
+    @media (max-width: 609px) {
+      .wide-only { display: none; }
+      .controls { align-items: center; }
+      .step-title { text-align: center; }
+      .search-picker { width: 217px; font-size: 14px; }
+      .search-picker li { padding: 9px 12px; }
+      .step-controls { gap: 6px; }
+      .step-status { min-width: 92px; margin: 0; text-align: center; }
+      #btn-back, #btn-forward { min-width: 44px; }
     }
-
-    header {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 12px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-    }
-
-    .brand h1 {
-      margin: 0;
-      font-size: 18px;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-    }
-
-    .proto-badge {
-      font-size: 11px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      background: #fff3cd;
-      color: #7c5200;
-      border: 1px solid #f0d37a;
-      padding: 2px 7px;
-      border-radius: 999px;
-    }
-
-    nav {
-      display: flex;
-      gap: 8px;
-    }
-
-    nav a {
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-      padding: 6px 12px;
-      border-radius: 6px;
-      color: var(--muted);
-      border: 1px solid transparent;
-    }
-
-    nav a:hover {
-      background: var(--bg);
-      color: var(--text);
-    }
-
-    nav a.active {
-      background: var(--accent);
-      color: #ffffff;
-    }
-
-    main {
-      flex: 1;
-      display: grid;
-      grid-template-columns: 2fr 1fr;
-      gap: 16px;
-      padding: 16px 24px;
-      max-width: 1600px;
-      width: 100%;
-      margin: 0 auto;
-    }
-
-    .panel {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .sankey-panel {
-      min-height: 660px;
-    }
-
-    .panel-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 10px;
-      flex-wrap: wrap;
-    }
-
-    .panel-title {
-      margin: 0;
-      font-size: 15px;
-      font-weight: 700;
-    }
-
-    .panel-subtitle {
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    .step-controls {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    button {
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 600;
-      padding: 6px 12px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      cursor: pointer;
-    }
-
-    button:hover:not(:disabled) {
-      background: #eef1f5;
-      border-color: #c6cdd6;
-    }
-
-    button:disabled {
-      opacity: 0.45;
-      cursor: not-allowed;
-    }
-
-    button.primary {
-      background: var(--accent);
-      color: #ffffff;
-      border-color: var(--accent);
-    }
-
-    button.primary:hover:not(:disabled) {
-      background: #175296;
-    }
-
-    .step-status {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--muted);
-      min-width: 96px;
-      text-align: center;
-    }
-
-    #sankey-chart {
-      flex: 1;
-      width: 100%;
-      min-height: 500px;
-    }
-
-    .selector-row {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .selector-row label {
-      font-size: 12px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--muted);
-    }
-
-    #electorate-select {
-      font-family: inherit;
-      font-size: 14px;
-      font-weight: 600;
-      padding: 8px 10px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      width: 100%;
-    }
-
-    #gauge-chart {
-      width: 100%;
-      height: 122px;
-    }
-
-    .gauge-caption {
-      font-size: 12px;
-      color: var(--text);
-      text-align: center;
-      margin-top: -8px;
-      line-height: 1.4;
-    }
-
-    .gauge-caption .sub {
-      color: var(--muted);
-      font-size: 11px;
-    }
-
-    .gauge-panel {
-      padding: 12px 16px;
-    }
-
-    .elim-list {
-      margin: 8px 0 0 0;
-      padding: 0;
-      list-style: none;
-      font-size: 13px;
-      line-height: 1.65;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      overflow-y: auto;
-    }
-
-    .elim-list li {
-      padding: 4px 8px;
-      border-radius: 6px;
-      cursor: pointer;
-    }
-
-    .elim-list li:hover {
-      background: var(--bg);
-    }
-
-    .elim-list li.active-step {
-      background: #e6effa;
-      color: #103a6e;
-      font-weight: 700;
-    }
-
-    footer {
-      padding: 12px 24px 18px;
-      font-size: 12px;
-      color: var(--muted);
-      max-width: 1600px;
-      width: 100%;
-      margin: 0 auto;
-    }
-
-    .right-col {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      min-width: 0;
-    }
-
-    /* Sankey variant controls */
-    .options { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 12px; color: var(--muted); margin-bottom: 8px; }
-    .options select { font: inherit; color: var(--text); padding: 3px 6px; }
-    .shade-key { display: inline-block; width: 22px; height: 10px; vertical-align: -1px; margin-right: 4px; }
-    @media (max-width: 900px) { main { display: block !important; padding: 8px !important; } header { flex-wrap: wrap; } }
   </style>
 </head>
 <body>
   <header>
-    <div class="brand">
-      <h1>2026 Victorian Election — Per Electorate</h1>
-      <span class="proto-badge">Prototype</span>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>2026 Victorian Election</h1>
+        <span class="proto-badge">Prototype</span>
+      </div>
+      <p class="subheader">Electorate Preference Flow <span aria-hidden="true">•</span> <a href="total-state.html">Statewide</a></p>
     </div>
-    <nav>
-      <a href="electorate-page.html" class="active">Per Electorate</a>
-      <a href="total-state.html">Total State</a>
-    </nav>
   </header>
 
   <main>
-    <!-- Left column (2/3): Sankey -->
-    <section class="panel sankey-panel">
+    <section class="panel">
       <div class="panel-header">
-        <div>
-          <h2 class="panel-title" id="sankey-title">Preference flow</h2>
+        <h2 class="panel-title">How did preferences flow in a single electorate?</h2>
+      </div>
+      <div class="controls">
+        <div class="search-picker">
+          <input id="electorate-select" class="picker" type="text" role="combobox" aria-label="Electorate" aria-autocomplete="list"
+            aria-controls="electorate-list" aria-expanded="false" autocomplete="off" autocorrect="off" spellcheck="false" />
+          <ul id="electorate-list" role="listbox" aria-label="Electorates" hidden></ul>
         </div>
-        <div class="step-controls">
-          <button id="btn-back" type="button">Back</button>
-          <span class="step-status" id="step-status">Full view</span>
-          <button id="btn-forward" type="button" class="primary">Forward</button>
-          <button id="btn-reset" type="button">Reset</button>
+        <h3 class="step-title">Step through the eliminations and the flow of preferences</h3>
+        <div class="step-controls overview" id="step-controls">
+          <button id="btn-back" type="button" aria-label="Previous round">‹<span class="wide-only"> Previous</span></button>
+          <button id="btn-start" type="button" class="primary wide-only">Start ›</button>
+          <button id="btn-forward" type="button" class="primary" aria-label="Next round"><span class="wide-only">Next </span>›</button>
+          <span class="step-status" aria-live="polite"><span id="step-status"></span><span id="step-out" class="wide-only"></span></span>
+          <button id="btn-reset" type="button"><span class="wide-only">Show all rounds</span><span class="phone-only">Reset</span></button>
         </div>
       </div>
-
-      <div class="options">
-        <span><span class="shade-key" style="background:#1E64B7"></span>Primary</span>
-        <span><span class="shade-key" style="background:#8fb2db"></span>Preferences</span>
+      <div id="sankey-chart" class="sankey-box" style="--sankey-min: 620px;"></div>
+      <div class="options shade-row">
+        <span><span class="shade-key" id="key-primary"></span>Primary</span>
+        <span><span class="shade-key" id="key-preferences"></span>Preferences</span>
       </div>
-      <div id="sankey-chart"></div>
-
-
+      <div class="panel-subtitle" id="electorate-note" style="margin-top: 4px;"></div>
     </section>
-
-    <!-- Right column (1/3): Controls & Stats -->
-    <div class="right-col">
-      <!-- Electorate dropdown -->
-      <section class="panel">
-        <div class="selector-row">
-          <label for="electorate-select">Electorate</label>
-          <input id="electorate-select" list="electorate-options" autocomplete="off" placeholder="Search electorates" />
-          <datalist id="electorate-options"></datalist>
-        </div>
-      </section>
-
-      <!-- Lower half: Order eliminated ONLY (expanded) -->
-      <section class="panel" style="flex: 1;">
-        <h2 class="panel-title">Order eliminated</h2>
-        <ol class="elim-list" id="elim-list"></ol>
-      </section>
-    </div>
   </main>
 
-  <footer>Source: Victorian Electoral Commission (VEC)</footer>
+  <footer>
+    <span>Source: Victorian Electoral Commission (VEC)</span>
+    <span class="footer-divider" aria-hidden="true">|</span>
+    <span class="footer-credit">Slopped together by <a href="https://github.com/mctipper/vec-election">mctipper</a></span>
+  </footer>
 
   <script>
     (function () {
       "use strict";
       const H = window.VECHelpers;
 
-      const selectEl = document.getElementById("electorate-select");
       const btnBack = document.getElementById("btn-back");
       const btnForward = document.getElementById("btn-forward");
       const btnReset = document.getElementById("btn-reset");
       const stepStatus = document.getElementById("step-status");
-      const sankeyTitle = document.getElementById("sankey-title");
-      const elimList = document.getElementById("elim-list");
 
       const sankeyChart = echarts.init(document.getElementById("sankey-chart"));
-
-      // Populate electorate dropdown alphabetically
-      const options = document.getElementById("electorate-options");
-      for (const e of H.ELECTORATES) options.append(new Option("", e.electorate));
 
       const params = new URLSearchParams(window.location.search);
       const initialSlug = params.get("electorate");
@@ -370,13 +119,54 @@
         : H.ELECTORATES[0].slug;
       let currentStep = 0; // 0 = full view, 1..rounds.length = highlight round N
 
-      selectEl.value = H.BY_SLUG[currentSlug].electorate;
-
       const VARIANT_NAMES = { A: "All rounds across", B: "All rounds down", C: "One round at a time" };
       const chartEl = document.getElementById("sankey-chart");
       let variant = SankeyRender.mountSwitcher(VARIANT_NAMES, (key) => { variant = key; renderAll(); });
 
-      /** Draws the active variant and refreshes the step controls. Side effect: resizes the chart box. */
+      /** Who goes out in a given round, as the tail of the status line. */
+      function eliminatedText(stages, step) {
+        const out = stages[step - 1].candidates.find((c) => c.excluded);
+        return `: ${out.surname} (${out.abbreviation}) eliminated`;
+      }
+
+      /**
+       * Reserves room for the widest status line this electorate can show, so the button after it never moves.
+       * Measured off-screen, as the line itself is hidden until stepping starts.
+       */
+      function reserveStatusWidth(e) {
+        const status = stepStatus.parentElement;
+        const context = document.createElement("canvas").getContext("2d");
+        const { fontWeight, fontSize, fontFamily } = getComputedStyle(status);
+        context.font = `${fontWeight} ${fontSize} ${fontFamily}`;
+        const stages = SankeyModel.electorateStages(e);
+        const widths = e.rounds.map((_, i) =>
+          context.measureText(`Round ${i + 1} of ${e.rounds.length}${eliminatedText(stages, i + 1)}`).width);
+        status.style.setProperty("--status-width", `${Math.ceil(Math.max(...widths)) + 1}px`);
+      }
+
+      /**
+       * Sets the buttons and the line saying who went out this round.
+       * Runs before the chart is sized, as the line can wrap and change the height left for it.
+       */
+      function updateStepControls(e) {
+        const totalRounds = e.rounds.length;
+        const floor = variant === "C" ? 1 : 0;
+        const finished = currentStep >= totalRounds;
+        document.getElementById("step-controls").classList.toggle("overview", currentStep === 0);
+        btnBack.disabled = currentStep <= floor;
+        btnForward.disabled = finished;
+        btnReset.disabled = currentStep <= floor;
+        // The blue button is always the next useful thing to press.
+        btnForward.classList.toggle("primary", !finished);
+        btnReset.classList.toggle("primary", finished);
+        stepStatus.textContent = currentStep === 0
+          ? `All ${totalRounds} rounds`
+          : `Round ${currentStep} of ${totalRounds}`;
+        document.getElementById("step-out").textContent =
+          currentStep === 0 ? "" : eliminatedText(SankeyModel.electorateStages(e), currentStep);
+      }
+
+      /** Draws the active variant and refreshes the step controls. Side effect: sets the chart's minimum height. */
       function renderSankey(e) {
         // Narrow screens keep the unlabelled overview but step one round at a time,
         // as per-round labels do not fit across every round at once.
@@ -385,71 +175,44 @@
         // Variant C has no overview, so when forced it always sits on a round.
         if (variant === "C" && currentStep === 0) currentStep = 1;
         const rounds = e.rounds.length;
-        chartEl.style.flex = "none";
-        chartEl.style.minHeight = "0";
-        chartEl.style.height = (view === "B" ? 90 + rounds * 92 : narrow ? 540 : 620) + "px";
+        updateStepControls(e);
+        chartEl.style.setProperty("--sankey-min", (view === "B" ? 90 + rounds * 92 : narrow ? 540 : 620) + "px");
         sankeyChart.resize();
-        sankeyTitle.textContent = `${e.electorate} District — Preference flow`;
         const state = { step: currentStep, gaps: "even", percent: "round" };
         const size = { width: sankeyChart.getWidth(), height: sankeyChart.getHeight() };
         sankeyChart.setOption(SankeyRender.electorate[view](e, state, size), true);
-
-        // Update step controls
-        const totalRounds = e.rounds.length;
-        const floor = variant === "C" ? 1 : 0;
-        btnBack.disabled = currentStep <= floor;
-        btnForward.disabled = currentStep >= totalRounds;
-        btnReset.disabled = currentStep <= floor;
-        stepStatus.textContent =
-          currentStep === 0
-            ? "Full view"
-            : `Round ${currentStep} / ${totalRounds}`;
       }
 
-      function renderElimList(e) {
-        elimList.innerHTML = "";
-        const elim = H.ORDER_ELIMINATED[e.slug];
-        for (const r of elim) {
-          const li = document.createElement("li");
-          li.textContent = `${r.order}. ${r.name} (${r.abbrev} — ${r.rawParty})`;
-          if (currentStep === r.order) li.classList.add("active-step");
-          li.addEventListener("click", () => {
-            currentStep = currentStep === r.order ? 0 : r.order;
-            renderSankey(e);
-            renderElimList(e);
-          });
-          elimList.appendChild(li);
-        }
-      }
-
+      /** Refreshes everything for the current electorate. The text goes first, as it affects the height left for the chart. */
       function renderAll() {
         const e = H.BY_SLUG[currentSlug];
+        const [winner] = SankeyModel.electorateStages(e).at(-1).candidates;
+        document.getElementById("key-primary").style.background = winner.colour;
+        document.getElementById("key-preferences").style.background = SankeyRender.prefShade(winner.colour);
+        document.getElementById("electorate-note").textContent = electorateSummary(e);
+        reserveStatusWidth(e);
         renderSankey(e);
-        renderElimList(e);
       }
 
-      /** Finds an electorate by exact name, or by a search that matches only one. */
-      function findElectorate(text) {
-        const query = text.trim().toLowerCase();
-        if (!query) return null;
-        const matches = H.ELECTORATES.filter((e) => e.electorate.toLowerCase().includes(query));
-        return matches.find((e) => e.electorate.toLowerCase() === query) ?? (matches.length === 1 ? matches[0] : null);
-      }
+      mountSearchPicker({
+        input: document.getElementById("electorate-select"),
+        list: document.getElementById("electorate-list"),
+        options: H.ELECTORATES.map((e) => ({ value: e.slug, label: e.electorate })),
+        value: currentSlug,
+        onPick: (slug) => {
+          currentSlug = slug;
+          currentStep = 0;
+          const url = new URL(window.location.href);
+          url.searchParams.set("electorate", currentSlug);
+          window.history.replaceState(null, "", url.toString());
+          renderAll();
+        },
+      });
 
-      // Emptied on focus because a datalist only suggests options matching the current text.
-      selectEl.addEventListener("focus", () => { selectEl.value = ""; });
-      // An unfinished or unknown search falls back to the electorate on screen.
-      selectEl.addEventListener("blur", () => { selectEl.value = H.BY_SLUG[currentSlug].electorate; });
-      selectEl.addEventListener("change", () => {
-        const match = findElectorate(selectEl.value);
-        if (!match) return;
-        currentSlug = match.slug;
-        currentStep = 0;
-        const url = new URL(window.location.href);
-        url.searchParams.set("electorate", currentSlug);
-        window.history.replaceState(null, "", url.toString());
-        renderAll();
-        selectEl.blur();
+      document.getElementById("btn-start").addEventListener("click", () => {
+        currentStep = 1;
+        renderSankey(H.BY_SLUG[currentSlug]);
+        btnForward.focus(); // the start button has just been hidden, which would drop keyboard focus
       });
 
       btnForward.addEventListener("click", () => {
@@ -457,7 +220,6 @@
         if (currentStep < e.rounds.length) {
           currentStep += 1;
           renderSankey(e);
-          renderElimList(e);
         }
       });
 
@@ -466,7 +228,6 @@
         if (currentStep > 0) {
           currentStep -= 1;
           renderSankey(e);
-          renderElimList(e);
         }
       });
 
@@ -474,7 +235,6 @@
         const e = H.BY_SLUG[currentSlug];
         currentStep = 0;
         renderSankey(e);
-        renderElimList(e);
       });
 
       window.addEventListener("resize", () => {
