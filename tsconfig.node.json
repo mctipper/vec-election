@@ -7,6 +7,15 @@
     "types": ["node"],
     "tsBuildInfoFile": "node_modules/.cache/tsc/node.tsbuildinfo"
   },
-  // src/frame is listed because the build renders the header and footer from it.
-  "include": ["scripts/**/*.ts", "vite/**/*.ts", "vite.config.ts", "src/frame/**/*.ts"]
+  // Listed from src: the frame, which the build renders, and the data modules the scraper shares.
+  "include": [
+    "scripts/**/*.ts",
+    "vite/**/*.ts",
+    "vite.config.ts",
+    "src/frame/**/*.ts",
+    "src/election/**/*.ts",
+    "src/json/**/*.ts",
+    "src/party/**/*.ts",
+    "src/reference/*.json"
+  ]
 }
