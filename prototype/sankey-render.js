@@ -146,6 +146,7 @@
         if (next.received > 0) {
           links.push({
             source: `${s}|${excluded.name}`, target: `${s + 1}|${next.name}`, value: next.received,
+            transferIn: round.order, // lets the step animation find this round's transfers
             lineStyle: {
               color: blend(excluded.colour, next.colour, vertical),
               opacity: live ? 0.75 : 0.06, curveness: 0.5,

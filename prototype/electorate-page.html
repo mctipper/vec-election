@@ -11,6 +11,7 @@
   <script src="sankey-render.js"></script>
   <script src="electorate-summary.js"></script>
   <script src="search-picker.js"></script>
+  <script src="step-animation.js"></script>
   <link rel="stylesheet" href="page.css" />
   <style>
     /* Picker, then stepping beneath it; centred on a phone. */
@@ -166,8 +167,15 @@
           currentStep === 0 ? "" : eliminatedText(SankeyModel.electorateStages(e), currentStep);
       }
 
-      /** Draws the active variant and refreshes the step controls. Side effect: sets the chart's minimum height. */
-      function renderSankey(e) {
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+      let stopAnimation = () => {};
+
+      /**
+       * Draws the active variant and refreshes the step controls, playing the round if asked to.
+       * Side effects: stops any round still playing, and sets the chart's minimum height.
+       */
+      function renderSankey(e, { animate = false } = {}) {
+        stopAnimation();
         // Narrow screens keep the unlabelled overview but step one round at a time,
         // as per-round labels do not fit across every round at once.
         const narrow = chartEl.clientWidth < 560;
@@ -180,7 +188,13 @@
         sankeyChart.resize();
         const state = { step: currentStep, gaps: "even", percent: "round" };
         const size = { width: sankeyChart.getWidth(), height: sankeyChart.getHeight() };
-        sankeyChart.setOption(SankeyRender.electorate[view](e, state, size), true);
+        const option = SankeyRender.electorate[view](e, state, size);
+        // ECharts' own entrance would play over the top of the round.
+        sankeyChart.setOption({ ...option, animation: currentStep === 0 }, true);
+        // The down-the-page variant is a rejected record, so it is not animated.
+        stopAnimation = animate && currentStep > 0 && view !== "B" && !reducedMotion.matches
+          ? playStep(sankeyChart, currentStep)
+          : () => {};
       }
 
       /** Refreshes everything for the current electorate. The text goes first, as it affects the height left for the chart. */
@@ -211,7 +225,7 @@
 
       document.getElementById("btn-start").addEventListener("click", () => {
         currentStep = 1;
-        renderSankey(H.BY_SLUG[currentSlug]);
+        renderSankey(H.BY_SLUG[currentSlug], { animate: true });
         btnForward.focus(); // the start button has just been hidden, which would drop keyboard focus
       });
 
@@ -219,7 +233,7 @@
         const e = H.BY_SLUG[currentSlug];
         if (currentStep < e.rounds.length) {
           currentStep += 1;
-          renderSankey(e);
+          renderSankey(e, { animate: true });
         }
       });
 
@@ -238,6 +252,8 @@
       });
 
       window.addEventListener("resize", () => {
+        // Phones fire this when a toolbar slides away; redrawing then would cut a round short for nothing.
+        if (chartEl.clientWidth === sankeyChart.getWidth() && chartEl.clientHeight === sankeyChart.getHeight()) return;
         renderAll();
       });
 
