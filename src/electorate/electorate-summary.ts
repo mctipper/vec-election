@@ -28,7 +28,10 @@ export function electorateSummary(electorate: ElectorateResult, stages: readonly
   if (winner.primary < runnerUp.primary) {
     sentences.push(`${named(runnerUp)} was ahead of ${winner.surname} on primary votes, ` +
       `but ${winner.surname} gained more preferences, ${preferences}, and overtook.`);
-  } else if (gained(winner) >= gained(runnerUp)) {
+  } else if (gained(winner) === gained(runnerUp)) {
+    sentences.push(`${winner.surname} was ahead of ${named(runnerUp)} on primary votes ` +
+      `and both gained ${fmt(gained(winner))} preferences.`);
+  } else if (gained(winner) > gained(runnerUp)) {
     sentences.push(`${winner.surname} was ahead of ${named(runnerUp)} on primary votes ` +
       `and also gained more preferences, ${preferences}.`);
   } else {

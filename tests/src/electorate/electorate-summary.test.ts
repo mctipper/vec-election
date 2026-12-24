@@ -36,6 +36,13 @@ describe("key point cases", (): void => {
     );
   });
 
+  it("final two gained equal preferences", (): void => {
+    expect(summaryOf(threeWay(100, 100))).toBe(
+      "Adams (LIB) won with 60.0% after preferences. " +
+      "Adams was ahead of Brown (ALP) on primary votes and both gained 100 preferences.",
+    );
+  });
+
   it("winner trailed on primaries and overtook", (): void => {
     expect(summaryOf(overtaking())).toBe(
       "Brown (ALP) won with 51.0% after preferences. " +
