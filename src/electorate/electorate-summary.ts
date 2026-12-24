@@ -28,6 +28,10 @@ export function electorateSummary(electorate: ElectorateResult, stages: readonly
   if (winner.primary < runnerUp.primary) {
     sentences.push(`${named(runnerUp)} was ahead of ${winner.surname} on primary votes, ` +
       `but ${winner.surname} gained more preferences, ${preferences}, and overtook.`);
+  } else if (winner.primary === runnerUp.primary && gained(winner) > gained(runnerUp)) {
+    // No electorate in the 2026 data has its final two level on primary votes; here for completeness.
+    sentences.push(`${winner.surname} and ${named(runnerUp)} were level on primary votes, ` +
+      `but ${winner.surname} gained more preferences, ${preferences}.`);
   } else if (gained(winner) === gained(runnerUp)) {
     sentences.push(`${winner.surname} was ahead of ${named(runnerUp)} on primary votes ` +
       `and both gained ${fmt(gained(winner))} preferences.`);

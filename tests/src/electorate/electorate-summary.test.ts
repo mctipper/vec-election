@@ -43,6 +43,22 @@ describe("key point cases", (): void => {
     );
   });
 
+  // No electorate in the 2026 data has its final two level on primary votes; tested for completeness.
+  it("final two were level on primaries", (): void => {
+    const level = makeElectorate(
+      [
+        { name: ADAMS, party: "Liberal", primary: 400 },
+        { name: BROWN, party: "Australian Labor Party", primary: 400 },
+        { name: CHAN, party: "The Greens", primary: 200 },
+      ],
+      [[CHAN, { [ADAMS]: 120, [BROWN]: 80 }]],
+    );
+    expect(summaryOf(level)).toBe(
+      "Adams (LIB) won with 52.0% after preferences. " +
+      "Adams and Brown (ALP) were level on primary votes, but Adams gained more preferences, 120 to 80.",
+    );
+  });
+
   it("winner trailed on primaries and overtook", (): void => {
     expect(summaryOf(overtaking())).toBe(
       "Brown (ALP) won with 51.0% after preferences. " +
