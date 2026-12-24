@@ -17,8 +17,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "scrape": "node scripts/scrape-vec-data.ts",
-    "scrape:dev": "node scripts/scrape-vec-data.ts Albert-Park",
-    "prototype": "node prototype/build-bundle.mjs"
+    "scrape:dev": "node scripts/scrape-vec-data.ts Albert-Park"
   },
   "dependencies": {
     "echarts": "5.6.0"
