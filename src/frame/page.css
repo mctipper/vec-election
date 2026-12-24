@@ -35,6 +35,8 @@ h1 {
 
 .subheader { margin: 2px 0 0; font-size: 14px; color: var(--muted); }
 .subheader a { color: var(--accent); }
+/* The full names do not fit one line on a phone. */
+@media (max-width: 609px) { .subheader-shared { display: none; } }
 
 /*
  * The page is a column: header and footer keep their size, and main, the card and then the
