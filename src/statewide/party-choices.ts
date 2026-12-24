@@ -26,10 +26,10 @@ export function partyChoices(
 ): PartyChoices {
   const groupKeys: readonly string[] = dictionary.groups;
   const minors = [...ledgers]
-    .filter(([key, ledger]) => !groupKeys.includes(key) && ledger.primary > 0)
-    .sort(([, a], [, b]) => b.given - a.given)
-    .map(([key]) => key);
-  return { groups: groupKeys.filter((key) => ledgers.has(key)), minors };
+    .filter(([key, ledger]: [string, StateLedger]): boolean => !groupKeys.includes(key) && ledger.primary > 0)
+    .sort(([, a]: [string, StateLedger], [, b]: [string, StateLedger]): number => b.given - a.given)
+    .map(([key]: [string, StateLedger]): string => key);
+  return { groups: groupKeys.filter((key: string): boolean => ledgers.has(key)), minors };
 }
 
 /**

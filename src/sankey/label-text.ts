@@ -8,5 +8,5 @@ const LOOKALIKES: Readonly<Record<string, string>> = { "{": "｛", "}": "｝", "
  * formatters have no escape syntax. Line breaks become spaces, so a name cannot add a line.
  */
 export function labelText(text: string): string {
-  return text.replace(/[{}|]/g, (character) => LOOKALIKES[character] ?? character).replace(/[\r\n]+/g, " ");
+  return text.replace(/[{}|]/g, (character: string): string => LOOKALIKES[character] ?? character).replace(/[\r\n]+/g, " ");
 }

@@ -20,10 +20,15 @@ export function spreadColumns(
   extent: number,
   gap: number,
   vertical: boolean,
-  maxSpacing = Infinity,
+  maxSpacing: number = Infinity,
 ): number {
-  const measured = columns.map((nodes) => ({ nodes, total: nodes.reduce((sum, node) => sum + node.value, 0) }));
-  const scale = Math.min(...measured.map(({ nodes, total }) => (extent - (nodes.length - 1) * gap) / total));
+  const measured = columns.map((nodes: readonly Placeable[]): { nodes: readonly Placeable[]; total: number } => ({
+    nodes,
+    total: nodes.reduce((sum: number, node: Placeable): number => sum + node.value, 0),
+  }));
+  const scale = Math.min(...measured.map(
+    ({ nodes, total }: (typeof measured)[number]): number => (extent - (nodes.length - 1) * gap) / total,
+  ));
   for (const { nodes, total } of measured) {
     const spare = extent - total * scale;
     const spacing = gap === 0 || nodes.length < 2 ? 0 : Math.min(maxSpacing, spare / (nodes.length - 1));

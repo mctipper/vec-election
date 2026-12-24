@@ -10,10 +10,12 @@ import type { Party, PartyDictionary, PartyGroup, UnitInfo } from "#src/party/ty
  */
 export function createPartyDictionary(raw: unknown): PartyDictionary {
   const { groups, parties } = parseDictionary(raw);
-  const byLabel = new Map(parties.map((party) => [party.vecLabel, party]));
+  const byLabel = new Map(parties.map((party: Party): [string, Party] => [party.vecLabel, party]));
   // Only minor parties have their own tally key; other parties are keyed by their group.
   const minorByKey = new Map(
-    parties.filter((party) => party.group === "OTH").map((party) => [party.abbreviation, party]),
+    parties
+      .filter((party: Party): boolean => party.group === "OTH")
+      .map((party: Party): [string, Party] => [party.abbreviation, party]),
   );
   const groupByKey = new Map<string, UnitInfo>(groups);
 
@@ -36,11 +38,11 @@ export function createPartyDictionary(raw: unknown): PartyDictionary {
     parties,
     partyOf,
     groupColour,
-    unitKey(vecLabel, expandOther) {
+    unitKey(vecLabel: string, expandOther: boolean): string {
       const party = partyOf(vecLabel);
       return expandOther && party.group === "OTH" ? party.abbreviation : party.group;
     },
-    unitInfo(key) {
+    unitInfo(key: string): UnitInfo {
       const group = groupByKey.get(key);
       if (group) return group;
       const party = minorByKey.get(key);

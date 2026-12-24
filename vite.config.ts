@@ -1,6 +1,6 @@
 import { resolve } from "node:path";
 import { defineConfig } from "vite";
-import { PAGES } from "#src/frame/pages.ts";
+import { PAGES, type Page } from "#src/frame/pages.ts";
 import { pageFrame } from "#vite/page-frame-plugin.ts";
 
 export default defineConfig({
@@ -11,7 +11,9 @@ export default defineConfig({
   plugins: [pageFrame()],
   build: {
     rolldownOptions: {
-      input: Object.fromEntries(PAGES.map((page) => [page.id, resolve(import.meta.dirname, page.file)])),
+      input: Object.fromEntries(
+        PAGES.map((page: Page): [string, string] => [page.id, resolve(import.meta.dirname, page.file)]),
+      ),
     },
   },
 });

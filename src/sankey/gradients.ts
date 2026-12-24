@@ -28,7 +28,7 @@ export interface Segment {
  * `vertical` is the chart's orientation, not the direction of the stripes.
  */
 export function segmented(segments: readonly Segment[], vertical: boolean): LinearGradient {
-  const total = segments.reduce((sum, segment) => sum + segment.votes, 0) || 1;
+  const total = segments.reduce((sum: number, segment: Segment): number => sum + segment.votes, 0) || 1;
   const colorStops: ColourStop[] = [];
   let offset = 0;
   for (const { votes, colour } of segments) {

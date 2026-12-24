@@ -33,7 +33,9 @@ export function parseResultsPage(html: string, electorate: string, scrapedAt: st
   }
   const [headerRow, firstPreferenceRow, ...countRows] = rows;
 
-  const candidates = headerRow.map(parseCandidateCell).filter((entry) => entry !== null);
+  const candidates = headerRow
+    .map(parseCandidateCell)
+    .filter((entry: Candidate | null): entry is Candidate => entry !== null);
   if (candidates.length === 0) throw new PageParseError(electorate, "no candidates in the header row");
 
   // Every data row is a label, one cell per candidate, then a total.
@@ -42,7 +44,7 @@ export function parseResultsPage(html: string, electorate: string, scrapedAt: st
   let finalTotals: number[] = [];
   let grandTotal = 0;
 
-  for (const row of countRows.map((cells) => cells.map(cellText))) {
+  for (const row of countRows.map((cells: string[]): string[] => cells.map(cellText))) {
     const label = row[0];
     const values = row.slice(1, -1);
     const roundMatch = label.match(ROUND_LABEL);
@@ -65,7 +67,7 @@ export function parseResultsPage(html: string, electorate: string, scrapedAt: st
     electorate,
     scrapedAt,
     candidates,
-    firstPreferences: firstPreferenceRow.slice(1, -1).map((cell) => parseCount(cellText(cell))),
+    firstPreferences: firstPreferenceRow.slice(1, -1).map((cell: string): number => parseCount(cellText(cell))),
     totalFirstPreferences: parseCount(cellText(firstPreferenceRow[firstPreferenceRow.length - 1])),
     rounds,
     progressiveTotals,
@@ -92,7 +94,7 @@ function parseCandidateCell(cellHtml: string): Candidate | null {
 
 /** Blank and "Excluded" cells are candidates who received nothing from this round. */
 function parseFlows(values: readonly string[], candidates: readonly Candidate[]): PreferenceFlow[] {
-  return values.flatMap((cell, index) =>
+  return values.flatMap((cell: string, index: number): PreferenceFlow[] =>
     cell === "" || cell === "Excluded" ? [] : [{ to: candidates[index]?.name ?? "", votes: parseCount(cell) }],
   );
 }
@@ -105,6 +107,8 @@ function parseTotal(cell: string): number {
 /** The candidates holding votes at the end, in candidate order. */
 function finalists(candidates: readonly Candidate[], finalTotals: readonly number[]): CandidateVotes[] {
   return candidates
-    .map((entry, index) => ({ candidate: entry.name, votes: finalTotals[index] ?? 0 }))
-    .filter((entry) => entry.votes > 0);
+    .map((entry: Candidate, index: number): CandidateVotes => (
+      { candidate: entry.name, votes: finalTotals[index] ?? 0 }
+    ))
+    .filter((entry: CandidateVotes): boolean => entry.votes > 0);
 }

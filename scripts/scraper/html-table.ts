@@ -4,7 +4,10 @@
 export function parseHtmlRows(html: string): string[][] {
   const rows: string[][] = [];
   for (const row of html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)) {
-    const cells = Array.from(row[1].matchAll(/<(th|td)[^>]*>([\s\S]*?)<\/\1>/gi), (cell) => cell[2]);
+    const cells = Array.from(
+      row[1].matchAll(/<(th|td)[^>]*>([\s\S]*?)<\/\1>/gi),
+      (cell: RegExpExecArray): string => cell[2],
+    );
     if (cells.length > 0) rows.push(cells);
   }
   return rows;
@@ -30,7 +33,7 @@ export function parseCount(text: string): number {
 function unescapeHtml(text: string): string {
   return text
     .replace(/&amp;/g, "&")
-    .replace(/&#(\d+);/g, (_match: string, code: string) => String.fromCodePoint(parseInt(code, 10)))
+    .replace(/&#(\d+);/g, (_match: string, code: string): string => String.fromCodePoint(parseInt(code, 10)))
     .replace(/&quot;/g, '"')
     .replace(/&apos;/g, "'");
 }

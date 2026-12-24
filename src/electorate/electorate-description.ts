@@ -25,9 +25,9 @@ export function electorateDescription(electorate: ElectorateResult, stages: read
 export function roundDescription(electorate: ElectorateResult, stages: readonly Stage[], order: number): string {
   const { excluded, ballotPapers, after } = roundOutcome(electorate, stages, order);
   const gains = after
-    .filter(({ received }) => received > 0)
-    .sort((a, b) => b.received - a.received)
-    .map((recipient) =>
+    .filter(({ received }: Standing): boolean => received > 0)
+    .sort((a: Standing, b: Standing): number => b.received - a.received)
+    .map((recipient: Standing): string =>
       `${recipient.surname} (${recipient.abbreviation}) ${roundGain(recipient, ballotPapers)}`);
   const position = stepPosition(order, stages.length - 1);
 

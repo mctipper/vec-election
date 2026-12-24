@@ -1,5 +1,11 @@
 /** Checks that every name an electorate refers to exists. */
-import type { ElectorateResult } from "#src/election/types.ts";
+import type {
+  Candidate,
+  CandidateVotes,
+  DistributionRound,
+  ElectorateResult,
+  PreferenceFlow,
+} from "#src/election/types.ts";
 import { ElectorateValidationError } from "#src/election/validation-error.ts";
 import { UnknownPartyError } from "#src/party/errors.ts";
 import type { PartyDictionary } from "#src/party/types.ts";
@@ -18,12 +24,15 @@ export function checkReferences(result: ElectorateResult, dictionary: PartyDicti
     }
   }
 
-  const listed = new Set(result.candidates.map((candidate) => candidate.name));
+  const listed = new Set(result.candidates.map((candidate: Candidate): string => candidate.name));
   const referenced = [
-    ...result.rounds.flatMap((round) => [round.excluded, ...round.flows.map((flow) => flow.to)]),
-    ...result.twoCandidatePreferred.map((entry) => entry.candidate),
+    ...result.rounds.flatMap((round: DistributionRound): string[] => [
+      round.excluded,
+      ...round.flows.map((flow: PreferenceFlow): string => flow.to),
+    ]),
+    ...result.twoCandidatePreferred.map((entry: CandidateVotes): string => entry.candidate),
   ];
-  const unlisted = referenced.find((name) => !listed.has(name));
+  const unlisted = referenced.find((name: string): boolean => !listed.has(name));
   if (unlisted !== undefined) {
     throw new ElectorateValidationError(result.electorate, "listed-candidate", `"${unlisted}" is not a candidate`);
   }

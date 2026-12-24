@@ -19,7 +19,7 @@ export function readRecord(value: unknown, at: string, fail: Fail): UnknownRecor
 /** Reads every item of an array through `readItem`, telling it where each one sits. */
 export function readList<T>(value: unknown, at: string, fail: Fail, readItem: (item: unknown, at: string) => T): T[] {
   if (!isList(value)) return fail(`${at} must be an array`);
-  return value.map((item, index) => readItem(item, `${at}[${index}]`));
+  return value.map((item: unknown, index: number): T => readItem(item, `${at}[${index}]`));
 }
 
 /** Reads a string with visible content, as no name or label in the data may be blank. */

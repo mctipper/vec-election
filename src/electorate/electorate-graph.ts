@@ -61,9 +61,9 @@ export interface GraphFocus {
 export function electorateGraph(stages: readonly Stage[], totalVotes: number, focus: GraphFocus): ElectorateGraph {
   const { activeRound, first, last } = focus;
   const drawn = stages.slice(first, last + 1);
-  const columns = drawn.map(({ candidates }, depth) => {
+  const columns = drawn.map(({ candidates }: Stage, depth: number): CandidateNode[] => {
     const stage = first + depth;
-    return candidates.map((candidate) => {
+    return candidates.map((candidate: Standing): CandidateNode => {
       // Lit: everyone after the active round, and whoever it is about to remove.
       const lit = !activeRound || stage === activeRound || (stage === activeRound - 1 && candidate.excluded);
       return candidateNode(candidate, stage, depth, lit);
@@ -71,11 +71,11 @@ export function electorateGraph(stages: readonly Stage[], totalVotes: number, fo
   });
   const links: CandidateLink[] = [];
 
-  drawn.forEach(({ candidates, round }, depth) => {
+  drawn.forEach(({ candidates, round }: Stage, depth: number): void => {
     const index = first + depth;
     const next = drawn[depth + 1];
     if (!round || !next) return;
-    const excluded = candidates.find((candidate) => candidate.excluded);
+    const excluded = candidates.find((candidate: Standing): boolean => candidate.excluded);
     const live = !activeRound || round.order === activeRound;
 
     // In the recipients' order, each one's kept votes first, so transfers stack below them.

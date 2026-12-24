@@ -13,7 +13,7 @@ import { finalTwo, type Stage, type Standing } from "#src/vote-model/electorate-
 export function electorateSummary(electorate: ElectorateResult, stages: readonly Stage[]): string {
   const [winner, runnerUp] = finalTwo(electorate, stages);
   const leader = (stages[0]?.candidates ?? []).reduce(
-    (best, candidate) => (candidate.primary > best.primary ? candidate : best),
+    (best: Standing, candidate: Standing): Standing => (candidate.primary > best.primary ? candidate : best),
     winner,
   );
   const preferences = `${fmt(Math.max(gained(winner), gained(runnerUp)))} to ` +

@@ -20,13 +20,13 @@ export function parseElectorate(raw: unknown, source: string): ElectorateResult 
   let label = source;
 
   /** Raises the schema error under the best name known so far. */
-  const fail: Fail = (detail) => {
+  const fail: Fail = (detail: string): never => {
     throw new ElectorateValidationError(label, "schema", detail);
   };
 
   /** Reads an array of vote counts. */
   const counts = (value: unknown, at: string): number[] =>
-    readList(value, at, fail, (item, itemAt) => readCount(item, itemAt, fail));
+    readList(value, at, fail, (item: unknown, itemAt: string): number => readCount(item, itemAt, fail));
 
   /** Reads one candidate. */
   const candidate = (value: unknown, at: string): Candidate => {
@@ -101,22 +101,22 @@ export function parseElectorate(raw: unknown, source: string): ElectorateResult 
  */
 function checkConsistentShape(result: ElectorateResult, fail: Fail): void {
   const size = result.candidates.length;
-  if (new Set(result.candidates.map((entry) => entry.name)).size !== size) {
+  if (new Set(result.candidates.map((entry: Candidate): string => entry.name)).size !== size) {
     fail("candidate names must be unique");
   }
 
   const aligned = [
     result.firstPreferences,
     result.finalTotals,
-    ...result.progressiveTotals.map((row) => row.totals),
+    ...result.progressiveTotals.map((row: ProgressiveTotal): readonly number[] => row.totals),
   ];
-  if (aligned.some((totals) => totals.length !== size)) {
+  if (aligned.some((totals: readonly number[]): boolean => totals.length !== size)) {
     fail(`every list of totals must have one entry for each of the ${size} candidates`);
   }
 
-  result.rounds.forEach((round, index) => {
+  result.rounds.forEach((round: DistributionRound, index: number): void => {
     if (round.order !== index + 1) fail(`rounds[${index}].order must be ${index + 1}`);
-    if (new Set(round.flows.map((flow) => flow.to)).size !== round.flows.length) {
+    if (new Set(round.flows.map((flow: PreferenceFlow): string => flow.to)).size !== round.flows.length) {
       fail(`round ${round.order} lists a recipient more than once`);
     }
   });

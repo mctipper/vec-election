@@ -10,5 +10,5 @@ export function textWidth(text: string, font: string): number {
 
 /** Width of the widest of some single-line labels; 0 when there are none. */
 export function widestText(texts: readonly string[], font: string): number {
-  return Math.max(0, ...texts.map((text) => textWidth(text, font)));
+  return Math.max(0, ...texts.map((text: string): number => textWidth(text, font)));
 }

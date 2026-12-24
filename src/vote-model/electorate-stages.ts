@@ -3,7 +3,7 @@
  *
  * Pure, with no rendering, so every figure on the electorate page can be tested without a browser.
  */
-import type { DistributionRound, ElectorateResult } from "#src/election/types.ts";
+import type { Candidate, DistributionRound, ElectorateResult, PreferenceFlow } from "#src/election/types.ts";
 import { surname } from "#src/format/surname.ts";
 import type { PartyDictionary } from "#src/party/types.ts";
 
@@ -92,7 +92,7 @@ export interface RoundOutcome {
 export function roundOutcome(electorate: ElectorateResult, stages: readonly Stage[], order: number): RoundOutcome {
   const before = stages[order - 1];
   const after = stages[order];
-  const excluded = before?.candidates.find((candidate) => candidate.excluded);
+  const excluded = before?.candidates.find((candidate: Standing): boolean => candidate.excluded);
   if (!before?.round || !after || !excluded) {
     throw new StagesError(electorate.electorate, `there is no round ${order}`);
   }
@@ -101,7 +101,7 @@ export function roundOutcome(electorate: ElectorateResult, stages: readonly Stag
 
 /** Everyone on the ballot with their first preferences, in ballot order. */
 function entrants(electorate: ElectorateResult, dictionary: PartyDictionary): Standing[] {
-  return electorate.candidates.map((candidate, index) => {
+  return electorate.candidates.map((candidate: Candidate, index: number): Standing => {
     const party = dictionary.partyOf(candidate.party);
     const primary = electorate.firstPreferences[index];
     if (primary === undefined) {
@@ -128,16 +128,16 @@ function entrants(electorate: ElectorateResult, dictionary: PartyDictionary): St
  */
 function ordered(standing: readonly Standing[], excluded: string | null): Standing[] {
   return standing
-    .map((candidate) => ({ ...candidate, excluded: candidate.name === excluded }))
-    .sort((a, b) => Number(a.excluded) - Number(b.excluded) || b.total - a.total);
+    .map((candidate: Standing): Standing => ({ ...candidate, excluded: candidate.name === excluded }))
+    .sort((a: Standing, b: Standing): number => Number(a.excluded) - Number(b.excluded) || b.total - a.total);
 }
 
 /** Those left once the round's parcel has been shared out. */
 function afterRound(standing: readonly Standing[], round: DistributionRound): Standing[] {
-  const votesTo = new Map(round.flows.map((flow) => [flow.to, flow.votes]));
+  const votesTo = new Map(round.flows.map((flow: PreferenceFlow): [string, number] => [flow.to, flow.votes]));
   return standing
-    .filter((candidate) => candidate.name !== round.excluded)
-    .map((candidate) => {
+    .filter((candidate: Standing): boolean => candidate.name !== round.excluded)
+    .map((candidate: Standing): Standing => {
       const received = votesTo.get(candidate.name) ?? 0;
       return {
         ...candidate,

@@ -5,5 +5,7 @@ export type RankedEntry = readonly [key: string, votes: number];
 
 /** The non-zero entries, largest first. Ties keep the order in which they were first counted. */
 export function ranked(totals: ReadonlyMap<string, number>): RankedEntry[] {
-  return [...totals].filter(([, votes]) => votes > 0).sort((a, b) => b[1] - a[1]);
+  return [...totals]
+    .filter(([, votes]: RankedEntry): boolean => votes > 0)
+    .sort((a: RankedEntry, b: RankedEntry): number => b[1] - a[1]);
 }

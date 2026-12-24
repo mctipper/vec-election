@@ -3,7 +3,8 @@ import "#src/frame/page.css";
 import { readParam, replaceParam } from "#src/dom/query-param.ts";
 import { requireElement } from "#src/dom/require-element.ts";
 import { PARTY_DICTIONARY } from "#src/party/victorian-parties.ts";
-import { mountSankey } from "#src/sankey/mount-chart.ts";
+import type { SankeyChartOption } from "#src/sankey/chart-option.ts";
+import { mountSankey, type ChartSize } from "#src/sankey/mount-chart.ts";
 import { loadElectorates } from "#src/site-data/electorates.ts";
 import { partyChoices, selectedParty } from "#src/statewide/party-choices.ts";
 import { fillPartyPicker } from "#src/statewide/party-picker.ts";
@@ -54,7 +55,7 @@ function render(): void {
     expanded: expandOther.checked,
     description: chartDescription(partyKey, ledger, PARTY_DICTIONARY, includeOwn.checked),
   };
-  chart.show((size) => statewideOption(view, size));
+  chart.show((size: ChartSize): SankeyChartOption => statewideOption(view, size));
 }
 
 /** Rebuilds the dropdown for the OTH setting and selects the party that stands in for `wanted`. */
@@ -65,12 +66,12 @@ function offerParties(wanted: string | null): string {
   return selected;
 }
 
-select.addEventListener("change", () => {
+select.addEventListener("change", (): void => {
   replaceParam(PARTY_PARAM, select.value);
   render();
 });
 includeOwn.addEventListener("change", render);
-expandOther.addEventListener("change", () => {
+expandOther.addEventListener("change", (): void => {
   const previous = select.value;
   const selected = offerParties(previous);
   // Left alone otherwise, so an address without the parameter does not gain one.

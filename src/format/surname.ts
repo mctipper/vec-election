@@ -9,5 +9,5 @@ const WORD_START = /(^|[\s'’-])\p{L}/gu;
  * accepted, as correcting it would need a hand-kept list.
  */
 export function surname(name: string): string {
-  return (name.split(",")[0] ?? name).toLowerCase().replace(WORD_START, (match) => match.toUpperCase());
+  return (name.split(",")[0] ?? name).toLowerCase().replace(WORD_START, (match: string): string => match.toUpperCase());
 }

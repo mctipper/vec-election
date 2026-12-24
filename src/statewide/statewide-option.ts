@@ -80,11 +80,12 @@ export function statewideOption(view: StatewideView, size: ChartSize): SankeyCha
   // Phase 1: bars and flows.
   const left = receivedSide(view);
   const right = givenSide(view);
-  const sum = (nodes: readonly StateNode[]): number => nodes.reduce((total, node) => total + node.value, 0);
+  const sum = (nodes: readonly StateNode[]): number =>
+    nodes.reduce((total: number, node: StateNode): number => total + node.value, 0);
   const middle = stateNode(PARTY_NODE, 1, Math.max(sum(left.nodes), sum(right.nodes)), partyKey, colour, "inside", "",
     `<strong>${escapeHtml(name)}</strong><br/>Preferences received: ${fmt(ledger.received)}` +
     `<br/>Preferences given: ${fmt(ledger.given)}`);
-  const columns = [left.nodes, [middle], right.nodes].filter((nodes) => nodes.length > 0);
+  const columns = [left.nodes, [middle], right.nodes].filter((nodes: StateNode[]): boolean => nodes.length > 0);
 
   // Phase 2: placement.
   const nodeWidth = narrow ? 28 : 34; // wide enough for a three-letter party code
@@ -111,7 +112,7 @@ export function statewideOption(view: StatewideView, size: ChartSize): SankeyCha
 
   // Measured last, once every label has its final text.
   const labelRoomFor = (nodes: readonly StateNode[]): number =>
-    widestText(nodes.map((node) => node.label.formatter), `${fontSize}px sans-serif`) + labelRoom;
+    widestText(nodes.map((node: StateNode): string => node.label.formatter), `${fontSize}px sans-serif`) + labelRoom;
   const box = { left: labelRoomFor(left.nodes), right: labelRoomFor(right.nodes), top, bottom };
   const data = columns.flat();
   for (const node of data) node.label.fontSize = fontSize;
@@ -123,7 +124,7 @@ export function statewideOption(view: StatewideView, size: ChartSize): SankeyCha
    * Drawn as graphics because a sankey node has only one label, which the % already uses.
    */
   const partyCodes = (nodes: readonly StateNode[], x: number): TextGraphic[] =>
-    nodes.filter(holdsCode).map((node) => {
+    nodes.filter(holdsCode).map((node: StateNode): TextGraphic => {
       const y = box.top + (node.localY ?? 0) * extent + (node.value * scale) / 2;
       const item = textGraphic(node.code, { x, y });
       return { ...item, z: 10, style: { ...item.style, fill: inkOn(node.colour), font: codeFont } };

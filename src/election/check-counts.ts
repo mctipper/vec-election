@@ -1,5 +1,12 @@
 /** Checks the vote arithmetic of an electorate by replaying its count. */
-import type { DistributionRound, ElectorateResult } from "#src/election/types.ts";
+import type {
+  Candidate,
+  CandidateVotes,
+  DistributionRound,
+  ElectorateResult,
+  PreferenceFlow,
+  ProgressiveTotal,
+} from "#src/election/types.ts";
 import { ElectorateValidationError, type ValidationRule } from "#src/election/validation-error.ts";
 
 /** Raises the named rule for the electorate being checked. */
@@ -14,7 +21,7 @@ type Tally = ReadonlyMap<string, number>;
  */
 export function checkCounts(result: ElectorateResult): void {
   /** Binds the electorate name to every failure below. */
-  const reject: Reject = (rule, detail) => {
+  const reject: Reject = (rule: ValidationRule, detail: string): never => {
     throw new ElectorateValidationError(result.electorate, rule, detail);
   };
 
@@ -43,7 +50,10 @@ function checkFirstPreferences(result: ElectorateResult, reject: Reject): void {
 /** Returns the tally before any round, then after each one. */
 function replayRounds(result: ElectorateResult, reject: Reject): Tally[] {
   let tally: Tally = new Map(
-    result.candidates.map((candidate, index) => [candidate.name, result.firstPreferences[index]]),
+    result.candidates.map((candidate: Candidate, index: number): [string, number] => [
+      candidate.name,
+      result.firstPreferences[index],
+    ]),
   );
   const tallies = [tally];
   for (const round of result.rounds) {
@@ -62,7 +72,7 @@ function applyRound(tally: Tally, round: DistributionRound, reject: Reject): Tal
   const held = tally.get(round.excluded);
   if (held === undefined) return reject("still-in-count", `${at} excludes "${round.excluded}" a second time`);
 
-  const flowed = sum(round.flows.map((flow) => flow.votes));
+  const flowed = sum(round.flows.map((flow: PreferenceFlow): number => flow.votes));
   if (flowed !== round.ballotPapers || round.ballotPapers !== held) {
     reject(
       "round-total",
@@ -87,7 +97,7 @@ function checkProgressiveTotals(result: ElectorateResult, tallies: readonly Tall
   if (result.progressiveTotals.length !== expected) {
     reject("progressive-totals", `expected ${expected} rows, found ${result.progressiveTotals.length}`);
   }
-  result.progressiveTotals.forEach((row, index) => {
+  result.progressiveTotals.forEach((row: ProgressiveTotal, index: number): void => {
     const round = index + 1;
     if (row.afterRound !== round) reject("progressive-totals", `row ${round} is labelled round ${row.afterRound}`);
     const difference = firstDifference(result, row.totals, tallies[round]);
@@ -101,8 +111,11 @@ function checkFinalTotals(result: ElectorateResult, last: Tally, reject: Reject)
   if (difference) reject("final-totals", difference);
 
   const finalists = result.twoCandidatePreferred;
-  const distinct = new Set(finalists.map((entry) => entry.candidate));
-  if (distinct.size !== last.size || finalists.some((entry) => last.get(entry.candidate) !== entry.votes)) {
+  const distinct = new Set(finalists.map((entry: CandidateVotes): string => entry.candidate));
+  if (
+    distinct.size !== last.size ||
+    finalists.some((entry: CandidateVotes): boolean => last.get(entry.candidate) !== entry.votes)
+  ) {
     reject("final-totals", "two-candidate-preferred does not match the two remaining candidates");
   }
 }
@@ -120,5 +133,5 @@ function firstDifference(result: ElectorateResult, published: readonly number[],
 
 /** Adds up vote counts. */
 function sum(values: readonly number[]): number {
-  return values.reduce((total, value) => total + value, 0);
+  return values.reduce((total: number, value: number): number => total + value, 0);
 }

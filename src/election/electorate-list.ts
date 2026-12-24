@@ -13,11 +13,11 @@ export function buildElectorateList(
   dictionary: PartyDictionary,
 ): readonly Electorate[] {
   return Object.entries(files)
-    .map(([path, raw]) => {
+    .map(([path, raw]: [string, unknown]): Electorate => {
       const slug = slugFromPath(path);
       return { slug, ...validateElectorate(raw, dictionary, slug) };
     })
-    .sort((a, b) => a.electorate.localeCompare(b.electorate, "en-AU"));
+    .sort((a: Electorate, b: Electorate): number => a.electorate.localeCompare(b.electorate, "en-AU"));
 }
 
 /** The file name without its directory or `.json` extension. */

@@ -29,7 +29,7 @@ export interface SearchPickerSettings {
  * Throws if `value` is not one of the options.
  */
 export function mountSearchPicker({ input, list, options, value, onPick }: SearchPickerSettings): void {
-  const initial = options.find((option) => option.value === value);
+  const initial = options.find((option: PickerOption): boolean => option.value === value);
   if (!initial) throw new Error(`Search picker: "${value}" is not one of the options`);
   let current: PickerOption = initial;
   let shown: readonly PickerOption[] = [];
@@ -68,8 +68,12 @@ export function mountSearchPicker({ input, list, options, value, onPick }: Searc
   /** Shows the options containing the search text anywhere in their label. */
   const open = (query: string): void => {
     const text = query.trim().toLowerCase();
-    shown = options.filter((option) => option.label.toLowerCase().includes(text));
-    list.replaceChildren(...(shown.length > 0 ? shown.map((option, i) => row(option.label, i)) : [noMatches()]));
+    shown = options.filter((option: PickerOption): boolean => option.label.toLowerCase().includes(text));
+    list.replaceChildren(
+      ...(shown.length > 0
+        ? shown.map((option: PickerOption, i: number): HTMLLIElement => row(option.label, i))
+        : [noMatches()]),
+    );
     list.hidden = false;
     input.setAttribute("aria-expanded", "true");
     // A search starts at its first result; browsing starts at the current choice.
@@ -100,12 +104,12 @@ export function mountSearchPicker({ input, list, options, value, onPick }: Searc
   };
 
   input.addEventListener("focus", browse);
-  input.addEventListener("click", () => {
+  input.addEventListener("click", (): void => {
     if (list.hidden) browse();
   });
-  input.addEventListener("input", () => open(input.value));
+  input.addEventListener("input", (): void => open(input.value));
   input.addEventListener("blur", close);
-  input.addEventListener("keydown", (event) => {
+  input.addEventListener("keydown", (event: KeyboardEvent): void => {
     if (event.key === "Escape") {
       close();
       input.blur();
@@ -125,8 +129,8 @@ export function mountSearchPicker({ input, list, options, value, onPick }: Searc
     }
   });
   // Without this, pressing an option blurs the input and closes the list before the click lands.
-  list.addEventListener("mousedown", (event) => event.preventDefault());
-  list.addEventListener("click", (event) => {
+  list.addEventListener("mousedown", (event: MouseEvent): void => event.preventDefault());
+  list.addEventListener("click", (event: MouseEvent): void => {
     const item = event.target instanceof Element ? event.target.closest("li") : null;
     const option = item ? shown[[...list.children].indexOf(item)] : undefined;
     if (option) pick(option);

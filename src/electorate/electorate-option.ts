@@ -15,7 +15,7 @@ import type { ChartSize } from "#src/sankey/mount-chart.ts";
 import { spreadColumns } from "#src/sankey/spread-columns.ts";
 import { textGraphic, type TextGraphic } from "#src/sankey/text-graphic.ts";
 import { MIN_GAP, NODE_WIDTH } from "#src/sankey/theme.ts";
-import { roundOutcome } from "#src/vote-model/electorate-stages.ts";
+import { roundOutcome, type Stage } from "#src/vote-model/electorate-stages.ts";
 
 // Room for the finalist labels on the right. The wider desktop left margin and the top margin
 // leave room for round-by-round labels, so the plot keeps its place when those are shown.
@@ -64,7 +64,7 @@ function acrossOption({ electorate, stages, step, description }: ElectorateView,
   // Column headings, only while stepping, when there is one round to find.
   const columnStep = (width - nodeWidth) / Math.max(1, last);
   const headings: TextGraphic[] = step
-    ? stages.map((_, stage) => textGraphic(
+    ? stages.map((_: Stage, stage: number): TextGraphic => textGraphic(
       stage === 0 ? "Primary" : stage === last ? "Final" : `Rd ${stage}`,
       { x: box.left + stage * columnStep + nodeWidth / 2, y: 12 },
     ))

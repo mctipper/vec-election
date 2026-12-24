@@ -61,7 +61,7 @@ export function mountStepControls(elements: StepControlElements, onPress: (actio
 
   /** Binds one button to its action, then tidies up after the page has redrawn. */
   const bind = (button: HTMLButtonElement, action: StepAction): void => {
-    button.addEventListener("click", () => {
+    button.addEventListener("click", (): void => {
       onPress(action);
       keepFocus(button);
       announcement.textContent = `${position.textContent}${eliminated.textContent}`;
@@ -76,29 +76,29 @@ export function mountStepControls(elements: StepControlElements, onPress: (actio
   // The button that last held focus. It is remembered through being hidden, as the browser may drop
   // its focus before or after reporting that the breakpoint has been crossed.
   let held: HTMLButtonElement | null = null;
-  container.addEventListener("focusin", ({ target }) => {
-    held = buttons.find((button) => button === target) ?? null;
+  container.addEventListener("focusin", ({ target }: FocusEvent): void => {
+    held = buttons.find((button: HTMLButtonElement): boolean => button === target) ?? null;
   });
-  container.addEventListener("focusout", () => {
+  container.addEventListener("focusout", (): void => {
     // Still usable means the visitor moved on, so there is nothing to restore.
     if (held && usable(held)) held = null;
   });
-  matchMedia(PHONE_QUERY).addEventListener("change", () => {
+  matchMedia(PHONE_QUERY).addEventListener("change", (): void => {
     const dropped = document.activeElement === held || document.activeElement === document.body;
     if (held && dropped) keepFocus(held);
   });
 
   return {
-    prepare(excluded) {
+    prepare(excluded: readonly Standing[]): void {
       const { fontWeight, fontSize, fontFamily } = getComputedStyle(status);
       const font = `${fontWeight} ${fontSize} ${fontFamily}`;
       // Measured off-screen, as the line itself is hidden until stepping starts.
-      const widths = excluded.map((candidate, index) =>
+      const widths = excluded.map((candidate: Standing, index: number): number =>
         textWidth(`${stepPosition(index + 1, excluded.length)}${eliminatedSuffix(candidate)}`, font));
       status.style.setProperty("--status-width", `${Math.ceil(Math.max(0, ...widths)) + 1}px`);
       announcement.textContent = "";
     },
-    show({ step, rounds }, excluded) {
+    show({ step, rounds }: StepState, excluded: Standing | null): void {
       const finished = step >= rounds;
       container.classList.toggle("overview", step === 0);
       previous.disabled = step === 0;

@@ -43,7 +43,7 @@ function parseGroups(raw: unknown): Map<PartyGroup, UnitInfo> {
     groups.set(readGroup(key, at), { name: readText(entry["name"], `${at}.name`, fail), colour });
   }
 
-  const missing = PARTY_GROUPS.filter((group) => !groups.has(group));
+  const missing = PARTY_GROUPS.filter((group: PartyGroup): boolean => !groups.has(group));
   if (missing.length > 0) fail(`missing group(s) ${missing.join(", ")}`);
   return groups;
 }
@@ -61,7 +61,7 @@ function parseParty(raw: unknown, at: string): Party {
 
 /** Narrows a string to a known group key. */
 function readGroup(value: string, at: string): PartyGroup {
-  return PARTY_GROUPS.find((group) => group === value) ?? fail(`${at} is not a known group: "${value}"`);
+  return PARTY_GROUPS.find((group: PartyGroup): boolean => group === value) ?? fail(`${at} is not a known group: "${value}"`);
 }
 
 /** Rejects duplicates that would make a lookup silently pick one of two parties. */
@@ -71,7 +71,7 @@ function checkUnambiguous(parties: readonly Party[]): void {
   for (const party of parties) {
     if (labels.has(party.vecLabel)) fail(`duplicate label "${party.vecLabel}"`);
     if (abbreviations.has(party.abbreviation)) fail(`duplicate abbreviation "${party.abbreviation}"`);
-    if (party.group === "OTH" && PARTY_GROUPS.some((group) => group === party.abbreviation)) {
+    if (party.group === "OTH" && PARTY_GROUPS.some((group: PartyGroup): boolean => group === party.abbreviation)) {
       fail(`minor party abbreviation "${party.abbreviation}" is also a group key`);
     }
     labels.add(party.vecLabel);

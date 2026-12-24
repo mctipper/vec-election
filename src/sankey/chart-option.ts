@@ -41,7 +41,7 @@ export function chartOption(
   return {
     animationDuration: 320,
     aria: { enabled: true, label: { description } },
-    tooltip: { trigger: "item", confine: true, formatter: (params) => tipOf(params) },
+    tooltip: { trigger: "item", confine: true, formatter: (params: unknown): string => tipOf(params) },
     graphic: [...graphic],
     series: [series],
   };

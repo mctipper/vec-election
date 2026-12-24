@@ -83,7 +83,7 @@ export function mountSankey(element: HTMLElement): SankeyMount {
   };
 
   // The observer also reports the size it starts with, and changes `show` has already drawn.
-  new ResizeObserver(() => {
+  new ResizeObserver((): void => {
     if (element.clientWidth !== chart.getWidth() || element.clientHeight !== chart.getHeight()) draw();
   }).observe(element);
 

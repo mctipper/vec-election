@@ -1,7 +1,7 @@
 /** The sentences about the selected party: the notes under the chart and its description. */
 import { fmt, pct1 } from "#src/format/numbers.ts";
 import type { PartyDictionary } from "#src/party/types.ts";
-import { ranked } from "#src/vote-model/ranked.ts";
+import { ranked, type RankedEntry } from "#src/vote-model/ranked.ts";
 import type { StateLedger } from "#src/vote-model/state-ledgers.ts";
 
 /** How often the party was excluded, and how much of what it passed on can be traced. */
@@ -45,7 +45,7 @@ export function chartDescription(
 ): string {
   /** One side of the chart as a sentence. */
   const side = (title: string, totals: ReadonlyMap<string, number>, total: number): string => {
-    const parts = ranked(totals).map(([key, votes]) =>
+    const parts = ranked(totals).map(([key, votes]: RankedEntry): string =>
       `${dictionary.unitInfo(key).name} ${fmt(votes)} (${pct1(votes, total)})`);
     return parts.length > 0 ? `${title}, ${fmt(total)} in all: ${parts.join(", ")}.` : `${title}: none.`;
   };

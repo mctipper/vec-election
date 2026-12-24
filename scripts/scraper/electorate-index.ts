@@ -18,7 +18,7 @@ export function readElectorateIndex(path: string): IndexEntry[] {
   };
 
   const file = readRecord(raw, "the file", fail);
-  return readList(file["electorates"], "electorates", fail, (item, at) => {
+  return readList(file["electorates"], "electorates", fail, (item: unknown, at: string): IndexEntry => {
     const entry = readRecord(item, at, fail);
     return {
       slug: readText(entry["slug"], `${at}.slug`, fail),

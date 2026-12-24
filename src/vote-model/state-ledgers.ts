@@ -3,8 +3,8 @@
  *
  * Pure, with no rendering, so every figure on the statewide page can be tested without a browser.
  */
-import type { ElectorateResult } from "#src/election/types.ts";
-import type { PartyDictionary } from "#src/party/types.ts";
+import type { Candidate, ElectorateResult } from "#src/election/types.ts";
+import type { Party, PartyDictionary, PartyGroup } from "#src/party/types.ts";
 
 /**
  * Everything one tally key (a party group, or a minor party) did across the state.
@@ -84,7 +84,7 @@ export function stateLedgers(
   dictionary: PartyDictionary,
   expandOther: boolean,
 ): ReadonlyMap<string, StateLedger> {
-  const tallies = new Map(ledgerKeys(dictionary, expandOther).map((key) => [key, emptyTally()]));
+  const tallies = new Map(ledgerKeys(dictionary, expandOther).map((key: string): [string, Tally] => [key, emptyTally()]));
   for (const electorate of electorates) {
     addElectorate(tallies, electorate, dictionary, expandOther);
   }
@@ -95,8 +95,10 @@ export function stateLedgers(
 function ledgerKeys(dictionary: PartyDictionary, expandOther: boolean): string[] {
   if (!expandOther) return [...dictionary.groups];
   return [
-    ...dictionary.groups.filter((group) => group !== "OTH"),
-    ...dictionary.parties.filter((party) => party.group === "OTH").map((party) => party.abbreviation),
+    ...dictionary.groups.filter((group: PartyGroup): boolean => group !== "OTH"),
+    ...dictionary.parties
+      .filter((party: Party): boolean => party.group === "OTH")
+      .map((party: Party): string => party.abbreviation),
   ];
 }
 
@@ -126,7 +128,7 @@ function addElectorate(
   const entrants = new Map<string, Entrant>();
 
   // Phase 1: primary votes, and the final totals (excluded candidates hold 0).
-  electorate.candidates.forEach((candidate, index) => {
+  electorate.candidates.forEach((candidate: Candidate, index: number): void => {
     const key = dictionary.unitKey(candidate.party, expandOther);
     const tally = tallies.get(key);
     const primary = electorate.firstPreferences[index];

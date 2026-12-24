@@ -54,7 +54,7 @@ async function main(): Promise<void> {
   await (argument === "all" ? runAll() : runSingle(argument));
 }
 
-main().catch((error: unknown) => {
+main().catch((error: unknown): void => {
   console.error("Fatal error:", error);
   process.exitCode = 1;
 });
