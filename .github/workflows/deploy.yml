@@ -11,8 +11,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: "pages"
@@ -48,6 +46,10 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    # Granted to this job only, so third-party code run by the install, tests and build never holds them.
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
     steps:
