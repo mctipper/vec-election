@@ -21,7 +21,9 @@ export function cellText(html: string): string {
 
 /** Reads a count written with thousands separators; `NaN` for non-numbers, which validation rejects. */
 export function parseCount(text: string): number {
-  return parseInt(text.replace(/,/g, ""), 10);
+  const digits = text.replace(/,/g, "");
+  // Not `parseInt` alone, which would read "12*" or "1.5" as a smaller count.
+  return /^\d+$/.test(digits) ? Number(digits) : Number.NaN;
 }
 
 /**
