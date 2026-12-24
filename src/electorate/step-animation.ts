@@ -4,7 +4,10 @@
  * The chart is drawn in its finished state first and parts of it are then hidden and revealed, so
  * stopping early or skipping the animation can never leave different figures on screen.
  */
+import { preferenceShade } from "#src/electorate/preference-shade.ts";
 import { drawnSankey, DrawnSankeyError, type DrawnBar, type DrawnFlow } from "#src/sankey/drawn-sankey.ts";
+import { FIREWORK_DURATION, launchFirework } from "#src/sankey/firework.ts";
+import { textWidth } from "#src/sankey/measure-text.ts";
 import type { Playback } from "#src/sankey/mount-chart.ts";
 
 // Milliseconds for each phase.
@@ -15,10 +18,17 @@ const FLOW = 380;
 const ALL_FLOWS = 2600; // crowded rounds speed up to stay within this
 const DIMMED = 0.2;
 
+const GOLD = "#F5B301"; // shows up beside every party's colour, black included
+// Roughly the surname line of the last step's labels, to centre the firework on it.
+const NAME_FONT = "700 12px sans-serif";
+const NAME_MIDDLE = 7;
+
 /** A bar with what the animation needs to know about its node. */
 interface RoundBar {
   readonly bar: DrawnBar;
   readonly name: string;
+  readonly surname: string;
+  readonly colour: string;
   readonly stage: number;
   readonly excluded: boolean;
   /** Share of the bar held before the latest round. */
@@ -42,10 +52,11 @@ function isObject(value: unknown): value is Readonly<Record<string, unknown>> {
 function roundBar(bar: DrawnBar): RoundBar {
   const { item } = bar;
   if (isObject(item) && isObject(item.candidate)) {
-    const { name, stage, candidate: { excluded, received, total } } = item;
+    const { name, stage, candidate: { surname, colour, excluded, received, total } } = item;
     if (typeof name === "string" && typeof stage === "number" && typeof excluded === "boolean" &&
+      typeof surname === "string" && typeof colour === "string" &&
       typeof received === "number" && typeof total === "number") {
-      return { bar, name, stage, excluded, carriedShare: total > 0 ? 1 - received / total : 1 };
+      return { bar, name, surname, colour, stage, excluded, carriedShare: total > 0 ? 1 - received / total : 1 };
     }
   }
   throw new DrawnSankeyError("a node is not a candidate's bar");
@@ -66,13 +77,14 @@ function roundFlow(flow: DrawnFlow): RoundFlow {
 /**
  * The animation for round `step`: the bars before it, whoever is eliminated picked out, everyone
  * else's votes carried across, then the eliminated candidate's votes sent to each recipient from
- * the bottom up, each labelled as its votes land.
+ * the bottom up, each labelled as its votes land. `finale` ends it with a firework around the
+ * winner's name, to show that the count is over.
  *
  * Expects the chart to show that round, finished. It leaves the chart altered in places, so the
  * caller must redraw once it is done or stopped. Throws `DrawnSankeyError`, having changed
  * nothing, if the chart is not as expected.
  */
-export function roundAnimation(step: number): Playback {
+export function roundAnimation(step: number, finale: boolean): Playback {
   return (chart: unknown, done: () => void): (() => void) => {
     const drawn = drawnSankey(chart);
     const nodes = drawn.bars.map(roundBar);
@@ -97,7 +109,11 @@ export function roundAnimation(step: number): Playback {
       : [];
 
     const timers: ReturnType<typeof setTimeout>[] = [];
-    const stop = (): void => timers.forEach((timer: ReturnType<typeof setTimeout>): void => clearTimeout(timer));
+    let clearFirework = (): void => {};
+    const stop = (): void => {
+      timers.forEach((timer: ReturnType<typeof setTimeout>): void => clearTimeout(timer));
+      clearFirework();
+    };
     /** Schedules one change. A failure ends the round, so the chart is never left part hidden. */
     const at = (time: number, action: () => void): void => {
       timers.push(setTimeout((): void => {
@@ -151,7 +167,21 @@ export function roundAnimation(step: number): Playback {
     at(time + 150, (): void => {
       for (const { bar } of nodes) bar.fadeTo(bar.opacity, 200);
     });
-    at(time + 400, done);
+    if (!finale) {
+      at(time + 400, done);
+      return stop;
+    }
+
+    // ---- The end of the count ----
+    // The winner is the topmost bar, so their name has only just landed.
+    const winner = after[after.length - 1];
+    at(time, (): void => {
+      const corner = winner?.bar.label?.corner();
+      if (!winner || !corner) return;
+      const centre = { x: corner.x + textWidth(winner.surname, NAME_FONT) / 2, y: corner.y + NAME_MIDDLE };
+      clearFirework = launchFirework(drawn.overlay, centre, [winner.colour, GOLD, preferenceShade(winner.colour)]);
+    });
+    at(time + FIREWORK_DURATION, done);
 
     return stop;
   };

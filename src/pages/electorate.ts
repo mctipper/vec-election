@@ -58,7 +58,7 @@ const controls = mountStepControls(
  * The words are final at once; only the chart is revealed over time.
  */
 function draw({ electorate, stages, state: current }: Shown, animate: boolean = false): void {
-  const { step } = current;
+  const { step, rounds } = current;
   // Text first, as its line count decides how much height the chart has.
   controls.show(current, step ? roundOutcome(electorate, stages, step).excluded : null);
 
@@ -72,7 +72,7 @@ function draw({ electorate, stages, state: current }: Shown, animate: boolean = 
   };
   chart.show(
     (size: ChartSize): SankeyChartOption => electorateOption(view, size),
-    animate && step > 0 ? roundAnimation(step) : undefined,
+    animate && step > 0 ? roundAnimation(step, step === rounds) : undefined,
   );
 }
 
