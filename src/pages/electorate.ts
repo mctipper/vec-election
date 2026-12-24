@@ -17,9 +17,13 @@ import { mountSearchPicker, type PickerOption } from "#src/picker/search-picker.
 import { mountSankey, type ChartSize } from "#src/sankey/mount-chart.ts";
 import type { SankeyChartOption } from "#src/sankey/chart-option.ts";
 import { loadElectorates } from "#src/site-data/electorates.ts";
+import { logVersion } from "#src/version/log-version.ts";
 import { electorateStages, finalTwo, roundOutcome, type Standing } from "#src/vote-model/electorate-stages.ts";
 
 const ELECTORATE_PARAM = "electorate";
+
+// First, so the version is known even if the page then fails.
+logVersion();
 
 const input = requireElement("electorate-select", HTMLInputElement);
 const list = requireElement("electorate-list", HTMLUListElement);

@@ -10,12 +10,16 @@ import { partyChoices, selectedParty } from "#src/statewide/party-choices.ts";
 import { fillPartyPicker } from "#src/statewide/party-picker.ts";
 import { statewideOption } from "#src/statewide/statewide-option.ts";
 import { chartDescription, exclusionsNote, preferenceRatio } from "#src/statewide/statewide-text.ts";
+import { logVersion } from "#src/version/log-version.ts";
 import { stateLedgers, type StateLedger } from "#src/vote-model/state-ledgers.ts";
 
 const PARTY_PARAM = "party";
 const DEFAULT_PARTY = "ON";
 const MIN_HEIGHT = "460px";
 const EXPANDED_MIN_HEIGHT = "660px"; // each extra party needs a label line of its own
+
+// First, so the version is known even if the page then fails.
+logVersion();
 
 const select = requireElement("party-select", HTMLSelectElement);
 const includeOwn = requireElement("include-own", HTMLInputElement);

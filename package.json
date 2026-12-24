@@ -1,13 +1,14 @@
 {
   "name": "vec-election",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "2026 Victorian Election preference-flow data and dashboards",
   "type": "module",
   "imports": {
     "#src/*": "./src/*",
     "#scripts/*": "./scripts/*",
     "#vite/*": "./vite/*",
-    "#tests/*": "./tests/*"
+    "#tests/*": "./tests/*",
+    "#package.json": "./package.json"
   },
   "scripts": {
     "dev": "vite",

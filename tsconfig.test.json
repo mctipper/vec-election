@@ -10,5 +10,5 @@
     "tsBuildInfoFile": "node_modules/.cache/tsc/test.tsbuildinfo"
   },
   // A composite project must list every file it reaches, so the sources are here as well.
-  "include": ["tests/**/*.ts", "src/**/*.ts", "scripts/**/*.ts", "src/reference/*.json"]
+  "include": ["tests/**/*.ts", "src/**/*.ts", "scripts/**/*.ts", "src/reference/*.json", "package.json"]
 }
