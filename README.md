@@ -39,6 +39,34 @@ The figures come from the VEC's public results pages. The scraper writes one fil
 
 After a scrape, review the changes with `git diff src/data`, then run `npm test`. If the VEC has corrected a count, the reference figures in the tests will fail: update them with the data, and in the same commit.
 
+## Deployment
+
+The site is at <https://mctipper.github.io/vec-election/>, published by `.github/workflows/deploy.yml`.
+
+- **When.** Every push to `main` deploys, unless it only changes Markdown files or `docs/`. It can also be run by hand from the Actions tab.
+- **What.** It installs from the lockfile, runs the unit tests, type checks, builds and publishes `dist/`. A failure at any step leaves the live site as it was.
+- **Data.** The scraper never runs in the workflow. New figures are scraped locally, reviewed and committed.
+- **Setup.** The repo's Pages source is set to GitHub Actions, and Node's version comes from `.nvmrc`.
+
+## Versioning
+
+Versions follow [semantic versioning](https://semver.org), as read by someone using the site:
+
+| Change | Example | Bump |
+| --- | --- | --- |
+| Major | A redesign, or shared `?party=` or `?electorate=` links stop working | `2.0.0` |
+| Minor | A new page, chart or option | `1.1.0` |
+| Patch | A fix, a wording change or corrected data | `1.0.1` |
+
+`package.json` holds the version. Both pages log it to the browser console, such as `vec-election v1.0.0`, which shows what is deployed.
+
+To release:
+
+1. On a `release/vX.Y.Z` branch, run `npm version X.Y.Z --no-git-tag-version` and commit it.
+2. Open a pull request to `main` and merge it, which deploys the site.
+3. Check the version in the live site's console.
+4. Create a GitHub release with the tag `vX.Y.Z` on `main`, with notes on what changed. The tag comes last, so it only ever marks a version that was deployed.
+
 ## Code
 
 | Folder | Holds |
@@ -48,10 +76,11 @@ After a scrape, review the changes with `git diff src/data`, then run `npm test`
 | `src/statewide`, `src/electorate` | What is specific to each page |
 | `src/sankey` | Chart helpers shared by both pages |
 | `src/pages` | Page entries, which wire controls to charts |
+| `src/version` | Logs the deployed version to the console |
 | `src/frame`, `vite` | The shared header and footer, added at build time |
 | `scripts` | The scraper |
 | `tests` | Unit tests, mirroring `src` and `scripts` |
 
 **ECharts is pinned to exactly 5.6.0.** The step animation reads chart internals that have no public API, so any other version could break it. `npm audit` reports GHSA-fgmj-fm8m-jvvx against this version; it only affects the "Lines" series with the default tooltip, and the site uses neither.
 
-Domain terms are defined in `GLOSSARY.md`. The spec and its tickets are in `.scratch/vec-election/`.
+Domain terms are defined in `GLOSSARY.md`.
