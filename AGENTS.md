@@ -6,7 +6,7 @@ Repo-specific instructions for the `mctipper/vec-election` project (the 2026 Vic
 
 ### Issue tracker
 
-Issues live as markdown files under `.scratch/` in this repo (local-markdown tracker). See `docs/agents/issue-tracker.md`.
+Issues live as markdown files under `.scratch/` in this repo (local-markdown tracker). The folder is gitignored, so it exists only on the maintainer's machine: never commit it. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

@@ -1,2 +1,4 @@
 node_modules/
 dist/
+# Planning notes and tickets: kept locally, not published.
+.scratch/
