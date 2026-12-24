@@ -1,0 +1,231 @@
+{
+  "electorate": "Polwarth",
+  "scrapedAt": "2026-12-19T20:59:55.336Z",
+  "candidates": [
+    {
+      "name": "TOLLEY, Lula",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "RIORDAN, Richard",
+      "party": "Liberal"
+    },
+    {
+      "name": "HUSSEIN, Hutch",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "HOLDEN, Jesse",
+      "party": "The Greens"
+    },
+    {
+      "name": "CARBINS, Brenton",
+      "party": "Citizens Party"
+    },
+    {
+      "name": "MALCOLM, Anna",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "COLLA, Vince",
+      "party": "Family First"
+    }
+  ],
+  "firstPreferences": [
+    1315,
+    20672,
+    6567,
+    9276,
+    286,
+    10070,
+    791
+  ],
+  "totalFirstPreferences": 48977,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "CARBINS, Brenton",
+      "ballotPapers": 286,
+      "flows": [
+        {
+          "to": "TOLLEY, Lula",
+          "votes": 44
+        },
+        {
+          "to": "RIORDAN, Richard",
+          "votes": 30
+        },
+        {
+          "to": "HUSSEIN, Hutch",
+          "votes": 29
+        },
+        {
+          "to": "HOLDEN, Jesse",
+          "votes": 59
+        },
+        {
+          "to": "MALCOLM, Anna",
+          "votes": 44
+        },
+        {
+          "to": "COLLA, Vince",
+          "votes": 80
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "COLLA, Vince",
+      "ballotPapers": 871,
+      "flows": [
+        {
+          "to": "TOLLEY, Lula",
+          "votes": 104
+        },
+        {
+          "to": "RIORDAN, Richard",
+          "votes": 147
+        },
+        {
+          "to": "HUSSEIN, Hutch",
+          "votes": 59
+        },
+        {
+          "to": "HOLDEN, Jesse",
+          "votes": 154
+        },
+        {
+          "to": "MALCOLM, Anna",
+          "votes": 407
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "TOLLEY, Lula",
+      "ballotPapers": 1463,
+      "flows": [
+        {
+          "to": "RIORDAN, Richard",
+          "votes": 215
+        },
+        {
+          "to": "HUSSEIN, Hutch",
+          "votes": 172
+        },
+        {
+          "to": "HOLDEN, Jesse",
+          "votes": 990
+        },
+        {
+          "to": "MALCOLM, Anna",
+          "votes": 86
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "HUSSEIN, Hutch",
+      "ballotPapers": 6827,
+      "flows": [
+        {
+          "to": "RIORDAN, Richard",
+          "votes": 841
+        },
+        {
+          "to": "HOLDEN, Jesse",
+          "votes": 5680
+        },
+        {
+          "to": "MALCOLM, Anna",
+          "votes": 306
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "MALCOLM, Anna",
+      "ballotPapers": 10913,
+      "flows": [
+        {
+          "to": "RIORDAN, Richard",
+          "votes": 9131
+        },
+        {
+          "to": "HOLDEN, Jesse",
+          "votes": 1782
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1359,
+        20702,
+        6596,
+        9335,
+        0,
+        10114,
+        871
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1463,
+        20849,
+        6655,
+        9489,
+        0,
+        10521,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        21064,
+        6827,
+        10479,
+        0,
+        10607,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        21905,
+        0,
+        16159,
+        0,
+        10913,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    31036,
+    0,
+    17941,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 48977,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "RIORDAN, Richard",
+      "votes": 31036
+    },
+    {
+      "candidate": "HOLDEN, Jesse",
+      "votes": 17941
+    }
+  ]
+}

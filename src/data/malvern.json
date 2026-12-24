@@ -1,0 +1,231 @@
+{
+  "electorate": "Malvern",
+  "scrapedAt": "2026-12-19T20:59:37.619Z",
+  "candidates": [
+    {
+      "name": "SEGAL, David",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "MARTIN, Peter",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "BODE, Edward",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "LEONARD, Gavin",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "KATSIKIS, Georgia",
+      "party": "The Greens"
+    },
+    {
+      "name": "ZIGOURAS, Christina",
+      "party": "Independent"
+    },
+    {
+      "name": "HAMER, Amelia",
+      "party": "Liberal"
+    }
+  ],
+  "firstPreferences": [
+    464,
+    4088,
+    2863,
+    1172,
+    6460,
+    2548,
+    26256
+  ],
+  "totalFirstPreferences": 43851,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "SEGAL, David",
+      "ballotPapers": 464,
+      "flows": [
+        {
+          "to": "MARTIN, Peter",
+          "votes": 98
+        },
+        {
+          "to": "BODE, Edward",
+          "votes": 118
+        },
+        {
+          "to": "LEONARD, Gavin",
+          "votes": 23
+        },
+        {
+          "to": "KATSIKIS, Georgia",
+          "votes": 39
+        },
+        {
+          "to": "ZIGOURAS, Christina",
+          "votes": 40
+        },
+        {
+          "to": "HAMER, Amelia",
+          "votes": 146
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "LEONARD, Gavin",
+      "ballotPapers": 1195,
+      "flows": [
+        {
+          "to": "MARTIN, Peter",
+          "votes": 73
+        },
+        {
+          "to": "BODE, Edward",
+          "votes": 15
+        },
+        {
+          "to": "KATSIKIS, Georgia",
+          "votes": 956
+        },
+        {
+          "to": "ZIGOURAS, Christina",
+          "votes": 134
+        },
+        {
+          "to": "HAMER, Amelia",
+          "votes": 17
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "ZIGOURAS, Christina",
+      "ballotPapers": 2722,
+      "flows": [
+        {
+          "to": "MARTIN, Peter",
+          "votes": 639
+        },
+        {
+          "to": "BODE, Edward",
+          "votes": 54
+        },
+        {
+          "to": "KATSIKIS, Georgia",
+          "votes": 1523
+        },
+        {
+          "to": "HAMER, Amelia",
+          "votes": 506
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "BODE, Edward",
+      "ballotPapers": 3050,
+      "flows": [
+        {
+          "to": "MARTIN, Peter",
+          "votes": 161
+        },
+        {
+          "to": "KATSIKIS, Georgia",
+          "votes": 252
+        },
+        {
+          "to": "HAMER, Amelia",
+          "votes": 2637
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "MARTIN, Peter",
+      "ballotPapers": 5059,
+      "flows": [
+        {
+          "to": "KATSIKIS, Georgia",
+          "votes": 4137
+        },
+        {
+          "to": "HAMER, Amelia",
+          "votes": 922
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        0,
+        4186,
+        2981,
+        1195,
+        6499,
+        2588,
+        26402
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        0,
+        4259,
+        2996,
+        0,
+        7455,
+        2722,
+        26419
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        4898,
+        3050,
+        0,
+        8978,
+        0,
+        26925
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        5059,
+        0,
+        0,
+        9230,
+        0,
+        29562
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    13367,
+    0,
+    30484
+  ],
+  "grandTotal": 43851,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "KATSIKIS, Georgia",
+      "votes": 13367
+    },
+    {
+      "candidate": "HAMER, Amelia",
+      "votes": 30484
+    }
+  ]
+}

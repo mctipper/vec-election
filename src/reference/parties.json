@@ -1,0 +1,36 @@
+{
+  "groups": {
+    "ALP": { "name": "Australian Labor Party", "colour": "#D22730" },
+    "LIB": { "name": "Liberal", "colour": "#1E64B7" },
+    "NAT": { "name": "The Nationals", "colour": "#006A44" },
+    "GRN": { "name": "The Greens", "colour": "#00A85A" },
+    "ON": { "name": "One Nation", "colour": "#FF8800" },
+    "VS": { "name": "Victorian Socialists", "colour": "#000000" },
+    "IND": { "name": "Independents", "colour": "#3F8F8F" },
+    "OTH": { "name": "Other Parties", "colour": "#A3A6AA" }
+  },
+  "parties": [
+    { "vecLabel": "Liberal", "name": "Liberal", "abbreviation": "LIB", "group": "LIB" },
+    { "vecLabel": "One Nation Victoria", "name": "One Nation", "abbreviation": "ON", "group": "ON" },
+    { "vecLabel": "Australian Labor Party", "name": "Australian Labor Party", "abbreviation": "ALP", "group": "ALP" },
+    { "vecLabel": "The Greens", "name": "The Greens", "abbreviation": "GRN", "group": "GRN" },
+    { "vecLabel": "The Nationals", "name": "The Nationals", "abbreviation": "NAT", "group": "NAT" },
+    { "vecLabel": "Victorian Socialists", "name": "Victorian Socialists", "abbreviation": "VS", "group": "VS" },
+    { "vecLabel": "Independent", "name": "Independent", "abbreviation": "IND", "group": "IND" },
+    { "vecLabel": "Family First", "name": "Family First", "abbreviation": "FF", "group": "OTH" },
+    { "vecLabel": "Animal Justice Party", "name": "Animal Justice Party", "abbreviation": "AJP", "group": "OTH" },
+    { "vecLabel": "The West Party", "name": "The West Party", "abbreviation": "TWP", "group": "OTH" },
+    { "vecLabel": "Libertarian (formerly Liberal Democrats)", "name": "Libertarian", "abbreviation": "LBT", "group": "OTH" },
+    { "vecLabel": "Legalise Cannabis Victoria", "name": "Legalise Cannabis Victoria", "abbreviation": "LCV", "group": "OTH" },
+    { "vecLabel": "Labour DLP", "name": "Labour DLP", "abbreviation": "DLP", "group": "OTH" },
+    { "vecLabel": "Socialist Alliance", "name": "Socialist Alliance", "abbreviation": "SA", "group": "OTH" },
+    { "vecLabel": "Shooters, Fishers and Farmers Party Victoria", "name": "Shooters, Fishers and Farmers", "abbreviation": "SFF", "group": "OTH" },
+    { "vecLabel": "The Republican", "name": "The Republican", "abbreviation": "REP", "group": "OTH" },
+    { "vecLabel": "Citizens Party", "name": "Citizens Party", "abbreviation": "CIT", "group": "OTH" },
+    { "vecLabel": "Australian Democrats", "name": "Australian Democrats", "abbreviation": "DEM", "group": "OTH" },
+    { "vecLabel": "I'm Voting to Avoid the Fine", "name": "I'm Voting to Avoid the Fine", "abbreviation": "ATF", "group": "OTH" },
+    { "vecLabel": "Free Palestine", "name": "Free Palestine", "abbreviation": "FP", "group": "OTH" },
+    { "vecLabel": "Climate Action Now", "name": "Climate Action Now", "abbreviation": "CAN", "group": "OTH" },
+    { "vecLabel": "Safety Victoria – Violent Crime Prevention", "name": "Safety Victoria", "abbreviation": "SV", "group": "OTH" }
+  ]
+}

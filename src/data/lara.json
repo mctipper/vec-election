@@ -1,0 +1,289 @@
+{
+  "electorate": "Lara",
+  "scrapedAt": "2026-12-19T20:59:34.448Z",
+  "candidates": [
+    {
+      "name": "HATHWAY, Sarah",
+      "party": "Socialist Alliance"
+    },
+    {
+      "name": "LONG, Samantha",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "UWIZEYIMANA, Tina",
+      "party": "Family First"
+    },
+    {
+      "name": "SLATER, Theresa",
+      "party": "The Greens"
+    },
+    {
+      "name": "SPYROS, Steven",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "RANDALL, Oliver",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "GEORGE, Ella",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "BEDDOE, Tim",
+      "party": "Liberal"
+    }
+  ],
+  "firstPreferences": [
+    1273,
+    951,
+    1014,
+    5529,
+    13474,
+    744,
+    11528,
+    8929
+  ],
+  "totalFirstPreferences": 43442,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "RANDALL, Oliver",
+      "ballotPapers": 744,
+      "flows": [
+        {
+          "to": "HATHWAY, Sarah",
+          "votes": 239
+        },
+        {
+          "to": "LONG, Samantha",
+          "votes": 127
+        },
+        {
+          "to": "UWIZEYIMANA, Tina",
+          "votes": 19
+        },
+        {
+          "to": "SLATER, Theresa",
+          "votes": 258
+        },
+        {
+          "to": "SPYROS, Steven",
+          "votes": 33
+        },
+        {
+          "to": "GEORGE, Ella",
+          "votes": 43
+        },
+        {
+          "to": "BEDDOE, Tim",
+          "votes": 25
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "UWIZEYIMANA, Tina",
+      "ballotPapers": 1033,
+      "flows": [
+        {
+          "to": "HATHWAY, Sarah",
+          "votes": 102
+        },
+        {
+          "to": "LONG, Samantha",
+          "votes": 213
+        },
+        {
+          "to": "SLATER, Theresa",
+          "votes": 142
+        },
+        {
+          "to": "SPYROS, Steven",
+          "votes": 324
+        },
+        {
+          "to": "GEORGE, Ella",
+          "votes": 105
+        },
+        {
+          "to": "BEDDOE, Tim",
+          "votes": 147
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "LONG, Samantha",
+      "ballotPapers": 1291,
+      "flows": [
+        {
+          "to": "HATHWAY, Sarah",
+          "votes": 357
+        },
+        {
+          "to": "SLATER, Theresa",
+          "votes": 504
+        },
+        {
+          "to": "SPYROS, Steven",
+          "votes": 206
+        },
+        {
+          "to": "GEORGE, Ella",
+          "votes": 129
+        },
+        {
+          "to": "BEDDOE, Tim",
+          "votes": 95
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "HATHWAY, Sarah",
+      "ballotPapers": 1971,
+      "flows": [
+        {
+          "to": "SLATER, Theresa",
+          "votes": 1383
+        },
+        {
+          "to": "SPYROS, Steven",
+          "votes": 218
+        },
+        {
+          "to": "GEORGE, Ella",
+          "votes": 258
+        },
+        {
+          "to": "BEDDOE, Tim",
+          "votes": 112
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "SLATER, Theresa",
+      "ballotPapers": 7816,
+      "flows": [
+        {
+          "to": "SPYROS, Steven",
+          "votes": 1272
+        },
+        {
+          "to": "GEORGE, Ella",
+          "votes": 5572
+        },
+        {
+          "to": "BEDDOE, Tim",
+          "votes": 972
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "BEDDOE, Tim",
+      "ballotPapers": 10280,
+      "flows": [
+        {
+          "to": "SPYROS, Steven",
+          "votes": 7500
+        },
+        {
+          "to": "GEORGE, Ella",
+          "votes": 2780
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1512,
+        1078,
+        1033,
+        5787,
+        13507,
+        0,
+        11571,
+        8954
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1614,
+        1291,
+        0,
+        5929,
+        13831,
+        0,
+        11676,
+        9101
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        1971,
+        0,
+        0,
+        6433,
+        14037,
+        0,
+        11805,
+        9196
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        0,
+        0,
+        7816,
+        14255,
+        0,
+        12063,
+        9308
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        15527,
+        0,
+        17635,
+        10280
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    23027,
+    0,
+    20415,
+    0
+  ],
+  "grandTotal": 43442,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "SPYROS, Steven",
+      "votes": 23027
+    },
+    {
+      "candidate": "GEORGE, Ella",
+      "votes": 20415
+    }
+  ]
+}

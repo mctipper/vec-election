@@ -1,0 +1,289 @@
+{
+  "electorate": "Essendon",
+  "scrapedAt": "2026-12-19T20:59:21.138Z",
+  "candidates": [
+    {
+      "name": "BARNES, John",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "ADAMS, Ava",
+      "party": "Independent"
+    },
+    {
+      "name": "LE DEUX, Tommy",
+      "party": "Liberal"
+    },
+    {
+      "name": "MOHAMUD, Anab",
+      "party": "Independent"
+    },
+    {
+      "name": "THEODOSIS, Kat",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "WILLIAMS, James",
+      "party": "The Greens"
+    },
+    {
+      "name": "YILDIZ, Oscar",
+      "party": "Independent"
+    },
+    {
+      "name": "KEDEM, Michal",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    5617,
+    2295,
+    13918,
+    262,
+    8490,
+    7914,
+    4266,
+    3727
+  ],
+  "totalFirstPreferences": 46489,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "MOHAMUD, Anab",
+      "ballotPapers": 262,
+      "flows": [
+        {
+          "to": "BARNES, John",
+          "votes": 17
+        },
+        {
+          "to": "ADAMS, Ava",
+          "votes": 49
+        },
+        {
+          "to": "LE DEUX, Tommy",
+          "votes": 40
+        },
+        {
+          "to": "THEODOSIS, Kat",
+          "votes": 36
+        },
+        {
+          "to": "WILLIAMS, James",
+          "votes": 60
+        },
+        {
+          "to": "YILDIZ, Oscar",
+          "votes": 35
+        },
+        {
+          "to": "KEDEM, Michal",
+          "votes": 25
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "ADAMS, Ava",
+      "ballotPapers": 2344,
+      "flows": [
+        {
+          "to": "BARNES, John",
+          "votes": 154
+        },
+        {
+          "to": "LE DEUX, Tommy",
+          "votes": 276
+        },
+        {
+          "to": "THEODOSIS, Kat",
+          "votes": 412
+        },
+        {
+          "to": "WILLIAMS, James",
+          "votes": 485
+        },
+        {
+          "to": "YILDIZ, Oscar",
+          "votes": 893
+        },
+        {
+          "to": "KEDEM, Michal",
+          "votes": 124
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "KEDEM, Michal",
+      "ballotPapers": 3876,
+      "flows": [
+        {
+          "to": "BARNES, John",
+          "votes": 41
+        },
+        {
+          "to": "LE DEUX, Tommy",
+          "votes": 45
+        },
+        {
+          "to": "THEODOSIS, Kat",
+          "votes": 279
+        },
+        {
+          "to": "WILLIAMS, James",
+          "votes": 3301
+        },
+        {
+          "to": "YILDIZ, Oscar",
+          "votes": 210
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "YILDIZ, Oscar",
+      "ballotPapers": 5404,
+      "flows": [
+        {
+          "to": "BARNES, John",
+          "votes": 649
+        },
+        {
+          "to": "LE DEUX, Tommy",
+          "votes": 2389
+        },
+        {
+          "to": "THEODOSIS, Kat",
+          "votes": 807
+        },
+        {
+          "to": "WILLIAMS, James",
+          "votes": 1559
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "BARNES, John",
+      "ballotPapers": 6478,
+      "flows": [
+        {
+          "to": "LE DEUX, Tommy",
+          "votes": 5500
+        },
+        {
+          "to": "THEODOSIS, Kat",
+          "votes": 341
+        },
+        {
+          "to": "WILLIAMS, James",
+          "votes": 637
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "THEODOSIS, Kat",
+      "ballotPapers": 10365,
+      "flows": [
+        {
+          "to": "LE DEUX, Tommy",
+          "votes": 1892
+        },
+        {
+          "to": "WILLIAMS, James",
+          "votes": 8473
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        5634,
+        2344,
+        13958,
+        0,
+        8526,
+        7974,
+        4301,
+        3752
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        5788,
+        0,
+        14234,
+        0,
+        8938,
+        8459,
+        5194,
+        3876
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        5829,
+        0,
+        14279,
+        0,
+        9217,
+        11760,
+        5404,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        6478,
+        0,
+        16668,
+        0,
+        10024,
+        13319,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        0,
+        22168,
+        0,
+        10365,
+        13956,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    24060,
+    0,
+    0,
+    22429,
+    0,
+    0
+  ],
+  "grandTotal": 46489,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "LE DEUX, Tommy",
+      "votes": 24060
+    },
+    {
+      "candidate": "WILLIAMS, James",
+      "votes": 22429
+    }
+  ]
+}

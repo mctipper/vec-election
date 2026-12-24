@@ -1,0 +1,423 @@
+{
+  "electorate": "Pascoe Vale",
+  "scrapedAt": "2026-12-19T20:59:53.795Z",
+  "candidates": [
+    {
+      "name": "HICKEY, Amanda",
+      "party": "Free Palestine"
+    },
+    {
+      "name": "LAWRENCE, Stuart",
+      "party": "Climate Action Now"
+    },
+    {
+      "name": "CIANFLONE, Anthony",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "GANCI, Rosemarie Pauline",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "PANOPOULOS, Angelica",
+      "party": "The Greens"
+    },
+    {
+      "name": "ASHTON, Kathrine",
+      "party": "Family First"
+    },
+    {
+      "name": "ANDREWARTHA, Jacob",
+      "party": "Socialist Alliance"
+    },
+    {
+      "name": "HAUPT, Kerry",
+      "party": "I'm Voting to Avoid the Fine"
+    },
+    {
+      "name": "SHAMSILI, Yasemin",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "TAGGAR, Rohit",
+      "party": "Liberal"
+    }
+  ],
+  "firstPreferences": [
+    490,
+    190,
+    10096,
+    5649,
+    13223,
+    430,
+    706,
+    287,
+    5172,
+    8588
+  ],
+  "totalFirstPreferences": 44831,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "LAWRENCE, Stuart",
+      "ballotPapers": 190,
+      "flows": [
+        {
+          "to": "HICKEY, Amanda",
+          "votes": 41
+        },
+        {
+          "to": "CIANFLONE, Anthony",
+          "votes": 26
+        },
+        {
+          "to": "GANCI, Rosemarie Pauline",
+          "votes": 14
+        },
+        {
+          "to": "PANOPOULOS, Angelica",
+          "votes": 54
+        },
+        {
+          "to": "ASHTON, Kathrine",
+          "votes": 17
+        },
+        {
+          "to": "ANDREWARTHA, Jacob",
+          "votes": 8
+        },
+        {
+          "to": "HAUPT, Kerry",
+          "votes": 17
+        },
+        {
+          "to": "SHAMSILI, Yasemin",
+          "votes": 5
+        },
+        {
+          "to": "TAGGAR, Rohit",
+          "votes": 8
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "HAUPT, Kerry",
+      "ballotPapers": 304,
+      "flows": [
+        {
+          "to": "HICKEY, Amanda",
+          "votes": 26
+        },
+        {
+          "to": "CIANFLONE, Anthony",
+          "votes": 44
+        },
+        {
+          "to": "GANCI, Rosemarie Pauline",
+          "votes": 31
+        },
+        {
+          "to": "PANOPOULOS, Angelica",
+          "votes": 48
+        },
+        {
+          "to": "ASHTON, Kathrine",
+          "votes": 47
+        },
+        {
+          "to": "ANDREWARTHA, Jacob",
+          "votes": 31
+        },
+        {
+          "to": "SHAMSILI, Yasemin",
+          "votes": 27
+        },
+        {
+          "to": "TAGGAR, Rohit",
+          "votes": 50
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "ASHTON, Kathrine",
+      "ballotPapers": 494,
+      "flows": [
+        {
+          "to": "HICKEY, Amanda",
+          "votes": 38
+        },
+        {
+          "to": "CIANFLONE, Anthony",
+          "votes": 76
+        },
+        {
+          "to": "GANCI, Rosemarie Pauline",
+          "votes": 139
+        },
+        {
+          "to": "PANOPOULOS, Angelica",
+          "votes": 67
+        },
+        {
+          "to": "ANDREWARTHA, Jacob",
+          "votes": 33
+        },
+        {
+          "to": "SHAMSILI, Yasemin",
+          "votes": 44
+        },
+        {
+          "to": "TAGGAR, Rohit",
+          "votes": 97
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "HICKEY, Amanda",
+      "ballotPapers": 595,
+      "flows": [
+        {
+          "to": "CIANFLONE, Anthony",
+          "votes": 240
+        },
+        {
+          "to": "GANCI, Rosemarie Pauline",
+          "votes": 59
+        },
+        {
+          "to": "PANOPOULOS, Angelica",
+          "votes": 155
+        },
+        {
+          "to": "ANDREWARTHA, Jacob",
+          "votes": 34
+        },
+        {
+          "to": "SHAMSILI, Yasemin",
+          "votes": 57
+        },
+        {
+          "to": "TAGGAR, Rohit",
+          "votes": 50
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "ANDREWARTHA, Jacob",
+      "ballotPapers": 812,
+      "flows": [
+        {
+          "to": "CIANFLONE, Anthony",
+          "votes": 70
+        },
+        {
+          "to": "GANCI, Rosemarie Pauline",
+          "votes": 26
+        },
+        {
+          "to": "PANOPOULOS, Angelica",
+          "votes": 272
+        },
+        {
+          "to": "SHAMSILI, Yasemin",
+          "votes": 426
+        },
+        {
+          "to": "TAGGAR, Rohit",
+          "votes": 18
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "SHAMSILI, Yasemin",
+      "ballotPapers": 5731,
+      "flows": [
+        {
+          "to": "CIANFLONE, Anthony",
+          "votes": 356
+        },
+        {
+          "to": "GANCI, Rosemarie Pauline",
+          "votes": 64
+        },
+        {
+          "to": "PANOPOULOS, Angelica",
+          "votes": 5150
+        },
+        {
+          "to": "TAGGAR, Rohit",
+          "votes": 161
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "GANCI, Rosemarie Pauline",
+      "ballotPapers": 5982,
+      "flows": [
+        {
+          "to": "CIANFLONE, Anthony",
+          "votes": 511
+        },
+        {
+          "to": "PANOPOULOS, Angelica",
+          "votes": 684
+        },
+        {
+          "to": "TAGGAR, Rohit",
+          "votes": 4787
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "CIANFLONE, Anthony",
+      "ballotPapers": 11419,
+      "flows": [
+        {
+          "to": "PANOPOULOS, Angelica",
+          "votes": 9524
+        },
+        {
+          "to": "TAGGAR, Rohit",
+          "votes": 1895
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        531,
+        0,
+        10122,
+        5663,
+        13277,
+        447,
+        714,
+        304,
+        5177,
+        8596
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        557,
+        0,
+        10166,
+        5694,
+        13325,
+        494,
+        745,
+        0,
+        5204,
+        8646
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        595,
+        0,
+        10242,
+        5833,
+        13392,
+        0,
+        778,
+        0,
+        5248,
+        8743
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        0,
+        10482,
+        5892,
+        13547,
+        0,
+        812,
+        0,
+        5305,
+        8793
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        0,
+        10552,
+        5918,
+        13819,
+        0,
+        0,
+        0,
+        5731,
+        8811
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        0,
+        10908,
+        5982,
+        18969,
+        0,
+        0,
+        0,
+        0,
+        8972
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        0,
+        11419,
+        0,
+        19653,
+        0,
+        0,
+        0,
+        0,
+        13759
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    29177,
+    0,
+    0,
+    0,
+    0,
+    15654
+  ],
+  "grandTotal": 44831,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "PANOPOULOS, Angelica",
+      "votes": 29177
+    },
+    {
+      "candidate": "TAGGAR, Rohit",
+      "votes": 15654
+    }
+  ]
+}

@@ -1,0 +1,499 @@
+{
+  "electorate": "Melton",
+  "scrapedAt": "2026-12-19T20:59:39.473Z",
+  "candidates": [
+    {
+      "name": "LEGRO, Hayden",
+      "party": "The West Party"
+    },
+    {
+      "name": "KELLY, Daire",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "FARUQ, M.D. Omor",
+      "party": "Independent"
+    },
+    {
+      "name": "LEVCHENKOVA, Veronika",
+      "party": "The Greens"
+    },
+    {
+      "name": "ADIN-JAMES, Fiona",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "BINGHAM, Jarrod",
+      "party": "Liberal"
+    },
+    {
+      "name": "WEST, Marlene",
+      "party": "Family First"
+    },
+    {
+      "name": "BORG, Broden",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "PERERA, Jason Spencer",
+      "party": "Independent"
+    },
+    {
+      "name": "FRASER, Jason",
+      "party": "Independent"
+    },
+    {
+      "name": "KATSELIS, Matthew",
+      "party": "One Nation Victoria"
+    }
+  ],
+  "firstPreferences": [
+    1496,
+    1087,
+    569,
+    5366,
+    660,
+    12684,
+    1017,
+    9310,
+    151,
+    590,
+    14554
+  ],
+  "totalFirstPreferences": 47484,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "PERERA, Jason Spencer",
+      "ballotPapers": 151,
+      "flows": [
+        {
+          "to": "LEGRO, Hayden",
+          "votes": 21
+        },
+        {
+          "to": "KELLY, Daire",
+          "votes": 3
+        },
+        {
+          "to": "FARUQ, M.D. Omor",
+          "votes": 4
+        },
+        {
+          "to": "LEVCHENKOVA, Veronika",
+          "votes": 10
+        },
+        {
+          "to": "ADIN-JAMES, Fiona",
+          "votes": 4
+        },
+        {
+          "to": "BINGHAM, Jarrod",
+          "votes": 16
+        },
+        {
+          "to": "WEST, Marlene",
+          "votes": 11
+        },
+        {
+          "to": "BORG, Broden",
+          "votes": 24
+        },
+        {
+          "to": "FRASER, Jason",
+          "votes": 49
+        },
+        {
+          "to": "KATSELIS, Matthew",
+          "votes": 9
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "FARUQ, M.D. Omor",
+      "ballotPapers": 573,
+      "flows": [
+        {
+          "to": "LEGRO, Hayden",
+          "votes": 40
+        },
+        {
+          "to": "KELLY, Daire",
+          "votes": 40
+        },
+        {
+          "to": "LEVCHENKOVA, Veronika",
+          "votes": 143
+        },
+        {
+          "to": "ADIN-JAMES, Fiona",
+          "votes": 16
+        },
+        {
+          "to": "BINGHAM, Jarrod",
+          "votes": 56
+        },
+        {
+          "to": "WEST, Marlene",
+          "votes": 24
+        },
+        {
+          "to": "BORG, Broden",
+          "votes": 136
+        },
+        {
+          "to": "FRASER, Jason",
+          "votes": 109
+        },
+        {
+          "to": "KATSELIS, Matthew",
+          "votes": 9
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "ADIN-JAMES, Fiona",
+      "ballotPapers": 680,
+      "flows": [
+        {
+          "to": "LEGRO, Hayden",
+          "votes": 61
+        },
+        {
+          "to": "KELLY, Daire",
+          "votes": 55
+        },
+        {
+          "to": "LEVCHENKOVA, Veronika",
+          "votes": 186
+        },
+        {
+          "to": "BINGHAM, Jarrod",
+          "votes": 66
+        },
+        {
+          "to": "WEST, Marlene",
+          "votes": 154
+        },
+        {
+          "to": "BORG, Broden",
+          "votes": 59
+        },
+        {
+          "to": "FRASER, Jason",
+          "votes": 28
+        },
+        {
+          "to": "KATSELIS, Matthew",
+          "votes": 71
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "FRASER, Jason",
+      "ballotPapers": 776,
+      "flows": [
+        {
+          "to": "LEGRO, Hayden",
+          "votes": 68
+        },
+        {
+          "to": "KELLY, Daire",
+          "votes": 106
+        },
+        {
+          "to": "LEVCHENKOVA, Veronika",
+          "votes": 303
+        },
+        {
+          "to": "BINGHAM, Jarrod",
+          "votes": 28
+        },
+        {
+          "to": "WEST, Marlene",
+          "votes": 62
+        },
+        {
+          "to": "BORG, Broden",
+          "votes": 146
+        },
+        {
+          "to": "KATSELIS, Matthew",
+          "votes": 63
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "WEST, Marlene",
+      "ballotPapers": 1268,
+      "flows": [
+        {
+          "to": "LEGRO, Hayden",
+          "votes": 197
+        },
+        {
+          "to": "KELLY, Daire",
+          "votes": 103
+        },
+        {
+          "to": "LEVCHENKOVA, Veronika",
+          "votes": 215
+        },
+        {
+          "to": "BINGHAM, Jarrod",
+          "votes": 207
+        },
+        {
+          "to": "BORG, Broden",
+          "votes": 190
+        },
+        {
+          "to": "KATSELIS, Matthew",
+          "votes": 356
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "KELLY, Daire",
+      "ballotPapers": 1394,
+      "flows": [
+        {
+          "to": "LEGRO, Hayden",
+          "votes": 255
+        },
+        {
+          "to": "LEVCHENKOVA, Veronika",
+          "votes": 895
+        },
+        {
+          "to": "BINGHAM, Jarrod",
+          "votes": 61
+        },
+        {
+          "to": "BORG, Broden",
+          "votes": 134
+        },
+        {
+          "to": "KATSELIS, Matthew",
+          "votes": 49
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "LEGRO, Hayden",
+      "ballotPapers": 2138,
+      "flows": [
+        {
+          "to": "LEVCHENKOVA, Veronika",
+          "votes": 964
+        },
+        {
+          "to": "BINGHAM, Jarrod",
+          "votes": 502
+        },
+        {
+          "to": "BORG, Broden",
+          "votes": 316
+        },
+        {
+          "to": "KATSELIS, Matthew",
+          "votes": 356
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "LEVCHENKOVA, Veronika",
+      "ballotPapers": 8082,
+      "flows": [
+        {
+          "to": "BINGHAM, Jarrod",
+          "votes": 2133
+        },
+        {
+          "to": "BORG, Broden",
+          "votes": 5225
+        },
+        {
+          "to": "KATSELIS, Matthew",
+          "votes": 724
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "excluded": "BORG, Broden",
+      "ballotPapers": 15540,
+      "flows": [
+        {
+          "to": "BINGHAM, Jarrod",
+          "votes": 13053
+        },
+        {
+          "to": "KATSELIS, Matthew",
+          "votes": 2487
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1517,
+        1090,
+        573,
+        5376,
+        664,
+        12700,
+        1028,
+        9334,
+        0,
+        639,
+        14563
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1557,
+        1130,
+        0,
+        5519,
+        680,
+        12756,
+        1052,
+        9470,
+        0,
+        748,
+        14572
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        1618,
+        1185,
+        0,
+        5705,
+        0,
+        12822,
+        1206,
+        9529,
+        0,
+        776,
+        14643
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        1686,
+        1291,
+        0,
+        6008,
+        0,
+        12850,
+        1268,
+        9675,
+        0,
+        0,
+        14706
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        1883,
+        1394,
+        0,
+        6223,
+        0,
+        13057,
+        0,
+        9865,
+        0,
+        0,
+        15062
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        2138,
+        0,
+        0,
+        7118,
+        0,
+        13118,
+        0,
+        9999,
+        0,
+        0,
+        15111
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        0,
+        0,
+        8082,
+        0,
+        13620,
+        0,
+        10315,
+        0,
+        0,
+        15467
+      ]
+    },
+    {
+      "afterRound": 8,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        15753,
+        0,
+        15540,
+        0,
+        0,
+        16191
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    28806,
+    0,
+    0,
+    0,
+    0,
+    18678
+  ],
+  "grandTotal": 47484,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "BINGHAM, Jarrod",
+      "votes": 28806
+    },
+    {
+      "candidate": "KATSELIS, Matthew",
+      "votes": 18678
+    }
+  ]
+}

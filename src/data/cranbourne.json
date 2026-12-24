@@ -1,0 +1,289 @@
+{
+  "electorate": "Cranbourne",
+  "scrapedAt": "2026-12-19T20:59:16.835Z",
+  "candidates": [
+    {
+      "name": "URQUIOLA, Liam",
+      "party": "Legalise Cannabis Victoria"
+    },
+    {
+      "name": "BAIRD, Craig",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "MERCER, Annalise",
+      "party": "The Greens"
+    },
+    {
+      "name": "TRIPODI, Gino",
+      "party": "Liberal"
+    },
+    {
+      "name": "RICHARDS, Pauline",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "YUNIS, Reem",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "HIRST, Andrew",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "FOREMAN, Shane",
+      "party": "Family First"
+    }
+  ],
+  "firstPreferences": [
+    1950,
+    538,
+    6166,
+    14591,
+    11947,
+    1080,
+    12282,
+    1260
+  ],
+  "totalFirstPreferences": 49814,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "BAIRD, Craig",
+      "ballotPapers": 538,
+      "flows": [
+        {
+          "to": "URQUIOLA, Liam",
+          "votes": 91
+        },
+        {
+          "to": "MERCER, Annalise",
+          "votes": 77
+        },
+        {
+          "to": "TRIPODI, Gino",
+          "votes": 140
+        },
+        {
+          "to": "RICHARDS, Pauline",
+          "votes": 59
+        },
+        {
+          "to": "YUNIS, Reem",
+          "votes": 15
+        },
+        {
+          "to": "HIRST, Andrew",
+          "votes": 57
+        },
+        {
+          "to": "FOREMAN, Shane",
+          "votes": 99
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "YUNIS, Reem",
+      "ballotPapers": 1095,
+      "flows": [
+        {
+          "to": "URQUIOLA, Liam",
+          "votes": 139
+        },
+        {
+          "to": "MERCER, Annalise",
+          "votes": 698
+        },
+        {
+          "to": "TRIPODI, Gino",
+          "votes": 39
+        },
+        {
+          "to": "RICHARDS, Pauline",
+          "votes": 117
+        },
+        {
+          "to": "HIRST, Andrew",
+          "votes": 31
+        },
+        {
+          "to": "FOREMAN, Shane",
+          "votes": 71
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "FOREMAN, Shane",
+      "ballotPapers": 1430,
+      "flows": [
+        {
+          "to": "URQUIOLA, Liam",
+          "votes": 233
+        },
+        {
+          "to": "MERCER, Annalise",
+          "votes": 204
+        },
+        {
+          "to": "TRIPODI, Gino",
+          "votes": 307
+        },
+        {
+          "to": "RICHARDS, Pauline",
+          "votes": 181
+        },
+        {
+          "to": "HIRST, Andrew",
+          "votes": 505
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "URQUIOLA, Liam",
+      "ballotPapers": 2413,
+      "flows": [
+        {
+          "to": "MERCER, Annalise",
+          "votes": 1276
+        },
+        {
+          "to": "TRIPODI, Gino",
+          "votes": 331
+        },
+        {
+          "to": "RICHARDS, Pauline",
+          "votes": 360
+        },
+        {
+          "to": "HIRST, Andrew",
+          "votes": 446
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "MERCER, Annalise",
+      "ballotPapers": 8421,
+      "flows": [
+        {
+          "to": "TRIPODI, Gino",
+          "votes": 2180
+        },
+        {
+          "to": "RICHARDS, Pauline",
+          "votes": 5414
+        },
+        {
+          "to": "HIRST, Andrew",
+          "votes": 827
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "HIRST, Andrew",
+      "ballotPapers": 14148,
+      "flows": [
+        {
+          "to": "TRIPODI, Gino",
+          "votes": 12111
+        },
+        {
+          "to": "RICHARDS, Pauline",
+          "votes": 2037
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        2041,
+        0,
+        6243,
+        14731,
+        12006,
+        1095,
+        12339,
+        1359
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        2180,
+        0,
+        6941,
+        14770,
+        12123,
+        0,
+        12370,
+        1430
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        2413,
+        0,
+        7145,
+        15077,
+        12304,
+        0,
+        12875,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        0,
+        8421,
+        15408,
+        12664,
+        0,
+        13321,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        0,
+        0,
+        17588,
+        18078,
+        0,
+        14148,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    29699,
+    20115,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 49814,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "TRIPODI, Gino",
+      "votes": 29699
+    },
+    {
+      "candidate": "RICHARDS, Pauline",
+      "votes": 20115
+    }
+  ]
+}

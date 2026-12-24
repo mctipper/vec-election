@@ -1,0 +1,231 @@
+{
+  "electorate": "Glen Waverley",
+  "scrapedAt": "2026-12-19T20:59:28.206Z",
+  "candidates": [
+    {
+      "name": "SUN, Jacky",
+      "party": "Liberal"
+    },
+    {
+      "name": "WHITE, Toyo",
+      "party": "The Greens"
+    },
+    {
+      "name": "NADARAJAH, Segar",
+      "party": "Labour DLP"
+    },
+    {
+      "name": "COX, Brad",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "DOBIE, Anna",
+      "party": "Family First"
+    },
+    {
+      "name": "SIOW, Nicholas",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "MULLAHY, John",
+      "party": "Australian Labor Party"
+    }
+  ],
+  "firstPreferences": [
+    21983,
+    5728,
+    496,
+    4523,
+    876,
+    1137,
+    10220
+  ],
+  "totalFirstPreferences": 44963,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "NADARAJAH, Segar",
+      "ballotPapers": 496,
+      "flows": [
+        {
+          "to": "SUN, Jacky",
+          "votes": 127
+        },
+        {
+          "to": "WHITE, Toyo",
+          "votes": 118
+        },
+        {
+          "to": "COX, Brad",
+          "votes": 54
+        },
+        {
+          "to": "DOBIE, Anna",
+          "votes": 69
+        },
+        {
+          "to": "SIOW, Nicholas",
+          "votes": 13
+        },
+        {
+          "to": "MULLAHY, John",
+          "votes": 115
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "DOBIE, Anna",
+      "ballotPapers": 945,
+      "flows": [
+        {
+          "to": "SUN, Jacky",
+          "votes": 232
+        },
+        {
+          "to": "WHITE, Toyo",
+          "votes": 152
+        },
+        {
+          "to": "COX, Brad",
+          "votes": 329
+        },
+        {
+          "to": "SIOW, Nicholas",
+          "votes": 137
+        },
+        {
+          "to": "MULLAHY, John",
+          "votes": 95
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "SIOW, Nicholas",
+      "ballotPapers": 1287,
+      "flows": [
+        {
+          "to": "SUN, Jacky",
+          "votes": 83
+        },
+        {
+          "to": "WHITE, Toyo",
+          "votes": 959
+        },
+        {
+          "to": "COX, Brad",
+          "votes": 76
+        },
+        {
+          "to": "MULLAHY, John",
+          "votes": 169
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "COX, Brad",
+      "ballotPapers": 4982,
+      "flows": [
+        {
+          "to": "SUN, Jacky",
+          "votes": 4174
+        },
+        {
+          "to": "WHITE, Toyo",
+          "votes": 553
+        },
+        {
+          "to": "MULLAHY, John",
+          "votes": 255
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "WHITE, Toyo",
+      "ballotPapers": 7510,
+      "flows": [
+        {
+          "to": "SUN, Jacky",
+          "votes": 1958
+        },
+        {
+          "to": "MULLAHY, John",
+          "votes": 5552
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        22110,
+        5846,
+        0,
+        4577,
+        945,
+        1150,
+        10335
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        22342,
+        5998,
+        0,
+        4906,
+        0,
+        1287,
+        10430
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        22425,
+        6957,
+        0,
+        4982,
+        0,
+        0,
+        10599
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        26599,
+        7510,
+        0,
+        0,
+        0,
+        0,
+        10854
+      ]
+    }
+  ],
+  "finalTotals": [
+    28557,
+    0,
+    0,
+    0,
+    0,
+    0,
+    16406
+  ],
+  "grandTotal": 44963,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "SUN, Jacky",
+      "votes": 28557
+    },
+    {
+      "candidate": "MULLAHY, John",
+      "votes": 16406
+    }
+  ]
+}

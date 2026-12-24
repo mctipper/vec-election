@@ -1,0 +1,289 @@
+{
+  "electorate": "Brunswick",
+  "scrapedAt": "2026-12-19T20:59:11.530Z",
+  "candidates": [
+    {
+      "name": "FARMER, Naomi",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "MARGELIS, John",
+      "party": "Liberal"
+    },
+    {
+      "name": "PULFORD, Adam",
+      "party": "The Greens"
+    },
+    {
+      "name": "HELMAN, Adam",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "ROSE, India",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "STEGER, Gabe",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "AMANATIDIS, Jack",
+      "party": "Independent"
+    },
+    {
+      "name": "YUAN, Melissa",
+      "party": "Independent"
+    }
+  ],
+  "firstPreferences": [
+    8645,
+    6310,
+    21314,
+    2383,
+    850,
+    7682,
+    249,
+    761
+  ],
+  "totalFirstPreferences": 48194,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "AMANATIDIS, Jack",
+      "ballotPapers": 249,
+      "flows": [
+        {
+          "to": "FARMER, Naomi",
+          "votes": 16
+        },
+        {
+          "to": "MARGELIS, John",
+          "votes": 26
+        },
+        {
+          "to": "PULFORD, Adam",
+          "votes": 15
+        },
+        {
+          "to": "HELMAN, Adam",
+          "votes": 20
+        },
+        {
+          "to": "ROSE, India",
+          "votes": 6
+        },
+        {
+          "to": "STEGER, Gabe",
+          "votes": 30
+        },
+        {
+          "to": "YUAN, Melissa",
+          "votes": 136
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "ROSE, India",
+      "ballotPapers": 856,
+      "flows": [
+        {
+          "to": "FARMER, Naomi",
+          "votes": 229
+        },
+        {
+          "to": "MARGELIS, John",
+          "votes": 41
+        },
+        {
+          "to": "PULFORD, Adam",
+          "votes": 372
+        },
+        {
+          "to": "HELMAN, Adam",
+          "votes": 48
+        },
+        {
+          "to": "STEGER, Gabe",
+          "votes": 100
+        },
+        {
+          "to": "YUAN, Melissa",
+          "votes": 66
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "YUAN, Melissa",
+      "ballotPapers": 963,
+      "flows": [
+        {
+          "to": "FARMER, Naomi",
+          "votes": 199
+        },
+        {
+          "to": "MARGELIS, John",
+          "votes": 164
+        },
+        {
+          "to": "PULFORD, Adam",
+          "votes": 323
+        },
+        {
+          "to": "HELMAN, Adam",
+          "votes": 52
+        },
+        {
+          "to": "STEGER, Gabe",
+          "votes": 225
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "HELMAN, Adam",
+      "ballotPapers": 2503,
+      "flows": [
+        {
+          "to": "FARMER, Naomi",
+          "votes": 219
+        },
+        {
+          "to": "MARGELIS, John",
+          "votes": 1937
+        },
+        {
+          "to": "PULFORD, Adam",
+          "votes": 203
+        },
+        {
+          "to": "STEGER, Gabe",
+          "votes": 144
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "STEGER, Gabe",
+      "ballotPapers": 8181,
+      "flows": [
+        {
+          "to": "FARMER, Naomi",
+          "votes": 3767
+        },
+        {
+          "to": "MARGELIS, John",
+          "votes": 876
+        },
+        {
+          "to": "PULFORD, Adam",
+          "votes": 3538
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "MARGELIS, John",
+      "ballotPapers": 9354,
+      "flows": [
+        {
+          "to": "FARMER, Naomi",
+          "votes": 3497
+        },
+        {
+          "to": "PULFORD, Adam",
+          "votes": 5857
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        8661,
+        6336,
+        21329,
+        2403,
+        856,
+        7712,
+        0,
+        897
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        8890,
+        6377,
+        21701,
+        2451,
+        0,
+        7812,
+        0,
+        963
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        9089,
+        6541,
+        22024,
+        2503,
+        0,
+        8037,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        9308,
+        8478,
+        22227,
+        0,
+        0,
+        8181,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        13075,
+        9354,
+        25765,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    16572,
+    0,
+    31622,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 48194,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "FARMER, Naomi",
+      "votes": 16572
+    },
+    {
+      "candidate": "PULFORD, Adam",
+      "votes": 31622
+    }
+  ]
+}

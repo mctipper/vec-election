@@ -1,0 +1,353 @@
+{
+  "electorate": "Ovens Valley",
+  "scrapedAt": "2026-12-19T20:59:51.752Z",
+  "candidates": [
+    {
+      "name": "McCURDY, Tim",
+      "party": "The Nationals"
+    },
+    {
+      "name": "FIDGE, Julian",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "MURPHY, Bronwyn",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "ROUEL, James",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "MANNING, Steve",
+      "party": "Independent"
+    },
+    {
+      "name": "NORTON-SMITH, Carol",
+      "party": "Family First"
+    },
+    {
+      "name": "SMITH, Jennifer",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "GILBERT, Benjamin",
+      "party": "The Greens"
+    },
+    {
+      "name": "LITCHFIELD, Sue",
+      "party": "Animal Justice Party"
+    }
+  ],
+  "firstPreferences": [
+    14573,
+    947,
+    415,
+    12331,
+    8553,
+    437,
+    2292,
+    2037,
+    501
+  ],
+  "totalFirstPreferences": 42086,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "MURPHY, Bronwyn",
+      "ballotPapers": 415,
+      "flows": [
+        {
+          "to": "McCURDY, Tim",
+          "votes": 13
+        },
+        {
+          "to": "FIDGE, Julian",
+          "votes": 16
+        },
+        {
+          "to": "ROUEL, James",
+          "votes": 12
+        },
+        {
+          "to": "MANNING, Steve",
+          "votes": 107
+        },
+        {
+          "to": "NORTON-SMITH, Carol",
+          "votes": 8
+        },
+        {
+          "to": "SMITH, Jennifer",
+          "votes": 21
+        },
+        {
+          "to": "GILBERT, Benjamin",
+          "votes": 189
+        },
+        {
+          "to": "LITCHFIELD, Sue",
+          "votes": 49
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "NORTON-SMITH, Carol",
+      "ballotPapers": 445,
+      "flows": [
+        {
+          "to": "McCURDY, Tim",
+          "votes": 78
+        },
+        {
+          "to": "FIDGE, Julian",
+          "votes": 59
+        },
+        {
+          "to": "ROUEL, James",
+          "votes": 145
+        },
+        {
+          "to": "MANNING, Steve",
+          "votes": 45
+        },
+        {
+          "to": "SMITH, Jennifer",
+          "votes": 31
+        },
+        {
+          "to": "GILBERT, Benjamin",
+          "votes": 39
+        },
+        {
+          "to": "LITCHFIELD, Sue",
+          "votes": 48
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "LITCHFIELD, Sue",
+      "ballotPapers": 598,
+      "flows": [
+        {
+          "to": "McCURDY, Tim",
+          "votes": 76
+        },
+        {
+          "to": "FIDGE, Julian",
+          "votes": 31
+        },
+        {
+          "to": "ROUEL, James",
+          "votes": 60
+        },
+        {
+          "to": "MANNING, Steve",
+          "votes": 127
+        },
+        {
+          "to": "SMITH, Jennifer",
+          "votes": 55
+        },
+        {
+          "to": "GILBERT, Benjamin",
+          "votes": 249
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "FIDGE, Julian",
+      "ballotPapers": 1053,
+      "flows": [
+        {
+          "to": "McCURDY, Tim",
+          "votes": 461
+        },
+        {
+          "to": "ROUEL, James",
+          "votes": 309
+        },
+        {
+          "to": "MANNING, Steve",
+          "votes": 133
+        },
+        {
+          "to": "SMITH, Jennifer",
+          "votes": 57
+        },
+        {
+          "to": "GILBERT, Benjamin",
+          "votes": 93
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "SMITH, Jennifer",
+      "ballotPapers": 2456,
+      "flows": [
+        {
+          "to": "McCURDY, Tim",
+          "votes": 460
+        },
+        {
+          "to": "ROUEL, James",
+          "votes": 142
+        },
+        {
+          "to": "MANNING, Steve",
+          "votes": 488
+        },
+        {
+          "to": "GILBERT, Benjamin",
+          "votes": 1366
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "GILBERT, Benjamin",
+      "ballotPapers": 3973,
+      "flows": [
+        {
+          "to": "McCURDY, Tim",
+          "votes": 888
+        },
+        {
+          "to": "ROUEL, James",
+          "votes": 241
+        },
+        {
+          "to": "MANNING, Steve",
+          "votes": 2844
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "MANNING, Steve",
+      "ballotPapers": 12297,
+      "flows": [
+        {
+          "to": "McCURDY, Tim",
+          "votes": 10251
+        },
+        {
+          "to": "ROUEL, James",
+          "votes": 2046
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        14586,
+        963,
+        0,
+        12343,
+        8660,
+        445,
+        2313,
+        2226,
+        550
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        14664,
+        1022,
+        0,
+        12488,
+        8705,
+        0,
+        2344,
+        2265,
+        598
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        14740,
+        1053,
+        0,
+        12548,
+        8832,
+        0,
+        2399,
+        2514,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        15201,
+        0,
+        0,
+        12857,
+        8965,
+        0,
+        2456,
+        2607,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        15661,
+        0,
+        0,
+        12999,
+        9453,
+        0,
+        0,
+        3973,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        16549,
+        0,
+        0,
+        13240,
+        12297,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    26800,
+    0,
+    0,
+    15286,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 42086,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "McCURDY, Tim",
+      "votes": 26800
+    },
+    {
+      "candidate": "ROUEL, James",
+      "votes": 15286
+    }
+  ]
+}

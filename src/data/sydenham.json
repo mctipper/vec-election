@@ -1,0 +1,581 @@
+{
+  "electorate": "Sydenham",
+  "scrapedAt": "2026-12-19T21:00:06.609Z",
+  "candidates": [
+    {
+      "name": "VANDENBERG, Ashleigh",
+      "party": "Independent"
+    },
+    {
+      "name": "CROES, Nancy G",
+      "party": "Family First"
+    },
+    {
+      "name": "LANKALA KENDERLA, Laxmi",
+      "party": "The Republican"
+    },
+    {
+      "name": "LANCASHIRE, Bruce",
+      "party": "The West Party"
+    },
+    {
+      "name": "KERR, Maria",
+      "party": "Independent"
+    },
+    {
+      "name": "BAUCH, Joh",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "MOUSSI, Nathalie",
+      "party": "Liberal"
+    },
+    {
+      "name": "SINCLAIR, Brandon",
+      "party": "Labour DLP"
+    },
+    {
+      "name": "POON, Bruce",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "RASIC, Uros",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "JANE, Maggie",
+      "party": "The Greens"
+    },
+    {
+      "name": "KHAN, Shania",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    1298,
+    1525,
+    218,
+    513,
+    1213,
+    13799,
+    15195,
+    693,
+    649,
+    10884,
+    5073,
+    1824
+  ],
+  "totalFirstPreferences": 52884,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "LANKALA KENDERLA, Laxmi",
+      "ballotPapers": 218,
+      "flows": [
+        {
+          "to": "VANDENBERG, Ashleigh",
+          "votes": 22
+        },
+        {
+          "to": "CROES, Nancy G",
+          "votes": 38
+        },
+        {
+          "to": "LANCASHIRE, Bruce",
+          "votes": 16
+        },
+        {
+          "to": "KERR, Maria",
+          "votes": 12
+        },
+        {
+          "to": "BAUCH, Joh",
+          "votes": 20
+        },
+        {
+          "to": "MOUSSI, Nathalie",
+          "votes": 29
+        },
+        {
+          "to": "SINCLAIR, Brandon",
+          "votes": 26
+        },
+        {
+          "to": "POON, Bruce",
+          "votes": 4
+        },
+        {
+          "to": "RASIC, Uros",
+          "votes": 15
+        },
+        {
+          "to": "JANE, Maggie",
+          "votes": 21
+        },
+        {
+          "to": "KHAN, Shania",
+          "votes": 15
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "LANCASHIRE, Bruce",
+      "ballotPapers": 529,
+      "flows": [
+        {
+          "to": "VANDENBERG, Ashleigh",
+          "votes": 91
+        },
+        {
+          "to": "CROES, Nancy G",
+          "votes": 73
+        },
+        {
+          "to": "KERR, Maria",
+          "votes": 85
+        },
+        {
+          "to": "BAUCH, Joh",
+          "votes": 46
+        },
+        {
+          "to": "MOUSSI, Nathalie",
+          "votes": 71
+        },
+        {
+          "to": "SINCLAIR, Brandon",
+          "votes": 20
+        },
+        {
+          "to": "POON, Bruce",
+          "votes": 27
+        },
+        {
+          "to": "RASIC, Uros",
+          "votes": 54
+        },
+        {
+          "to": "JANE, Maggie",
+          "votes": 38
+        },
+        {
+          "to": "KHAN, Shania",
+          "votes": 24
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "POON, Bruce",
+      "ballotPapers": 680,
+      "flows": [
+        {
+          "to": "VANDENBERG, Ashleigh",
+          "votes": 42
+        },
+        {
+          "to": "CROES, Nancy G",
+          "votes": 117
+        },
+        {
+          "to": "KERR, Maria",
+          "votes": 33
+        },
+        {
+          "to": "BAUCH, Joh",
+          "votes": 67
+        },
+        {
+          "to": "MOUSSI, Nathalie",
+          "votes": 49
+        },
+        {
+          "to": "SINCLAIR, Brandon",
+          "votes": 23
+        },
+        {
+          "to": "RASIC, Uros",
+          "votes": 88
+        },
+        {
+          "to": "JANE, Maggie",
+          "votes": 206
+        },
+        {
+          "to": "KHAN, Shania",
+          "votes": 55
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "SINCLAIR, Brandon",
+      "ballotPapers": 762,
+      "flows": [
+        {
+          "to": "VANDENBERG, Ashleigh",
+          "votes": 43
+        },
+        {
+          "to": "CROES, Nancy G",
+          "votes": 78
+        },
+        {
+          "to": "KERR, Maria",
+          "votes": 19
+        },
+        {
+          "to": "BAUCH, Joh",
+          "votes": 57
+        },
+        {
+          "to": "MOUSSI, Nathalie",
+          "votes": 165
+        },
+        {
+          "to": "RASIC, Uros",
+          "votes": 287
+        },
+        {
+          "to": "JANE, Maggie",
+          "votes": 78
+        },
+        {
+          "to": "KHAN, Shania",
+          "votes": 35
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "KERR, Maria",
+      "ballotPapers": 1362,
+      "flows": [
+        {
+          "to": "VANDENBERG, Ashleigh",
+          "votes": 275
+        },
+        {
+          "to": "CROES, Nancy G",
+          "votes": 330
+        },
+        {
+          "to": "BAUCH, Joh",
+          "votes": 181
+        },
+        {
+          "to": "MOUSSI, Nathalie",
+          "votes": 236
+        },
+        {
+          "to": "RASIC, Uros",
+          "votes": 167
+        },
+        {
+          "to": "JANE, Maggie",
+          "votes": 119
+        },
+        {
+          "to": "KHAN, Shania",
+          "votes": 54
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "VANDENBERG, Ashleigh",
+      "ballotPapers": 1771,
+      "flows": [
+        {
+          "to": "CROES, Nancy G",
+          "votes": 826
+        },
+        {
+          "to": "BAUCH, Joh",
+          "votes": 250
+        },
+        {
+          "to": "MOUSSI, Nathalie",
+          "votes": 276
+        },
+        {
+          "to": "RASIC, Uros",
+          "votes": 156
+        },
+        {
+          "to": "JANE, Maggie",
+          "votes": 169
+        },
+        {
+          "to": "KHAN, Shania",
+          "votes": 94
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "KHAN, Shania",
+      "ballotPapers": 2101,
+      "flows": [
+        {
+          "to": "CROES, Nancy G",
+          "votes": 223
+        },
+        {
+          "to": "BAUCH, Joh",
+          "votes": 77
+        },
+        {
+          "to": "MOUSSI, Nathalie",
+          "votes": 155
+        },
+        {
+          "to": "RASIC, Uros",
+          "votes": 244
+        },
+        {
+          "to": "JANE, Maggie",
+          "votes": 1402
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "CROES, Nancy G",
+      "ballotPapers": 3210,
+      "flows": [
+        {
+          "to": "BAUCH, Joh",
+          "votes": 1646
+        },
+        {
+          "to": "MOUSSI, Nathalie",
+          "votes": 639
+        },
+        {
+          "to": "RASIC, Uros",
+          "votes": 353
+        },
+        {
+          "to": "JANE, Maggie",
+          "votes": 572
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "excluded": "JANE, Maggie",
+      "ballotPapers": 7678,
+      "flows": [
+        {
+          "to": "BAUCH, Joh",
+          "votes": 785
+        },
+        {
+          "to": "MOUSSI, Nathalie",
+          "votes": 1335
+        },
+        {
+          "to": "RASIC, Uros",
+          "votes": 5558
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "excluded": "BAUCH, Joh",
+      "ballotPapers": 16928,
+      "flows": [
+        {
+          "to": "MOUSSI, Nathalie",
+          "votes": 14846
+        },
+        {
+          "to": "RASIC, Uros",
+          "votes": 2082
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1320,
+        1563,
+        0,
+        529,
+        1225,
+        13819,
+        15224,
+        719,
+        653,
+        10899,
+        5094,
+        1839
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1411,
+        1636,
+        0,
+        0,
+        1310,
+        13865,
+        15295,
+        739,
+        680,
+        10953,
+        5132,
+        1863
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        1453,
+        1753,
+        0,
+        0,
+        1343,
+        13932,
+        15344,
+        762,
+        0,
+        11041,
+        5338,
+        1918
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        1496,
+        1831,
+        0,
+        0,
+        1362,
+        13989,
+        15509,
+        0,
+        0,
+        11328,
+        5416,
+        1953
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        1771,
+        2161,
+        0,
+        0,
+        0,
+        14170,
+        15745,
+        0,
+        0,
+        11495,
+        5535,
+        2007
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        2987,
+        0,
+        0,
+        0,
+        14420,
+        16021,
+        0,
+        0,
+        11651,
+        5704,
+        2101
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        3210,
+        0,
+        0,
+        0,
+        14497,
+        16176,
+        0,
+        0,
+        11895,
+        7106,
+        0
+      ]
+    },
+    {
+      "afterRound": 8,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        16143,
+        16815,
+        0,
+        0,
+        12248,
+        7678,
+        0
+      ]
+    },
+    {
+      "afterRound": 9,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        16928,
+        18150,
+        0,
+        0,
+        17806,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    32996,
+    0,
+    0,
+    19888,
+    0,
+    0
+  ],
+  "grandTotal": 52884,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "MOUSSI, Nathalie",
+      "votes": 32996
+    },
+    {
+      "candidate": "RASIC, Uros",
+      "votes": 19888
+    }
+  ]
+}

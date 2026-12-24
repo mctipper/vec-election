@@ -1,0 +1,231 @@
+{
+  "electorate": "Rowville",
+  "scrapedAt": "2026-12-19T21:00:00.972Z",
+  "candidates": [
+    {
+      "name": "MASSEY, David",
+      "party": "The Greens"
+    },
+    {
+      "name": "WILLIAMS, Max",
+      "party": "Liberal"
+    },
+    {
+      "name": "DOBRZYNSKI, Fiona",
+      "party": "Family First"
+    },
+    {
+      "name": "SHAHBAZ, Muhammad",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "WATT, Bradley",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "ROBSON, Scott",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "HIEMSTRA, Lars",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    5482,
+    21988,
+    1208,
+    6820,
+    8143,
+    360,
+    1066
+  ],
+  "totalFirstPreferences": 45067,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "ROBSON, Scott",
+      "ballotPapers": 360,
+      "flows": [
+        {
+          "to": "MASSEY, David",
+          "votes": 31
+        },
+        {
+          "to": "WILLIAMS, Max",
+          "votes": 89
+        },
+        {
+          "to": "DOBRZYNSKI, Fiona",
+          "votes": 110
+        },
+        {
+          "to": "SHAHBAZ, Muhammad",
+          "votes": 28
+        },
+        {
+          "to": "WATT, Bradley",
+          "votes": 67
+        },
+        {
+          "to": "HIEMSTRA, Lars",
+          "votes": 35
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "HIEMSTRA, Lars",
+      "ballotPapers": 1101,
+      "flows": [
+        {
+          "to": "MASSEY, David",
+          "votes": 800
+        },
+        {
+          "to": "WILLIAMS, Max",
+          "votes": 47
+        },
+        {
+          "to": "DOBRZYNSKI, Fiona",
+          "votes": 74
+        },
+        {
+          "to": "SHAHBAZ, Muhammad",
+          "votes": 122
+        },
+        {
+          "to": "WATT, Bradley",
+          "votes": 58
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "DOBRZYNSKI, Fiona",
+      "ballotPapers": 1392,
+      "flows": [
+        {
+          "to": "MASSEY, David",
+          "votes": 280
+        },
+        {
+          "to": "WILLIAMS, Max",
+          "votes": 382
+        },
+        {
+          "to": "SHAHBAZ, Muhammad",
+          "votes": 172
+        },
+        {
+          "to": "WATT, Bradley",
+          "votes": 558
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "MASSEY, David",
+      "ballotPapers": 6593,
+      "flows": [
+        {
+          "to": "WILLIAMS, Max",
+          "votes": 1617
+        },
+        {
+          "to": "SHAHBAZ, Muhammad",
+          "votes": 4575
+        },
+        {
+          "to": "WATT, Bradley",
+          "votes": 401
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "WATT, Bradley",
+      "ballotPapers": 9227,
+      "flows": [
+        {
+          "to": "WILLIAMS, Max",
+          "votes": 8464
+        },
+        {
+          "to": "SHAHBAZ, Muhammad",
+          "votes": 763
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        5513,
+        22077,
+        1318,
+        6848,
+        8210,
+        0,
+        1101
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        6313,
+        22124,
+        1392,
+        6970,
+        8268,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        6593,
+        22506,
+        0,
+        7142,
+        8826,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        24123,
+        0,
+        11717,
+        9227,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    32587,
+    0,
+    12480,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 45067,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "WILLIAMS, Max",
+      "votes": 32587
+    },
+    {
+      "candidate": "SHAHBAZ, Muhammad",
+      "votes": 12480
+    }
+  ]
+}

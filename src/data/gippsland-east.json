@@ -1,0 +1,231 @@
+{
+  "electorate": "Gippsland East",
+  "scrapedAt": "2026-12-19T20:59:26.566Z",
+  "candidates": [
+    {
+      "name": "ESPESETH, Amy",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "STEPHENS, Sonny",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "MUNRO, Ash",
+      "party": "The Greens"
+    },
+    {
+      "name": "RENDELL, Gemma",
+      "party": "The Nationals"
+    },
+    {
+      "name": "WATERS, Alison",
+      "party": "Family First"
+    },
+    {
+      "name": "GOODMAN, Steve",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "MUIR, Ricky",
+      "party": "Shooters, Fishers and Farmers Party Victoria"
+    }
+  ],
+  "firstPreferences": [
+    1349,
+    3532,
+    4199,
+    17360,
+    607,
+    16474,
+    1153
+  ],
+  "totalFirstPreferences": 44674,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "WATERS, Alison",
+      "ballotPapers": 607,
+      "flows": [
+        {
+          "to": "ESPESETH, Amy",
+          "votes": 32
+        },
+        {
+          "to": "STEPHENS, Sonny",
+          "votes": 54
+        },
+        {
+          "to": "MUNRO, Ash",
+          "votes": 68
+        },
+        {
+          "to": "RENDELL, Gemma",
+          "votes": 127
+        },
+        {
+          "to": "GOODMAN, Steve",
+          "votes": 200
+        },
+        {
+          "to": "MUIR, Ricky",
+          "votes": 126
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "MUIR, Ricky",
+      "ballotPapers": 1279,
+      "flows": [
+        {
+          "to": "ESPESETH, Amy",
+          "votes": 120
+        },
+        {
+          "to": "STEPHENS, Sonny",
+          "votes": 127
+        },
+        {
+          "to": "MUNRO, Ash",
+          "votes": 138
+        },
+        {
+          "to": "RENDELL, Gemma",
+          "votes": 329
+        },
+        {
+          "to": "GOODMAN, Steve",
+          "votes": 565
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "ESPESETH, Amy",
+      "ballotPapers": 1501,
+      "flows": [
+        {
+          "to": "STEPHENS, Sonny",
+          "votes": 375
+        },
+        {
+          "to": "MUNRO, Ash",
+          "votes": 886
+        },
+        {
+          "to": "RENDELL, Gemma",
+          "votes": 164
+        },
+        {
+          "to": "GOODMAN, Steve",
+          "votes": 76
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "STEPHENS, Sonny",
+      "ballotPapers": 4088,
+      "flows": [
+        {
+          "to": "MUNRO, Ash",
+          "votes": 3044
+        },
+        {
+          "to": "RENDELL, Gemma",
+          "votes": 769
+        },
+        {
+          "to": "GOODMAN, Steve",
+          "votes": 275
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "MUNRO, Ash",
+      "ballotPapers": 8335,
+      "flows": [
+        {
+          "to": "RENDELL, Gemma",
+          "votes": 7613
+        },
+        {
+          "to": "GOODMAN, Steve",
+          "votes": 722
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1381,
+        3586,
+        4267,
+        17487,
+        0,
+        16674,
+        1279
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1501,
+        3713,
+        4405,
+        17816,
+        0,
+        17239,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        4088,
+        5291,
+        17980,
+        0,
+        17315,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        0,
+        8335,
+        18749,
+        0,
+        17590,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    26362,
+    0,
+    18312,
+    0
+  ],
+  "grandTotal": 44674,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "RENDELL, Gemma",
+      "votes": 26362
+    },
+    {
+      "candidate": "GOODMAN, Steve",
+      "votes": 18312
+    }
+  ]
+}

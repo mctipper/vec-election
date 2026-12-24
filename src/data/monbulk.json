@@ -1,0 +1,231 @@
+{
+  "electorate": "Monbulk",
+  "scrapedAt": "2026-12-19T20:59:41.712Z",
+  "candidates": [
+    {
+      "name": "FITZMAURICE, Clare",
+      "party": "Liberal"
+    },
+    {
+      "name": "MANNERS, Craig",
+      "party": "Family First"
+    },
+    {
+      "name": "DE MARTINO, Daniela",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "DOWELL, Adrian",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "BLAIR, Merran",
+      "party": "The Greens"
+    },
+    {
+      "name": "WORMALD, Alyssa",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "BRIGGS, Noah",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    13169,
+    895,
+    8973,
+    9829,
+    8562,
+    1278,
+    2007
+  ],
+  "totalFirstPreferences": 44713,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "MANNERS, Craig",
+      "ballotPapers": 895,
+      "flows": [
+        {
+          "to": "FITZMAURICE, Clare",
+          "votes": 217
+        },
+        {
+          "to": "DE MARTINO, Daniela",
+          "votes": 67
+        },
+        {
+          "to": "DOWELL, Adrian",
+          "votes": 417
+        },
+        {
+          "to": "BLAIR, Merran",
+          "votes": 61
+        },
+        {
+          "to": "WORMALD, Alyssa",
+          "votes": 91
+        },
+        {
+          "to": "BRIGGS, Noah",
+          "votes": 42
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "WORMALD, Alyssa",
+      "ballotPapers": 1369,
+      "flows": [
+        {
+          "to": "FITZMAURICE, Clare",
+          "votes": 136
+        },
+        {
+          "to": "DE MARTINO, Daniela",
+          "votes": 124
+        },
+        {
+          "to": "DOWELL, Adrian",
+          "votes": 126
+        },
+        {
+          "to": "BLAIR, Merran",
+          "votes": 695
+        },
+        {
+          "to": "BRIGGS, Noah",
+          "votes": 288
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "BRIGGS, Noah",
+      "ballotPapers": 2337,
+      "flows": [
+        {
+          "to": "FITZMAURICE, Clare",
+          "votes": 116
+        },
+        {
+          "to": "DE MARTINO, Daniela",
+          "votes": 220
+        },
+        {
+          "to": "DOWELL, Adrian",
+          "votes": 85
+        },
+        {
+          "to": "BLAIR, Merran",
+          "votes": 1916
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "DE MARTINO, Daniela",
+      "ballotPapers": 9384,
+      "flows": [
+        {
+          "to": "FITZMAURICE, Clare",
+          "votes": 1175
+        },
+        {
+          "to": "DOWELL, Adrian",
+          "votes": 450
+        },
+        {
+          "to": "BLAIR, Merran",
+          "votes": 7759
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "DOWELL, Adrian",
+      "ballotPapers": 10907,
+      "flows": [
+        {
+          "to": "FITZMAURICE, Clare",
+          "votes": 9292
+        },
+        {
+          "to": "BLAIR, Merran",
+          "votes": 1615
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        13386,
+        0,
+        9040,
+        10246,
+        8623,
+        1369,
+        2049
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        13522,
+        0,
+        9164,
+        10372,
+        9318,
+        0,
+        2337
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        13638,
+        0,
+        9384,
+        10457,
+        11234,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        14813,
+        0,
+        0,
+        10907,
+        18993,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    24105,
+    0,
+    0,
+    0,
+    20608,
+    0,
+    0
+  ],
+  "grandTotal": 44713,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "FITZMAURICE, Clare",
+      "votes": 24105
+    },
+    {
+      "candidate": "BLAIR, Merran",
+      "votes": 20608
+    }
+  ]
+}

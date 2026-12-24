@@ -1,0 +1,231 @@
+{
+  "electorate": "Eltham",
+  "scrapedAt": "2026-12-19T20:59:20.420Z",
+  "candidates": [
+    {
+      "name": "RICHES, Maeve",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "BYRNES, Paul",
+      "party": "Liberal"
+    },
+    {
+      "name": "BROOKSBY, Louise",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "MARASEA, Steven",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "WARD, Vicki",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "WEATHERLEY, Jessie",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "BUSBRIDGE, Rachel",
+      "party": "The Greens"
+    }
+  ],
+  "firstPreferences": [
+    1828,
+    18060,
+    880,
+    289,
+    9725,
+    7472,
+    7883
+  ],
+  "totalFirstPreferences": 46137,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "MARASEA, Steven",
+      "ballotPapers": 289,
+      "flows": [
+        {
+          "to": "RICHES, Maeve",
+          "votes": 22
+        },
+        {
+          "to": "BYRNES, Paul",
+          "votes": 87
+        },
+        {
+          "to": "BROOKSBY, Louise",
+          "votes": 31
+        },
+        {
+          "to": "WARD, Vicki",
+          "votes": 24
+        },
+        {
+          "to": "WEATHERLEY, Jessie",
+          "votes": 105
+        },
+        {
+          "to": "BUSBRIDGE, Rachel",
+          "votes": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "BROOKSBY, Louise",
+      "ballotPapers": 911,
+      "flows": [
+        {
+          "to": "RICHES, Maeve",
+          "votes": 171
+        },
+        {
+          "to": "BYRNES, Paul",
+          "votes": 120
+        },
+        {
+          "to": "WARD, Vicki",
+          "votes": 112
+        },
+        {
+          "to": "WEATHERLEY, Jessie",
+          "votes": 78
+        },
+        {
+          "to": "BUSBRIDGE, Rachel",
+          "votes": 430
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "RICHES, Maeve",
+      "ballotPapers": 2021,
+      "flows": [
+        {
+          "to": "BYRNES, Paul",
+          "votes": 165
+        },
+        {
+          "to": "WARD, Vicki",
+          "votes": 187
+        },
+        {
+          "to": "WEATHERLEY, Jessie",
+          "votes": 48
+        },
+        {
+          "to": "BUSBRIDGE, Rachel",
+          "votes": 1621
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "WEATHERLEY, Jessie",
+      "ballotPapers": 7703,
+      "flows": [
+        {
+          "to": "BYRNES, Paul",
+          "votes": 6727
+        },
+        {
+          "to": "WARD, Vicki",
+          "votes": 342
+        },
+        {
+          "to": "BUSBRIDGE, Rachel",
+          "votes": 634
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "WARD, Vicki",
+      "ballotPapers": 10390,
+      "flows": [
+        {
+          "to": "BYRNES, Paul",
+          "votes": 1639
+        },
+        {
+          "to": "BUSBRIDGE, Rachel",
+          "votes": 8751
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1850,
+        18147,
+        911,
+        0,
+        9749,
+        7577,
+        7903
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        2021,
+        18267,
+        0,
+        0,
+        9861,
+        7655,
+        8333
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        18432,
+        0,
+        0,
+        10048,
+        7703,
+        9954
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        25159,
+        0,
+        0,
+        10390,
+        0,
+        10588
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    26798,
+    0,
+    0,
+    0,
+    0,
+    19339
+  ],
+  "grandTotal": 46137,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "BYRNES, Paul",
+      "votes": 26798
+    },
+    {
+      "candidate": "BUSBRIDGE, Rachel",
+      "votes": 19339
+    }
+  ]
+}

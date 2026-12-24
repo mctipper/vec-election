@@ -1,0 +1,231 @@
+{
+  "electorate": "Evelyn",
+  "scrapedAt": "2026-12-19T20:59:23.500Z",
+  "candidates": [
+    {
+      "name": "SHERLOCK, Analise",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "O'BRIEN, Michelle",
+      "party": "Family First"
+    },
+    {
+      "name": "HENLEY, Andrew",
+      "party": "The Greens"
+    },
+    {
+      "name": "VALLENCE, Bridget",
+      "party": "Liberal"
+    },
+    {
+      "name": "HEALD, Jan",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "KILLEY, Daniel",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "SCANLON, James",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    5983,
+    1301,
+    6085,
+    19993,
+    868,
+    12121,
+    1362
+  ],
+  "totalFirstPreferences": 47713,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "HEALD, Jan",
+      "ballotPapers": 868,
+      "flows": [
+        {
+          "to": "SHERLOCK, Analise",
+          "votes": 71
+        },
+        {
+          "to": "O'BRIEN, Michelle",
+          "votes": 138
+        },
+        {
+          "to": "HENLEY, Andrew",
+          "votes": 374
+        },
+        {
+          "to": "VALLENCE, Bridget",
+          "votes": 114
+        },
+        {
+          "to": "KILLEY, Daniel",
+          "votes": 64
+        },
+        {
+          "to": "SCANLON, James",
+          "votes": 107
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "O'BRIEN, Michelle",
+      "ballotPapers": 1439,
+      "flows": [
+        {
+          "to": "SHERLOCK, Analise",
+          "votes": 135
+        },
+        {
+          "to": "HENLEY, Andrew",
+          "votes": 217
+        },
+        {
+          "to": "VALLENCE, Bridget",
+          "votes": 371
+        },
+        {
+          "to": "KILLEY, Daniel",
+          "votes": 609
+        },
+        {
+          "to": "SCANLON, James",
+          "votes": 107
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "SCANLON, James",
+      "ballotPapers": 1576,
+      "flows": [
+        {
+          "to": "SHERLOCK, Analise",
+          "votes": 135
+        },
+        {
+          "to": "HENLEY, Andrew",
+          "votes": 1220
+        },
+        {
+          "to": "VALLENCE, Bridget",
+          "votes": 119
+        },
+        {
+          "to": "KILLEY, Daniel",
+          "votes": 102
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "SHERLOCK, Analise",
+      "ballotPapers": 6324,
+      "flows": [
+        {
+          "to": "HENLEY, Andrew",
+          "votes": 5009
+        },
+        {
+          "to": "VALLENCE, Bridget",
+          "votes": 958
+        },
+        {
+          "to": "KILLEY, Daniel",
+          "votes": 357
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "HENLEY, Andrew",
+      "ballotPapers": 12905,
+      "flows": [
+        {
+          "to": "VALLENCE, Bridget",
+          "votes": 11706
+        },
+        {
+          "to": "KILLEY, Daniel",
+          "votes": 1199
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        6054,
+        1439,
+        6459,
+        20107,
+        0,
+        12185,
+        1469
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        6189,
+        0,
+        6676,
+        20478,
+        0,
+        12794,
+        1576
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        6324,
+        0,
+        7896,
+        20597,
+        0,
+        12896,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        0,
+        12905,
+        21555,
+        0,
+        13253,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    33261,
+    0,
+    14452,
+    0
+  ],
+  "grandTotal": 47713,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "VALLENCE, Bridget",
+      "votes": 33261
+    },
+    {
+      "candidate": "KILLEY, Daniel",
+      "votes": 14452
+    }
+  ]
+}

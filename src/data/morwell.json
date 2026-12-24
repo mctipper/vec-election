@@ -1,0 +1,231 @@
+{
+  "electorate": "Morwell",
+  "scrapedAt": "2026-12-19T20:59:44.066Z",
+  "candidates": [
+    {
+      "name": "CLARKE, Brendan",
+      "party": "Family First"
+    },
+    {
+      "name": "LUND, Tracie",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "HINE, Rochelle",
+      "party": "The Greens"
+    },
+    {
+      "name": "McPHEE, Ross",
+      "party": "Labour DLP"
+    },
+    {
+      "name": "CAMERON, Martin",
+      "party": "The Nationals"
+    },
+    {
+      "name": "ACREMAN, Natalie",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "MURPHY, Casey",
+      "party": "One Nation Victoria"
+    }
+  ],
+  "firstPreferences": [
+    1684,
+    6734,
+    4392,
+    392,
+    13841,
+    1040,
+    19048
+  ],
+  "totalFirstPreferences": 47131,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "McPHEE, Ross",
+      "ballotPapers": 392,
+      "flows": [
+        {
+          "to": "CLARKE, Brendan",
+          "votes": 64
+        },
+        {
+          "to": "LUND, Tracie",
+          "votes": 125
+        },
+        {
+          "to": "HINE, Rochelle",
+          "votes": 61
+        },
+        {
+          "to": "CAMERON, Martin",
+          "votes": 82
+        },
+        {
+          "to": "ACREMAN, Natalie",
+          "votes": 25
+        },
+        {
+          "to": "MURPHY, Casey",
+          "votes": 35
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "ACREMAN, Natalie",
+      "ballotPapers": 1065,
+      "flows": [
+        {
+          "to": "CLARKE, Brendan",
+          "votes": 81
+        },
+        {
+          "to": "LUND, Tracie",
+          "votes": 135
+        },
+        {
+          "to": "HINE, Rochelle",
+          "votes": 687
+        },
+        {
+          "to": "CAMERON, Martin",
+          "votes": 98
+        },
+        {
+          "to": "MURPHY, Casey",
+          "votes": 64
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "CLARKE, Brendan",
+      "ballotPapers": 1829,
+      "flows": [
+        {
+          "to": "LUND, Tracie",
+          "votes": 524
+        },
+        {
+          "to": "HINE, Rochelle",
+          "votes": 395
+        },
+        {
+          "to": "CAMERON, Martin",
+          "votes": 385
+        },
+        {
+          "to": "MURPHY, Casey",
+          "votes": 525
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "HINE, Rochelle",
+      "ballotPapers": 5535,
+      "flows": [
+        {
+          "to": "LUND, Tracie",
+          "votes": 3979
+        },
+        {
+          "to": "CAMERON, Martin",
+          "votes": 1121
+        },
+        {
+          "to": "MURPHY, Casey",
+          "votes": 435
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "LUND, Tracie",
+      "ballotPapers": 11497,
+      "flows": [
+        {
+          "to": "CAMERON, Martin",
+          "votes": 10452
+        },
+        {
+          "to": "MURPHY, Casey",
+          "votes": 1045
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1748,
+        6859,
+        4453,
+        0,
+        13923,
+        1065,
+        19083
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1829,
+        6994,
+        5140,
+        0,
+        14021,
+        0,
+        19147
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        7518,
+        5535,
+        0,
+        14406,
+        0,
+        19672
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        11497,
+        0,
+        0,
+        15527,
+        0,
+        20107
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    25979,
+    0,
+    21152
+  ],
+  "grandTotal": 47131,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "CAMERON, Martin",
+      "votes": 25979
+    },
+    {
+      "candidate": "MURPHY, Casey",
+      "votes": 21152
+    }
+  ]
+}

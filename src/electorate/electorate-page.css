@@ -1,0 +1,45 @@
+/* What only the electorate page has: its controls, chart height and key. */
+.controls { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin-bottom: 12px; }
+.controls .picker { margin-bottom: 0; }
+
+.step-title { margin: 4px 0 0; font-size: 12px; font-weight: 400; color: var(--muted); }
+.step-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.step-status { margin: 0 4px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.step-controls button { font-family: inherit; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; }
+.step-controls button:hover:not(:disabled) { background: #eef1f5; border-color: #c6cdd6; }
+.step-controls button:disabled { opacity: 0.45; cursor: not-allowed; }
+.step-controls button.primary { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+.step-controls button.primary:hover:not(:disabled) { background: #175296; }
+/* Read by screen readers, but takes no room; out of the flow so it adds no gap either. */
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Set here rather than inline, so the minimum follows a resize across the phone breakpoint. */
+.electorate-sankey { --sankey-min: 620px; }
+
+.shade-row { margin: 8px 0 0; }
+.shade-key { display: inline-block; width: 22px; height: 10px; vertical-align: -1px; margin-right: 4px; }
+.key-point { margin: 4px 0 0; }
+
+/*
+ * With room for words, the overview offers one way in, and the rest appears once stepping.
+ * Previous stays, disabled, and Start and Next share a width, so Next lands exactly where Start was.
+ */
+@media (min-width: 610px) {
+  .step-status { min-width: var(--status-width, 0); }
+  #btn-start, #btn-forward { width: 76px; }
+  .phone-only, .step-controls.overview > :not(#btn-start, #btn-back), .step-controls:not(.overview) > #btn-start { display: none; }
+}
+
+/*
+ * Matches the width at which the sankey switches to its phone layout. A phone has room for arrows
+ * only, so they stay put and the chart does the explaining.
+ */
+@media (max-width: 609px) {
+  .controls { align-items: center; }
+  .wide-only { display: none; }
+  .step-title { text-align: center; }
+  .step-controls { gap: 6px; }
+  .step-status { min-width: 92px; margin: 0; text-align: center; }
+  #btn-back, #btn-forward { min-width: 44px; }
+  .electorate-sankey { --sankey-min: 540px; }
+}

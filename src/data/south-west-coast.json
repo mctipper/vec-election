@@ -1,0 +1,179 @@
+{
+  "electorate": "South West Coast",
+  "scrapedAt": "2026-12-19T21:00:04.245Z",
+  "candidates": [
+    {
+      "name": "BUCHAN, Tamhas",
+      "party": "Family First"
+    },
+    {
+      "name": "HUGHES, Richard",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "GOVANSTONE, Andrew",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "WATTS, Silver Rose",
+      "party": "The Greens"
+    },
+    {
+      "name": "BRITNELL, Roma",
+      "party": "Liberal"
+    },
+    {
+      "name": "SHEPPARD, Hera",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    1281,
+    13669,
+    5842,
+    5713,
+    21359,
+    1169
+  ],
+  "totalFirstPreferences": 49033,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "SHEPPARD, Hera",
+      "ballotPapers": 1169,
+      "flows": [
+        {
+          "to": "BUCHAN, Tamhas",
+          "votes": 75
+        },
+        {
+          "to": "HUGHES, Richard",
+          "votes": 38
+        },
+        {
+          "to": "GOVANSTONE, Andrew",
+          "votes": 125
+        },
+        {
+          "to": "WATTS, Silver Rose",
+          "votes": 842
+        },
+        {
+          "to": "BRITNELL, Roma",
+          "votes": 89
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "BUCHAN, Tamhas",
+      "ballotPapers": 1356,
+      "flows": [
+        {
+          "to": "HUGHES, Richard",
+          "votes": 671
+        },
+        {
+          "to": "GOVANSTONE, Andrew",
+          "votes": 165
+        },
+        {
+          "to": "WATTS, Silver Rose",
+          "votes": 235
+        },
+        {
+          "to": "BRITNELL, Roma",
+          "votes": 285
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "GOVANSTONE, Andrew",
+      "ballotPapers": 6132,
+      "flows": [
+        {
+          "to": "HUGHES, Richard",
+          "votes": 608
+        },
+        {
+          "to": "WATTS, Silver Rose",
+          "votes": 4598
+        },
+        {
+          "to": "BRITNELL, Roma",
+          "votes": 926
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "WATTS, Silver Rose",
+      "ballotPapers": 11388,
+      "flows": [
+        {
+          "to": "HUGHES, Richard",
+          "votes": 1509
+        },
+        {
+          "to": "BRITNELL, Roma",
+          "votes": 9879
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1356,
+        13707,
+        5967,
+        6555,
+        21448,
+        0
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        0,
+        14378,
+        6132,
+        6790,
+        21733,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        14986,
+        0,
+        11388,
+        22659,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    16495,
+    0,
+    0,
+    32538,
+    0
+  ],
+  "grandTotal": 49033,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "HUGHES, Richard",
+      "votes": 16495
+    },
+    {
+      "candidate": "BRITNELL, Roma",
+      "votes": 32538
+    }
+  ]
+}

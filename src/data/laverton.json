@@ -1,0 +1,353 @@
+{
+  "electorate": "Laverton",
+  "scrapedAt": "2026-12-19T20:59:35.173Z",
+  "candidates": [
+    {
+      "name": "NGUYEN, Lucy",
+      "party": "The Greens"
+    },
+    {
+      "name": "MENDELSOHN, Emma",
+      "party": "The West Party"
+    },
+    {
+      "name": "PAREDES, Rufo",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "GARCIA, Jo",
+      "party": "Family First"
+    },
+    {
+      "name": "CONNOLLY, Sarah",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "MANSOURI JAJAEE, Shohre",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "CHITTEDI, Suchithra",
+      "party": "The Republican"
+    },
+    {
+      "name": "NOUNE, Ghada",
+      "party": "Liberal"
+    },
+    {
+      "name": "RUDD, Van Thanh",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    8666,
+    747,
+    6728,
+    1063,
+    12491,
+    518,
+    300,
+    11869,
+    3033
+  ],
+  "totalFirstPreferences": 45415,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "CHITTEDI, Suchithra",
+      "ballotPapers": 300,
+      "flows": [
+        {
+          "to": "NGUYEN, Lucy",
+          "votes": 46
+        },
+        {
+          "to": "MENDELSOHN, Emma",
+          "votes": 33
+        },
+        {
+          "to": "PAREDES, Rufo",
+          "votes": 18
+        },
+        {
+          "to": "GARCIA, Jo",
+          "votes": 17
+        },
+        {
+          "to": "CONNOLLY, Sarah",
+          "votes": 78
+        },
+        {
+          "to": "MANSOURI JAJAEE, Shohre",
+          "votes": 19
+        },
+        {
+          "to": "NOUNE, Ghada",
+          "votes": 66
+        },
+        {
+          "to": "RUDD, Van Thanh",
+          "votes": 23
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "MANSOURI JAJAEE, Shohre",
+      "ballotPapers": 537,
+      "flows": [
+        {
+          "to": "NGUYEN, Lucy",
+          "votes": 156
+        },
+        {
+          "to": "MENDELSOHN, Emma",
+          "votes": 46
+        },
+        {
+          "to": "PAREDES, Rufo",
+          "votes": 30
+        },
+        {
+          "to": "GARCIA, Jo",
+          "votes": 100
+        },
+        {
+          "to": "CONNOLLY, Sarah",
+          "votes": 74
+        },
+        {
+          "to": "NOUNE, Ghada",
+          "votes": 46
+        },
+        {
+          "to": "RUDD, Van Thanh",
+          "votes": 85
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "MENDELSOHN, Emma",
+      "ballotPapers": 826,
+      "flows": [
+        {
+          "to": "NGUYEN, Lucy",
+          "votes": 225
+        },
+        {
+          "to": "PAREDES, Rufo",
+          "votes": 115
+        },
+        {
+          "to": "GARCIA, Jo",
+          "votes": 170
+        },
+        {
+          "to": "CONNOLLY, Sarah",
+          "votes": 119
+        },
+        {
+          "to": "NOUNE, Ghada",
+          "votes": 116
+        },
+        {
+          "to": "RUDD, Van Thanh",
+          "votes": 81
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "GARCIA, Jo",
+      "ballotPapers": 1350,
+      "flows": [
+        {
+          "to": "NGUYEN, Lucy",
+          "votes": 305
+        },
+        {
+          "to": "PAREDES, Rufo",
+          "votes": 408
+        },
+        {
+          "to": "CONNOLLY, Sarah",
+          "votes": 204
+        },
+        {
+          "to": "NOUNE, Ghada",
+          "votes": 264
+        },
+        {
+          "to": "RUDD, Van Thanh",
+          "votes": 169
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "RUDD, Van Thanh",
+      "ballotPapers": 3391,
+      "flows": [
+        {
+          "to": "NGUYEN, Lucy",
+          "votes": 2575
+        },
+        {
+          "to": "PAREDES, Rufo",
+          "votes": 114
+        },
+        {
+          "to": "CONNOLLY, Sarah",
+          "votes": 357
+        },
+        {
+          "to": "NOUNE, Ghada",
+          "votes": 345
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "PAREDES, Rufo",
+      "ballotPapers": 7413,
+      "flows": [
+        {
+          "to": "NGUYEN, Lucy",
+          "votes": 1567
+        },
+        {
+          "to": "CONNOLLY, Sarah",
+          "votes": 802
+        },
+        {
+          "to": "NOUNE, Ghada",
+          "votes": 5044
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "NGUYEN, Lucy",
+      "ballotPapers": 13540,
+      "flows": [
+        {
+          "to": "CONNOLLY, Sarah",
+          "votes": 10080
+        },
+        {
+          "to": "NOUNE, Ghada",
+          "votes": 3460
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        8712,
+        780,
+        6746,
+        1080,
+        12569,
+        537,
+        0,
+        11935,
+        3056
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        8868,
+        826,
+        6776,
+        1180,
+        12643,
+        0,
+        0,
+        11981,
+        3141
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        9093,
+        0,
+        6891,
+        1350,
+        12762,
+        0,
+        0,
+        12097,
+        3222
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        9398,
+        0,
+        7299,
+        0,
+        12966,
+        0,
+        0,
+        12361,
+        3391
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        11973,
+        0,
+        7413,
+        0,
+        13323,
+        0,
+        0,
+        12706,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        13540,
+        0,
+        0,
+        0,
+        14125,
+        0,
+        0,
+        17750,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    24205,
+    0,
+    0,
+    21210,
+    0
+  ],
+  "grandTotal": 45415,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "CONNOLLY, Sarah",
+      "votes": 24205
+    },
+    {
+      "candidate": "NOUNE, Ghada",
+      "votes": 21210
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "electorate": "Hawthorn",
+  "scrapedAt": "2026-12-19T20:59:30.551Z",
+  "candidates": [
+    {
+      "name": "CROSBY, Clive",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "ROCHA, Kylie",
+      "party": "The Greens"
+    },
+    {
+      "name": "IBUKI, Shima",
+      "party": "Independent"
+    },
+    {
+      "name": "PRIBILOVICS, Paul",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "NICOLL, Adam",
+      "party": "Family First"
+    },
+    {
+      "name": "McENEARNEY, Tess",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "PESUTTO, John",
+      "party": "Liberal"
+    }
+  ],
+  "firstPreferences": [
+    3520,
+    5186,
+    11177,
+    2598,
+    351,
+    1466,
+    22598
+  ],
+  "totalFirstPreferences": 46896,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "NICOLL, Adam",
+      "ballotPapers": 351,
+      "flows": [
+        {
+          "to": "CROSBY, Clive",
+          "votes": 16
+        },
+        {
+          "to": "ROCHA, Kylie",
+          "votes": 22
+        },
+        {
+          "to": "IBUKI, Shima",
+          "votes": 46
+        },
+        {
+          "to": "PRIBILOVICS, Paul",
+          "votes": 143
+        },
+        {
+          "to": "McENEARNEY, Tess",
+          "votes": 22
+        },
+        {
+          "to": "PESUTTO, John",
+          "votes": 102
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "McENEARNEY, Tess",
+      "ballotPapers": 1488,
+      "flows": [
+        {
+          "to": "CROSBY, Clive",
+          "votes": 73
+        },
+        {
+          "to": "ROCHA, Kylie",
+          "votes": 1055
+        },
+        {
+          "to": "IBUKI, Shima",
+          "votes": 301
+        },
+        {
+          "to": "PRIBILOVICS, Paul",
+          "votes": 19
+        },
+        {
+          "to": "PESUTTO, John",
+          "votes": 40
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "PRIBILOVICS, Paul",
+      "ballotPapers": 2760,
+      "flows": [
+        {
+          "to": "CROSBY, Clive",
+          "votes": 85
+        },
+        {
+          "to": "ROCHA, Kylie",
+          "votes": 122
+        },
+        {
+          "to": "IBUKI, Shima",
+          "votes": 297
+        },
+        {
+          "to": "PESUTTO, John",
+          "votes": 2256
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "CROSBY, Clive",
+      "ballotPapers": 3694,
+      "flows": [
+        {
+          "to": "ROCHA, Kylie",
+          "votes": 2230
+        },
+        {
+          "to": "IBUKI, Shima",
+          "votes": 925
+        },
+        {
+          "to": "PESUTTO, John",
+          "votes": 539
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "ROCHA, Kylie",
+      "ballotPapers": 8615,
+      "flows": [
+        {
+          "to": "IBUKI, Shima",
+          "votes": 7300
+        },
+        {
+          "to": "PESUTTO, John",
+          "votes": 1315
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        3536,
+        5208,
+        11223,
+        2741,
+        0,
+        1488,
+        22700
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        3609,
+        6263,
+        11524,
+        2760,
+        0,
+        0,
+        22740
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        3694,
+        6385,
+        11821,
+        0,
+        0,
+        0,
+        24996
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        8615,
+        12746,
+        0,
+        0,
+        0,
+        25535
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    20046,
+    0,
+    0,
+    0,
+    26850
+  ],
+  "grandTotal": 46896,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "IBUKI, Shima",
+      "votes": 20046
+    },
+    {
+      "candidate": "PESUTTO, John",
+      "votes": 26850
+    }
+  ]
+}

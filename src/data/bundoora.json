@@ -1,0 +1,289 @@
+{
+  "electorate": "Bundoora",
+  "scrapedAt": "2026-12-19T20:59:13.466Z",
+  "candidates": [
+    {
+      "name": "MURPHY-WEBSTER, Melissa",
+      "party": "Independent"
+    },
+    {
+      "name": "LAITALA, Nina",
+      "party": "The Greens"
+    },
+    {
+      "name": "PARR, Chris",
+      "party": "Liberal"
+    },
+    {
+      "name": "WHALLEY, Bruce",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "RANCIE, Rae",
+      "party": "Family First"
+    },
+    {
+      "name": "NICOLOSI, Chloe",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "BROOKS, Colin",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "SANYAL, Sagar",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    1157,
+    6789,
+    13801,
+    7706,
+    716,
+    718,
+    10060,
+    1733
+  ],
+  "totalFirstPreferences": 42680,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "RANCIE, Rae",
+      "ballotPapers": 716,
+      "flows": [
+        {
+          "to": "MURPHY-WEBSTER, Melissa",
+          "votes": 57
+        },
+        {
+          "to": "LAITALA, Nina",
+          "votes": 64
+        },
+        {
+          "to": "PARR, Chris",
+          "votes": 138
+        },
+        {
+          "to": "WHALLEY, Bruce",
+          "votes": 269
+        },
+        {
+          "to": "NICOLOSI, Chloe",
+          "votes": 103
+        },
+        {
+          "to": "BROOKS, Colin",
+          "votes": 58
+        },
+        {
+          "to": "SANYAL, Sagar",
+          "votes": 27
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "NICOLOSI, Chloe",
+      "ballotPapers": 821,
+      "flows": [
+        {
+          "to": "MURPHY-WEBSTER, Melissa",
+          "votes": 125
+        },
+        {
+          "to": "LAITALA, Nina",
+          "votes": 268
+        },
+        {
+          "to": "PARR, Chris",
+          "votes": 88
+        },
+        {
+          "to": "WHALLEY, Bruce",
+          "votes": 98
+        },
+        {
+          "to": "BROOKS, Colin",
+          "votes": 113
+        },
+        {
+          "to": "SANYAL, Sagar",
+          "votes": 129
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "MURPHY-WEBSTER, Melissa",
+      "ballotPapers": 1339,
+      "flows": [
+        {
+          "to": "LAITALA, Nina",
+          "votes": 460
+        },
+        {
+          "to": "PARR, Chris",
+          "votes": 387
+        },
+        {
+          "to": "WHALLEY, Bruce",
+          "votes": 153
+        },
+        {
+          "to": "BROOKS, Colin",
+          "votes": 154
+        },
+        {
+          "to": "SANYAL, Sagar",
+          "votes": 185
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "SANYAL, Sagar",
+      "ballotPapers": 2074,
+      "flows": [
+        {
+          "to": "LAITALA, Nina",
+          "votes": 1650
+        },
+        {
+          "to": "PARR, Chris",
+          "votes": 97
+        },
+        {
+          "to": "WHALLEY, Bruce",
+          "votes": 84
+        },
+        {
+          "to": "BROOKS, Colin",
+          "votes": 243
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "WHALLEY, Bruce",
+      "ballotPapers": 8310,
+      "flows": [
+        {
+          "to": "LAITALA, Nina",
+          "votes": 989
+        },
+        {
+          "to": "PARR, Chris",
+          "votes": 6769
+        },
+        {
+          "to": "BROOKS, Colin",
+          "votes": 552
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "LAITALA, Nina",
+      "ballotPapers": 10220,
+      "flows": [
+        {
+          "to": "PARR, Chris",
+          "votes": 2413
+        },
+        {
+          "to": "BROOKS, Colin",
+          "votes": 7807
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1214,
+        6853,
+        13939,
+        7975,
+        0,
+        821,
+        10118,
+        1760
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1339,
+        7121,
+        14027,
+        8073,
+        0,
+        0,
+        10231,
+        1889
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        7581,
+        14414,
+        8226,
+        0,
+        0,
+        10385,
+        2074
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        9231,
+        14511,
+        8310,
+        0,
+        0,
+        10628,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        10220,
+        21280,
+        0,
+        0,
+        0,
+        11180,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    23693,
+    0,
+    0,
+    0,
+    18987,
+    0
+  ],
+  "grandTotal": 42680,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "PARR, Chris",
+      "votes": 23693
+    },
+    {
+      "candidate": "BROOKS, Colin",
+      "votes": 18987
+    }
+  ]
+}

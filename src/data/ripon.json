@@ -1,0 +1,581 @@
+{
+  "electorate": "Ripon",
+  "scrapedAt": "2026-12-19T21:00:00.049Z",
+  "candidates": [
+    {
+      "name": "WOJTKOWSKI, Krzysztof",
+      "party": "Shooters, Fishers and Farmers Party Victoria"
+    },
+    {
+      "name": "QUINCE, Bernard",
+      "party": "Independent"
+    },
+    {
+      "name": "MCGRATH, Mark",
+      "party": "Family First"
+    },
+    {
+      "name": "SKRUZNY, Ronald",
+      "party": "Labour DLP"
+    },
+    {
+      "name": "BRENNAN-JONES, Taylah",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "BARRY, Jeff",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "ANDREI, Trevor Scott",
+      "party": "Independent"
+    },
+    {
+      "name": "HAYLETT, Martha",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "DRYLIE, Tim",
+      "party": "The Greens"
+    },
+    {
+      "name": "BUXTON, Donna",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "READ, Megan",
+      "party": "Liberal"
+    },
+    {
+      "name": "ARMSTRONG, Jo",
+      "party": "The Nationals"
+    }
+  ],
+  "firstPreferences": [
+    1172,
+    195,
+    775,
+    246,
+    795,
+    212,
+    152,
+    7968,
+    4488,
+    15031,
+    11016,
+    3768
+  ],
+  "totalFirstPreferences": 45818,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "ANDREI, Trevor Scott",
+      "ballotPapers": 152,
+      "flows": [
+        {
+          "to": "WOJTKOWSKI, Krzysztof",
+          "votes": 13
+        },
+        {
+          "to": "QUINCE, Bernard",
+          "votes": 63
+        },
+        {
+          "to": "MCGRATH, Mark",
+          "votes": 5
+        },
+        {
+          "to": "SKRUZNY, Ronald",
+          "votes": 4
+        },
+        {
+          "to": "BRENNAN-JONES, Taylah",
+          "votes": 7
+        },
+        {
+          "to": "BARRY, Jeff",
+          "votes": 11
+        },
+        {
+          "to": "HAYLETT, Martha",
+          "votes": 10
+        },
+        {
+          "to": "DRYLIE, Tim",
+          "votes": 8
+        },
+        {
+          "to": "BUXTON, Donna",
+          "votes": 21
+        },
+        {
+          "to": "READ, Megan",
+          "votes": 4
+        },
+        {
+          "to": "ARMSTRONG, Jo",
+          "votes": 6
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "BARRY, Jeff",
+      "ballotPapers": 223,
+      "flows": [
+        {
+          "to": "WOJTKOWSKI, Krzysztof",
+          "votes": 46
+        },
+        {
+          "to": "QUINCE, Bernard",
+          "votes": 14
+        },
+        {
+          "to": "MCGRATH, Mark",
+          "votes": 13
+        },
+        {
+          "to": "SKRUZNY, Ronald",
+          "votes": 14
+        },
+        {
+          "to": "BRENNAN-JONES, Taylah",
+          "votes": 21
+        },
+        {
+          "to": "HAYLETT, Martha",
+          "votes": 16
+        },
+        {
+          "to": "DRYLIE, Tim",
+          "votes": 24
+        },
+        {
+          "to": "BUXTON, Donna",
+          "votes": 38
+        },
+        {
+          "to": "READ, Megan",
+          "votes": 26
+        },
+        {
+          "to": "ARMSTRONG, Jo",
+          "votes": 11
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "SKRUZNY, Ronald",
+      "ballotPapers": 264,
+      "flows": [
+        {
+          "to": "WOJTKOWSKI, Krzysztof",
+          "votes": 32
+        },
+        {
+          "to": "QUINCE, Bernard",
+          "votes": 12
+        },
+        {
+          "to": "MCGRATH, Mark",
+          "votes": 49
+        },
+        {
+          "to": "BRENNAN-JONES, Taylah",
+          "votes": 20
+        },
+        {
+          "to": "HAYLETT, Martha",
+          "votes": 73
+        },
+        {
+          "to": "DRYLIE, Tim",
+          "votes": 31
+        },
+        {
+          "to": "BUXTON, Donna",
+          "votes": 21
+        },
+        {
+          "to": "READ, Megan",
+          "votes": 10
+        },
+        {
+          "to": "ARMSTRONG, Jo",
+          "votes": 16
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "QUINCE, Bernard",
+      "ballotPapers": 284,
+      "flows": [
+        {
+          "to": "WOJTKOWSKI, Krzysztof",
+          "votes": 79
+        },
+        {
+          "to": "MCGRATH, Mark",
+          "votes": 46
+        },
+        {
+          "to": "BRENNAN-JONES, Taylah",
+          "votes": 31
+        },
+        {
+          "to": "HAYLETT, Martha",
+          "votes": 33
+        },
+        {
+          "to": "DRYLIE, Tim",
+          "votes": 36
+        },
+        {
+          "to": "BUXTON, Donna",
+          "votes": 25
+        },
+        {
+          "to": "READ, Megan",
+          "votes": 11
+        },
+        {
+          "to": "ARMSTRONG, Jo",
+          "votes": 23
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "BRENNAN-JONES, Taylah",
+      "ballotPapers": 874,
+      "flows": [
+        {
+          "to": "WOJTKOWSKI, Krzysztof",
+          "votes": 52
+        },
+        {
+          "to": "MCGRATH, Mark",
+          "votes": 54
+        },
+        {
+          "to": "HAYLETT, Martha",
+          "votes": 110
+        },
+        {
+          "to": "DRYLIE, Tim",
+          "votes": 588
+        },
+        {
+          "to": "BUXTON, Donna",
+          "votes": 22
+        },
+        {
+          "to": "READ, Megan",
+          "votes": 24
+        },
+        {
+          "to": "ARMSTRONG, Jo",
+          "votes": 24
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "MCGRATH, Mark",
+      "ballotPapers": 942,
+      "flows": [
+        {
+          "to": "WOJTKOWSKI, Krzysztof",
+          "votes": 306
+        },
+        {
+          "to": "HAYLETT, Martha",
+          "votes": 117
+        },
+        {
+          "to": "DRYLIE, Tim",
+          "votes": 102
+        },
+        {
+          "to": "BUXTON, Donna",
+          "votes": 235
+        },
+        {
+          "to": "READ, Megan",
+          "votes": 81
+        },
+        {
+          "to": "ARMSTRONG, Jo",
+          "votes": 101
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "WOJTKOWSKI, Krzysztof",
+      "ballotPapers": 1700,
+      "flows": [
+        {
+          "to": "HAYLETT, Martha",
+          "votes": 530
+        },
+        {
+          "to": "DRYLIE, Tim",
+          "votes": 267
+        },
+        {
+          "to": "BUXTON, Donna",
+          "votes": 528
+        },
+        {
+          "to": "READ, Megan",
+          "votes": 155
+        },
+        {
+          "to": "ARMSTRONG, Jo",
+          "votes": 220
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "ARMSTRONG, Jo",
+      "ballotPapers": 4169,
+      "flows": [
+        {
+          "to": "HAYLETT, Martha",
+          "votes": 335
+        },
+        {
+          "to": "DRYLIE, Tim",
+          "votes": 305
+        },
+        {
+          "to": "BUXTON, Donna",
+          "votes": 557
+        },
+        {
+          "to": "READ, Megan",
+          "votes": 2972
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "excluded": "DRYLIE, Tim",
+      "ballotPapers": 5849,
+      "flows": [
+        {
+          "to": "HAYLETT, Martha",
+          "votes": 4348
+        },
+        {
+          "to": "BUXTON, Donna",
+          "votes": 559
+        },
+        {
+          "to": "READ, Megan",
+          "votes": 942
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "excluded": "HAYLETT, Martha",
+      "ballotPapers": 13540,
+      "flows": [
+        {
+          "to": "BUXTON, Donna",
+          "votes": 2387
+        },
+        {
+          "to": "READ, Megan",
+          "votes": 11153
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1185,
+        258,
+        780,
+        250,
+        802,
+        223,
+        0,
+        7978,
+        4496,
+        15052,
+        11020,
+        3774
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1231,
+        272,
+        793,
+        264,
+        823,
+        0,
+        0,
+        7994,
+        4520,
+        15090,
+        11046,
+        3785
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        1263,
+        284,
+        842,
+        0,
+        843,
+        0,
+        0,
+        8067,
+        4551,
+        15111,
+        11056,
+        3801
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        1342,
+        0,
+        888,
+        0,
+        874,
+        0,
+        0,
+        8100,
+        4587,
+        15136,
+        11067,
+        3824
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        1394,
+        0,
+        942,
+        0,
+        0,
+        0,
+        0,
+        8210,
+        5175,
+        15158,
+        11091,
+        3848
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        1700,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8327,
+        5277,
+        15393,
+        11172,
+        3949
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8857,
+        5544,
+        15921,
+        11327,
+        4169
+      ]
+    },
+    {
+      "afterRound": 8,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9192,
+        5849,
+        16478,
+        14299,
+        0
+      ]
+    },
+    {
+      "afterRound": 9,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13540,
+        0,
+        17037,
+        15241,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    19424,
+    26394,
+    0
+  ],
+  "grandTotal": 45818,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "BUXTON, Donna",
+      "votes": 19424
+    },
+    {
+      "candidate": "READ, Megan",
+      "votes": 26394
+    }
+  ]
+}

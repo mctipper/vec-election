@@ -1,0 +1,495 @@
+{
+  "electorate": "Niddrie",
+  "scrapedAt": "2026-12-19T20:59:49.400Z",
+  "candidates": [
+    {
+      "name": "SFAMENI, Sam",
+      "party": "Independent"
+    },
+    {
+      "name": "CARROLL, Ben",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "THEODOROU, George",
+      "party": "Family First"
+    },
+    {
+      "name": "BYRNE, Samantha",
+      "party": "Liberal"
+    },
+    {
+      "name": "METE, Domenic",
+      "party": "Labour DLP"
+    },
+    {
+      "name": "LAWS, Brendan",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "HASELGROVE, Salomae",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "TAVERNA, Jason",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "NGUYEN, Lana",
+      "party": "The Greens"
+    },
+    {
+      "name": "CHITTEDI, Karthik Reddy",
+      "party": "The Republican"
+    },
+    {
+      "name": "PATRIKEOS, Brett",
+      "party": "The West Party"
+    }
+  ],
+  "firstPreferences": [
+    434,
+    9926,
+    655,
+    17326,
+    184,
+    1510,
+    511,
+    9556,
+    4204,
+    57,
+    326
+  ],
+  "totalFirstPreferences": 44689,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "CHITTEDI, Karthik Reddy",
+      "ballotPapers": 57,
+      "flows": [
+        {
+          "to": "SFAMENI, Sam",
+          "votes": 3
+        },
+        {
+          "to": "THEODOROU, George",
+          "votes": 3
+        },
+        {
+          "to": "BYRNE, Samantha",
+          "votes": 5
+        },
+        {
+          "to": "METE, Domenic",
+          "votes": 3
+        },
+        {
+          "to": "LAWS, Brendan",
+          "votes": 5
+        },
+        {
+          "to": "HASELGROVE, Salomae",
+          "votes": 2
+        },
+        {
+          "to": "TAVERNA, Jason",
+          "votes": 9
+        },
+        {
+          "to": "NGUYEN, Lana",
+          "votes": 10
+        },
+        {
+          "to": "PATRIKEOS, Brett",
+          "votes": 17
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "METE, Domenic",
+      "ballotPapers": 187,
+      "flows": [
+        {
+          "to": "SFAMENI, Sam",
+          "votes": 8
+        },
+        {
+          "to": "CARROLL, Ben",
+          "votes": 29
+        },
+        {
+          "to": "THEODOROU, George",
+          "votes": 37
+        },
+        {
+          "to": "BYRNE, Samantha",
+          "votes": 39
+        },
+        {
+          "to": "LAWS, Brendan",
+          "votes": 10
+        },
+        {
+          "to": "HASELGROVE, Salomae",
+          "votes": 10
+        },
+        {
+          "to": "TAVERNA, Jason",
+          "votes": 26
+        },
+        {
+          "to": "NGUYEN, Lana",
+          "votes": 11
+        },
+        {
+          "to": "PATRIKEOS, Brett",
+          "votes": 17
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "PATRIKEOS, Brett",
+      "ballotPapers": 360,
+      "flows": [
+        {
+          "to": "SFAMENI, Sam",
+          "votes": 63
+        },
+        {
+          "to": "CARROLL, Ben",
+          "votes": 29
+        },
+        {
+          "to": "THEODOROU, George",
+          "votes": 33
+        },
+        {
+          "to": "BYRNE, Samantha",
+          "votes": 61
+        },
+        {
+          "to": "LAWS, Brendan",
+          "votes": 26
+        },
+        {
+          "to": "HASELGROVE, Salomae",
+          "votes": 35
+        },
+        {
+          "to": "TAVERNA, Jason",
+          "votes": 31
+        },
+        {
+          "to": "NGUYEN, Lana",
+          "votes": 82
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "SFAMENI, Sam",
+      "ballotPapers": 508,
+      "flows": [
+        {
+          "to": "CARROLL, Ben",
+          "votes": 191
+        },
+        {
+          "to": "THEODOROU, George",
+          "votes": 51
+        },
+        {
+          "to": "BYRNE, Samantha",
+          "votes": 100
+        },
+        {
+          "to": "LAWS, Brendan",
+          "votes": 22
+        },
+        {
+          "to": "HASELGROVE, Salomae",
+          "votes": 31
+        },
+        {
+          "to": "TAVERNA, Jason",
+          "votes": 61
+        },
+        {
+          "to": "NGUYEN, Lana",
+          "votes": 52
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "HASELGROVE, Salomae",
+      "ballotPapers": 589,
+      "flows": [
+        {
+          "to": "CARROLL, Ben",
+          "votes": 54
+        },
+        {
+          "to": "THEODOROU, George",
+          "votes": 80
+        },
+        {
+          "to": "BYRNE, Samantha",
+          "votes": 54
+        },
+        {
+          "to": "LAWS, Brendan",
+          "votes": 109
+        },
+        {
+          "to": "TAVERNA, Jason",
+          "votes": 77
+        },
+        {
+          "to": "NGUYEN, Lana",
+          "votes": 215
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "THEODOROU, George",
+      "ballotPapers": 859,
+      "flows": [
+        {
+          "to": "CARROLL, Ben",
+          "votes": 123
+        },
+        {
+          "to": "BYRNE, Samantha",
+          "votes": 181
+        },
+        {
+          "to": "LAWS, Brendan",
+          "votes": 99
+        },
+        {
+          "to": "TAVERNA, Jason",
+          "votes": 309
+        },
+        {
+          "to": "NGUYEN, Lana",
+          "votes": 147
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "LAWS, Brendan",
+      "ballotPapers": 1781,
+      "flows": [
+        {
+          "to": "CARROLL, Ben",
+          "votes": 205
+        },
+        {
+          "to": "BYRNE, Samantha",
+          "votes": 129
+        },
+        {
+          "to": "TAVERNA, Jason",
+          "votes": 87
+        },
+        {
+          "to": "NGUYEN, Lana",
+          "votes": 1360
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "NGUYEN, Lana",
+      "ballotPapers": 6081,
+      "flows": [
+        {
+          "to": "CARROLL, Ben",
+          "votes": 4652
+        },
+        {
+          "to": "BYRNE, Samantha",
+          "votes": 979
+        },
+        {
+          "to": "TAVERNA, Jason",
+          "votes": 450
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "excluded": "TAVERNA, Jason",
+      "ballotPapers": 10606,
+      "flows": [
+        {
+          "to": "CARROLL, Ben",
+          "votes": 1007
+        },
+        {
+          "to": "BYRNE, Samantha",
+          "votes": 9599
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        437,
+        9926,
+        658,
+        17331,
+        187,
+        1515,
+        513,
+        9565,
+        4214,
+        0,
+        343
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        445,
+        9955,
+        695,
+        17370,
+        0,
+        1525,
+        523,
+        9591,
+        4225,
+        0,
+        360
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        508,
+        9984,
+        728,
+        17431,
+        0,
+        1551,
+        558,
+        9622,
+        4307,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        10175,
+        779,
+        17531,
+        0,
+        1573,
+        589,
+        9683,
+        4359,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        10229,
+        859,
+        17585,
+        0,
+        1682,
+        0,
+        9760,
+        4574,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        10352,
+        0,
+        17766,
+        0,
+        1781,
+        0,
+        10069,
+        4721,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        10557,
+        0,
+        17895,
+        0,
+        0,
+        0,
+        10156,
+        6081,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 8,
+      "totals": [
+        0,
+        15209,
+        0,
+        18874,
+        0,
+        0,
+        0,
+        10606,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    16216,
+    0,
+    28473,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 44689,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "CARROLL, Ben",
+      "votes": 16216
+    },
+    {
+      "candidate": "BYRNE, Samantha",
+      "votes": 28473
+    }
+  ]
+}

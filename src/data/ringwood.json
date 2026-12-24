@@ -1,0 +1,353 @@
+{
+  "electorate": "Ringwood",
+  "scrapedAt": "2026-12-19T20:59:59.129Z",
+  "candidates": [
+    {
+      "name": "HALSE, Rachel",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "McGOWAN, Nick",
+      "party": "Liberal"
+    },
+    {
+      "name": "NORTON, Christopher William",
+      "party": "Labour DLP"
+    },
+    {
+      "name": "HUANG, Elaine",
+      "party": "Family First"
+    },
+    {
+      "name": "CUTTS, Prue",
+      "party": "Independent"
+    },
+    {
+      "name": "MILLS, Amy",
+      "party": "The Greens"
+    },
+    {
+      "name": "O'CONNOR, John",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "WALKER, Lyndon",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "GARDNER, Jack",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    8838,
+    20016,
+    259,
+    980,
+    3038,
+    8062,
+    5430,
+    639,
+    1723
+  ],
+  "totalFirstPreferences": 48985,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "NORTON, Christopher William",
+      "ballotPapers": 259,
+      "flows": [
+        {
+          "to": "HALSE, Rachel",
+          "votes": 64
+        },
+        {
+          "to": "McGOWAN, Nick",
+          "votes": 63
+        },
+        {
+          "to": "HUANG, Elaine",
+          "votes": 38
+        },
+        {
+          "to": "CUTTS, Prue",
+          "votes": 14
+        },
+        {
+          "to": "MILLS, Amy",
+          "votes": 34
+        },
+        {
+          "to": "O'CONNOR, John",
+          "votes": 30
+        },
+        {
+          "to": "WALKER, Lyndon",
+          "votes": 7
+        },
+        {
+          "to": "GARDNER, Jack",
+          "votes": 9
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "WALKER, Lyndon",
+      "ballotPapers": 646,
+      "flows": [
+        {
+          "to": "HALSE, Rachel",
+          "votes": 64
+        },
+        {
+          "to": "McGOWAN, Nick",
+          "votes": 56
+        },
+        {
+          "to": "HUANG, Elaine",
+          "votes": 67
+        },
+        {
+          "to": "CUTTS, Prue",
+          "votes": 53
+        },
+        {
+          "to": "MILLS, Amy",
+          "votes": 253
+        },
+        {
+          "to": "O'CONNOR, John",
+          "votes": 41
+        },
+        {
+          "to": "GARDNER, Jack",
+          "votes": 112
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "HUANG, Elaine",
+      "ballotPapers": 1085,
+      "flows": [
+        {
+          "to": "HALSE, Rachel",
+          "votes": 90
+        },
+        {
+          "to": "McGOWAN, Nick",
+          "votes": 275
+        },
+        {
+          "to": "CUTTS, Prue",
+          "votes": 178
+        },
+        {
+          "to": "MILLS, Amy",
+          "votes": 117
+        },
+        {
+          "to": "O'CONNOR, John",
+          "votes": 383
+        },
+        {
+          "to": "GARDNER, Jack",
+          "votes": 42
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "GARDNER, Jack",
+      "ballotPapers": 1886,
+      "flows": [
+        {
+          "to": "HALSE, Rachel",
+          "votes": 127
+        },
+        {
+          "to": "McGOWAN, Nick",
+          "votes": 52
+        },
+        {
+          "to": "CUTTS, Prue",
+          "votes": 190
+        },
+        {
+          "to": "MILLS, Amy",
+          "votes": 1464
+        },
+        {
+          "to": "O'CONNOR, John",
+          "votes": 53
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "CUTTS, Prue",
+      "ballotPapers": 3473,
+      "flows": [
+        {
+          "to": "HALSE, Rachel",
+          "votes": 741
+        },
+        {
+          "to": "McGOWAN, Nick",
+          "votes": 859
+        },
+        {
+          "to": "MILLS, Amy",
+          "votes": 1692
+        },
+        {
+          "to": "O'CONNOR, John",
+          "votes": 181
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "O'CONNOR, John",
+      "ballotPapers": 6118,
+      "flows": [
+        {
+          "to": "HALSE, Rachel",
+          "votes": 287
+        },
+        {
+          "to": "McGOWAN, Nick",
+          "votes": 5042
+        },
+        {
+          "to": "MILLS, Amy",
+          "votes": 789
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "HALSE, Rachel",
+      "ballotPapers": 10211,
+      "flows": [
+        {
+          "to": "McGOWAN, Nick",
+          "votes": 2534
+        },
+        {
+          "to": "MILLS, Amy",
+          "votes": 7677
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        8902,
+        20079,
+        0,
+        1018,
+        3052,
+        8096,
+        5460,
+        646,
+        1732
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        8966,
+        20135,
+        0,
+        1085,
+        3105,
+        8349,
+        5501,
+        0,
+        1844
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        9056,
+        20410,
+        0,
+        0,
+        3283,
+        8466,
+        5884,
+        0,
+        1886
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        9183,
+        20462,
+        0,
+        0,
+        3473,
+        9930,
+        5937,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        9924,
+        21321,
+        0,
+        0,
+        0,
+        11622,
+        6118,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        10211,
+        26363,
+        0,
+        0,
+        0,
+        12411,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    28897,
+    0,
+    0,
+    0,
+    20088,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 48985,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "McGOWAN, Nick",
+      "votes": 28897
+    },
+    {
+      "candidate": "MILLS, Amy",
+      "votes": 20088
+    }
+  ]
+}

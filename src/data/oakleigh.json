@@ -1,0 +1,179 @@
+{
+  "electorate": "Oakleigh",
+  "scrapedAt": "2026-12-19T20:59:51.139Z",
+  "candidates": [
+    {
+      "name": "HSIEH, Hsiang-Han",
+      "party": "The Greens"
+    },
+    {
+      "name": "DIMOPOULOS, Steve",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "JUNG, Martin",
+      "party": "Liberal"
+    },
+    {
+      "name": "CARTER, Brooke",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "GRINTER, Matthew",
+      "party": "Family First"
+    },
+    {
+      "name": "BUGTER, Rowdy",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    9948,
+    12204,
+    17113,
+    6219,
+    848,
+    1989
+  ],
+  "totalFirstPreferences": 48321,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "GRINTER, Matthew",
+      "ballotPapers": 848,
+      "flows": [
+        {
+          "to": "HSIEH, Hsiang-Han",
+          "votes": 112
+        },
+        {
+          "to": "DIMOPOULOS, Steve",
+          "votes": 77
+        },
+        {
+          "to": "JUNG, Martin",
+          "votes": 213
+        },
+        {
+          "to": "CARTER, Brooke",
+          "votes": 314
+        },
+        {
+          "to": "BUGTER, Rowdy",
+          "votes": 132
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "BUGTER, Rowdy",
+      "ballotPapers": 2121,
+      "flows": [
+        {
+          "to": "HSIEH, Hsiang-Han",
+          "votes": 1733
+        },
+        {
+          "to": "DIMOPOULOS, Steve",
+          "votes": 206
+        },
+        {
+          "to": "JUNG, Martin",
+          "votes": 91
+        },
+        {
+          "to": "CARTER, Brooke",
+          "votes": 91
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "CARTER, Brooke",
+      "ballotPapers": 6624,
+      "flows": [
+        {
+          "to": "HSIEH, Hsiang-Han",
+          "votes": 684
+        },
+        {
+          "to": "DIMOPOULOS, Steve",
+          "votes": 437
+        },
+        {
+          "to": "JUNG, Martin",
+          "votes": 5503
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "HSIEH, Hsiang-Han",
+      "ballotPapers": 12477,
+      "flows": [
+        {
+          "to": "DIMOPOULOS, Steve",
+          "votes": 10151
+        },
+        {
+          "to": "JUNG, Martin",
+          "votes": 2326
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        10060,
+        12281,
+        17326,
+        6533,
+        0,
+        2121
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        11793,
+        12487,
+        17417,
+        6624,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        12477,
+        12924,
+        22920,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    23075,
+    25246,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 48321,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "DIMOPOULOS, Steve",
+      "votes": 23075
+    },
+    {
+      "candidate": "JUNG, Martin",
+      "votes": 25246
+    }
+  ]
+}

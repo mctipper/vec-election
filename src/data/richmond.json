@@ -1,0 +1,353 @@
+{
+  "electorate": "Richmond",
+  "scrapedAt": "2026-12-19T20:59:58.310Z",
+  "candidates": [
+    {
+      "name": "RINDFLEISH, Harrison",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "APONSO, Charles",
+      "party": "Liberal"
+    },
+    {
+      "name": "DITE, Chris",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "MCKENZIE, Sarah",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "MAYNARD, Christine",
+      "party": "Independent"
+    },
+    {
+      "name": "GRAY, Bernadette",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "PEAD-PHILIPSON, Jack",
+      "party": "Australian Democrats"
+    },
+    {
+      "name": "de VIETRI, Gabrielle",
+      "party": "The Greens"
+    },
+    {
+      "name": "MEYER, David",
+      "party": "Independent"
+    }
+  ],
+  "firstPreferences": [
+    2532,
+    9564,
+    4318,
+    7668,
+    215,
+    191,
+    629,
+    15982,
+    779
+  ],
+  "totalFirstPreferences": 41878,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "GRAY, Bernadette",
+      "ballotPapers": 191,
+      "flows": [
+        {
+          "to": "RINDFLEISH, Harrison",
+          "votes": 49
+        },
+        {
+          "to": "APONSO, Charles",
+          "votes": 52
+        },
+        {
+          "to": "DITE, Chris",
+          "votes": 10
+        },
+        {
+          "to": "MCKENZIE, Sarah",
+          "votes": 13
+        },
+        {
+          "to": "MAYNARD, Christine",
+          "votes": 11
+        },
+        {
+          "to": "PEAD-PHILIPSON, Jack",
+          "votes": 27
+        },
+        {
+          "to": "de VIETRI, Gabrielle",
+          "votes": 12
+        },
+        {
+          "to": "MEYER, David",
+          "votes": 17
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "MAYNARD, Christine",
+      "ballotPapers": 226,
+      "flows": [
+        {
+          "to": "RINDFLEISH, Harrison",
+          "votes": 16
+        },
+        {
+          "to": "APONSO, Charles",
+          "votes": 34
+        },
+        {
+          "to": "DITE, Chris",
+          "votes": 14
+        },
+        {
+          "to": "MCKENZIE, Sarah",
+          "votes": 35
+        },
+        {
+          "to": "PEAD-PHILIPSON, Jack",
+          "votes": 18
+        },
+        {
+          "to": "de VIETRI, Gabrielle",
+          "votes": 13
+        },
+        {
+          "to": "MEYER, David",
+          "votes": 96
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "PEAD-PHILIPSON, Jack",
+      "ballotPapers": 674,
+      "flows": [
+        {
+          "to": "RINDFLEISH, Harrison",
+          "votes": 17
+        },
+        {
+          "to": "APONSO, Charles",
+          "votes": 86
+        },
+        {
+          "to": "DITE, Chris",
+          "votes": 126
+        },
+        {
+          "to": "MCKENZIE, Sarah",
+          "votes": 128
+        },
+        {
+          "to": "de VIETRI, Gabrielle",
+          "votes": 228
+        },
+        {
+          "to": "MEYER, David",
+          "votes": 89
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "MEYER, David",
+      "ballotPapers": 981,
+      "flows": [
+        {
+          "to": "RINDFLEISH, Harrison",
+          "votes": 107
+        },
+        {
+          "to": "APONSO, Charles",
+          "votes": 273
+        },
+        {
+          "to": "DITE, Chris",
+          "votes": 116
+        },
+        {
+          "to": "MCKENZIE, Sarah",
+          "votes": 183
+        },
+        {
+          "to": "de VIETRI, Gabrielle",
+          "votes": 302
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "RINDFLEISH, Harrison",
+      "ballotPapers": 2721,
+      "flows": [
+        {
+          "to": "APONSO, Charles",
+          "votes": 2203
+        },
+        {
+          "to": "DITE, Chris",
+          "votes": 216
+        },
+        {
+          "to": "MCKENZIE, Sarah",
+          "votes": 122
+        },
+        {
+          "to": "de VIETRI, Gabrielle",
+          "votes": 180
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "DITE, Chris",
+      "ballotPapers": 4800,
+      "flows": [
+        {
+          "to": "APONSO, Charles",
+          "votes": 273
+        },
+        {
+          "to": "MCKENZIE, Sarah",
+          "votes": 532
+        },
+        {
+          "to": "de VIETRI, Gabrielle",
+          "votes": 3995
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "MCKENZIE, Sarah",
+      "ballotPapers": 8681,
+      "flows": [
+        {
+          "to": "APONSO, Charles",
+          "votes": 1522
+        },
+        {
+          "to": "de VIETRI, Gabrielle",
+          "votes": 7159
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        2581,
+        9616,
+        4328,
+        7681,
+        226,
+        0,
+        656,
+        15994,
+        796
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        2597,
+        9650,
+        4342,
+        7716,
+        0,
+        0,
+        674,
+        16007,
+        892
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        2614,
+        9736,
+        4468,
+        7844,
+        0,
+        0,
+        0,
+        16235,
+        981
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        2721,
+        10009,
+        4584,
+        8027,
+        0,
+        0,
+        0,
+        16537,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        12212,
+        4800,
+        8149,
+        0,
+        0,
+        0,
+        16717,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        12485,
+        0,
+        8681,
+        0,
+        0,
+        0,
+        20712,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    14007,
+    0,
+    0,
+    0,
+    0,
+    0,
+    27871,
+    0
+  ],
+  "grandTotal": 41878,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "APONSO, Charles",
+      "votes": 14007
+    },
+    {
+      "candidate": "de VIETRI, Gabrielle",
+      "votes": 27871
+    }
+  ]
+}

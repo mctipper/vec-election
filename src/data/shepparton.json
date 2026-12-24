@@ -1,0 +1,353 @@
+{
+  "electorate": "Shepparton",
+  "scrapedAt": "2026-12-19T21:00:02.606Z",
+  "candidates": [
+    {
+      "name": "SALI, Shane",
+      "party": "The Nationals"
+    },
+    {
+      "name": "WHITE, Alison",
+      "party": "Family First"
+    },
+    {
+      "name": "VERNEY, Grace",
+      "party": "The Greens"
+    },
+    {
+      "name": "HOCKING, Karen",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "COSTA, Lou",
+      "party": "Independent"
+    },
+    {
+      "name": "FIN, Cayla",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "BRYANT, Phillip",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "MURPHY-GINGER, Faith",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "VARKEY, Johnson",
+      "party": "Independent"
+    }
+  ],
+  "firstPreferences": [
+    19011,
+    710,
+    1902,
+    522,
+    4724,
+    2571,
+    13463,
+    395,
+    255
+  ],
+  "totalFirstPreferences": 43553,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "VARKEY, Johnson",
+      "ballotPapers": 255,
+      "flows": [
+        {
+          "to": "SALI, Shane",
+          "votes": 65
+        },
+        {
+          "to": "WHITE, Alison",
+          "votes": 15
+        },
+        {
+          "to": "VERNEY, Grace",
+          "votes": 10
+        },
+        {
+          "to": "HOCKING, Karen",
+          "votes": 6
+        },
+        {
+          "to": "COSTA, Lou",
+          "votes": 61
+        },
+        {
+          "to": "FIN, Cayla",
+          "votes": 20
+        },
+        {
+          "to": "BRYANT, Phillip",
+          "votes": 31
+        },
+        {
+          "to": "MURPHY-GINGER, Faith",
+          "votes": 47
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "MURPHY-GINGER, Faith",
+      "ballotPapers": 442,
+      "flows": [
+        {
+          "to": "SALI, Shane",
+          "votes": 57
+        },
+        {
+          "to": "WHITE, Alison",
+          "votes": 64
+        },
+        {
+          "to": "VERNEY, Grace",
+          "votes": 93
+        },
+        {
+          "to": "HOCKING, Karen",
+          "votes": 30
+        },
+        {
+          "to": "COSTA, Lou",
+          "votes": 65
+        },
+        {
+          "to": "FIN, Cayla",
+          "votes": 36
+        },
+        {
+          "to": "BRYANT, Phillip",
+          "votes": 97
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "HOCKING, Karen",
+      "ballotPapers": 558,
+      "flows": [
+        {
+          "to": "SALI, Shane",
+          "votes": 58
+        },
+        {
+          "to": "WHITE, Alison",
+          "votes": 32
+        },
+        {
+          "to": "VERNEY, Grace",
+          "votes": 276
+        },
+        {
+          "to": "COSTA, Lou",
+          "votes": 143
+        },
+        {
+          "to": "FIN, Cayla",
+          "votes": 34
+        },
+        {
+          "to": "BRYANT, Phillip",
+          "votes": 15
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "WHITE, Alison",
+      "ballotPapers": 821,
+      "flows": [
+        {
+          "to": "SALI, Shane",
+          "votes": 270
+        },
+        {
+          "to": "VERNEY, Grace",
+          "votes": 127
+        },
+        {
+          "to": "COSTA, Lou",
+          "votes": 115
+        },
+        {
+          "to": "FIN, Cayla",
+          "votes": 68
+        },
+        {
+          "to": "BRYANT, Phillip",
+          "votes": 241
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "VERNEY, Grace",
+      "ballotPapers": 2408,
+      "flows": [
+        {
+          "to": "SALI, Shane",
+          "votes": 609
+        },
+        {
+          "to": "COSTA, Lou",
+          "votes": 877
+        },
+        {
+          "to": "FIN, Cayla",
+          "votes": 802
+        },
+        {
+          "to": "BRYANT, Phillip",
+          "votes": 120
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "FIN, Cayla",
+      "ballotPapers": 3531,
+      "flows": [
+        {
+          "to": "SALI, Shane",
+          "votes": 1309
+        },
+        {
+          "to": "COSTA, Lou",
+          "votes": 1895
+        },
+        {
+          "to": "BRYANT, Phillip",
+          "votes": 327
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "COSTA, Lou",
+      "ballotPapers": 7880,
+      "flows": [
+        {
+          "to": "SALI, Shane",
+          "votes": 6659
+        },
+        {
+          "to": "BRYANT, Phillip",
+          "votes": 1221
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        19076,
+        725,
+        1912,
+        528,
+        4785,
+        2591,
+        13494,
+        442,
+        0
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        19133,
+        789,
+        2005,
+        558,
+        4850,
+        2627,
+        13591,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        19191,
+        821,
+        2281,
+        0,
+        4993,
+        2661,
+        13606,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        19461,
+        0,
+        2408,
+        0,
+        5108,
+        2729,
+        13847,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        20070,
+        0,
+        0,
+        0,
+        5985,
+        3531,
+        13967,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        21379,
+        0,
+        0,
+        0,
+        7880,
+        0,
+        14294,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    28038,
+    0,
+    0,
+    0,
+    0,
+    0,
+    15515,
+    0,
+    0
+  ],
+  "grandTotal": 43553,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "SALI, Shane",
+      "votes": 28038
+    },
+    {
+      "candidate": "BRYANT, Phillip",
+      "votes": 15515
+    }
+  ]
+}

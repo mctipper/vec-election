@@ -1,0 +1,289 @@
+{
+  "electorate": "Narre Warren North",
+  "scrapedAt": "2026-12-19T20:59:47.044Z",
+  "candidates": [
+    {
+      "name": "NATHANIELSZ, Shemane",
+      "party": "Liberal"
+    },
+    {
+      "name": "CRUTCHFIELD, Sebastian",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "UTOYO, Joshua",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "EMMANUEL, Cristina",
+      "party": "Family First"
+    },
+    {
+      "name": "LEAHY, Martin",
+      "party": "Legalise Cannabis Victoria"
+    },
+    {
+      "name": "WILSON, Belinda",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "PERRY, Hayley",
+      "party": "The Greens"
+    },
+    {
+      "name": "McCRACKEN, Lachlan",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    13301,
+    10750,
+    373,
+    1153,
+    1153,
+    11362,
+    6084,
+    989
+  ],
+  "totalFirstPreferences": 45165,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "UTOYO, Joshua",
+      "ballotPapers": 373,
+      "flows": [
+        {
+          "to": "NATHANIELSZ, Shemane",
+          "votes": 87
+        },
+        {
+          "to": "CRUTCHFIELD, Sebastian",
+          "votes": 126
+        },
+        {
+          "to": "EMMANUEL, Cristina",
+          "votes": 67
+        },
+        {
+          "to": "LEAHY, Martin",
+          "votes": 30
+        },
+        {
+          "to": "WILSON, Belinda",
+          "votes": 16
+        },
+        {
+          "to": "PERRY, Hayley",
+          "votes": 27
+        },
+        {
+          "to": "McCRACKEN, Lachlan",
+          "votes": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "McCRACKEN, Lachlan",
+      "ballotPapers": 1009,
+      "flows": [
+        {
+          "to": "NATHANIELSZ, Shemane",
+          "votes": 36
+        },
+        {
+          "to": "CRUTCHFIELD, Sebastian",
+          "votes": 28
+        },
+        {
+          "to": "EMMANUEL, Cristina",
+          "votes": 58
+        },
+        {
+          "to": "LEAHY, Martin",
+          "votes": 112
+        },
+        {
+          "to": "WILSON, Belinda",
+          "votes": 61
+        },
+        {
+          "to": "PERRY, Hayley",
+          "votes": 714
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "EMMANUEL, Cristina",
+      "ballotPapers": 1278,
+      "flows": [
+        {
+          "to": "NATHANIELSZ, Shemane",
+          "votes": 290
+        },
+        {
+          "to": "CRUTCHFIELD, Sebastian",
+          "votes": 471
+        },
+        {
+          "to": "LEAHY, Martin",
+          "votes": 202
+        },
+        {
+          "to": "WILSON, Belinda",
+          "votes": 158
+        },
+        {
+          "to": "PERRY, Hayley",
+          "votes": 157
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "LEAHY, Martin",
+      "ballotPapers": 1497,
+      "flows": [
+        {
+          "to": "NATHANIELSZ, Shemane",
+          "votes": 204
+        },
+        {
+          "to": "CRUTCHFIELD, Sebastian",
+          "votes": 339
+        },
+        {
+          "to": "WILSON, Belinda",
+          "votes": 281
+        },
+        {
+          "to": "PERRY, Hayley",
+          "votes": 673
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "PERRY, Hayley",
+      "ballotPapers": 7655,
+      "flows": [
+        {
+          "to": "NATHANIELSZ, Shemane",
+          "votes": 1359
+        },
+        {
+          "to": "CRUTCHFIELD, Sebastian",
+          "votes": 570
+        },
+        {
+          "to": "WILSON, Belinda",
+          "votes": 5726
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "CRUTCHFIELD, Sebastian",
+      "ballotPapers": 12284,
+      "flows": [
+        {
+          "to": "NATHANIELSZ, Shemane",
+          "votes": 10897
+        },
+        {
+          "to": "WILSON, Belinda",
+          "votes": 1387
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        13388,
+        10876,
+        0,
+        1220,
+        1183,
+        11378,
+        6111,
+        1009
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        13424,
+        10904,
+        0,
+        1278,
+        1295,
+        11439,
+        6825,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        13714,
+        11375,
+        0,
+        0,
+        1497,
+        11597,
+        6982,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        13918,
+        11714,
+        0,
+        0,
+        0,
+        11878,
+        7655,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        15277,
+        12284,
+        0,
+        0,
+        0,
+        17604,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    26174,
+    0,
+    0,
+    0,
+    0,
+    18991,
+    0,
+    0
+  ],
+  "grandTotal": 45165,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "NATHANIELSZ, Shemane",
+      "votes": 26174
+    },
+    {
+      "candidate": "WILSON, Belinda",
+      "votes": 18991
+    }
+  ]
+}

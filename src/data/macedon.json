@@ -1,0 +1,353 @@
+{
+  "electorate": "Macedon",
+  "scrapedAt": "2026-12-19T20:59:36.799Z",
+  "candidates": [
+    {
+      "name": "BONANNO, Dom",
+      "party": "Independent"
+    },
+    {
+      "name": "DEATH, Annette",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "WILSON, Catherine",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "MCRAE MCLEOD, Marley",
+      "party": "The Greens"
+    },
+    {
+      "name": "SETON, Michael",
+      "party": "Independent"
+    },
+    {
+      "name": "MAYNE, Bernadette",
+      "party": "Family First"
+    },
+    {
+      "name": "KORINFSKY, Natalie",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "KENDALL, Kate",
+      "party": "Liberal"
+    },
+    {
+      "name": "PAROLIN, Damien",
+      "party": "One Nation Victoria"
+    }
+  ],
+  "firstPreferences": [
+    1106,
+    7253,
+    1425,
+    6774,
+    1245,
+    515,
+    2246,
+    15166,
+    10112
+  ],
+  "totalFirstPreferences": 45842,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "MAYNE, Bernadette",
+      "ballotPapers": 515,
+      "flows": [
+        {
+          "to": "BONANNO, Dom",
+          "votes": 30
+        },
+        {
+          "to": "DEATH, Annette",
+          "votes": 26
+        },
+        {
+          "to": "WILSON, Catherine",
+          "votes": 15
+        },
+        {
+          "to": "MCRAE MCLEOD, Marley",
+          "votes": 41
+        },
+        {
+          "to": "SETON, Michael",
+          "votes": 39
+        },
+        {
+          "to": "KORINFSKY, Natalie",
+          "votes": 79
+        },
+        {
+          "to": "KENDALL, Kate",
+          "votes": 84
+        },
+        {
+          "to": "PAROLIN, Damien",
+          "votes": 201
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "BONANNO, Dom",
+      "ballotPapers": 1136,
+      "flows": [
+        {
+          "to": "DEATH, Annette",
+          "votes": 213
+        },
+        {
+          "to": "WILSON, Catherine",
+          "votes": 37
+        },
+        {
+          "to": "MCRAE MCLEOD, Marley",
+          "votes": 92
+        },
+        {
+          "to": "SETON, Michael",
+          "votes": 458
+        },
+        {
+          "to": "KORINFSKY, Natalie",
+          "votes": 32
+        },
+        {
+          "to": "KENDALL, Kate",
+          "votes": 183
+        },
+        {
+          "to": "PAROLIN, Damien",
+          "votes": 121
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "WILSON, Catherine",
+      "ballotPapers": 1477,
+      "flows": [
+        {
+          "to": "DEATH, Annette",
+          "votes": 149
+        },
+        {
+          "to": "MCRAE MCLEOD, Marley",
+          "votes": 888
+        },
+        {
+          "to": "SETON, Michael",
+          "votes": 86
+        },
+        {
+          "to": "KORINFSKY, Natalie",
+          "votes": 311
+        },
+        {
+          "to": "KENDALL, Kate",
+          "votes": 31
+        },
+        {
+          "to": "PAROLIN, Damien",
+          "votes": 12
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "SETON, Michael",
+      "ballotPapers": 1828,
+      "flows": [
+        {
+          "to": "DEATH, Annette",
+          "votes": 265
+        },
+        {
+          "to": "MCRAE MCLEOD, Marley",
+          "votes": 429
+        },
+        {
+          "to": "KORINFSKY, Natalie",
+          "votes": 366
+        },
+        {
+          "to": "KENDALL, Kate",
+          "votes": 419
+        },
+        {
+          "to": "PAROLIN, Damien",
+          "votes": 349
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "KORINFSKY, Natalie",
+      "ballotPapers": 3034,
+      "flows": [
+        {
+          "to": "DEATH, Annette",
+          "votes": 400
+        },
+        {
+          "to": "MCRAE MCLEOD, Marley",
+          "votes": 2074
+        },
+        {
+          "to": "KENDALL, Kate",
+          "votes": 336
+        },
+        {
+          "to": "PAROLIN, Damien",
+          "votes": 224
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "DEATH, Annette",
+      "ballotPapers": 8306,
+      "flows": [
+        {
+          "to": "MCRAE MCLEOD, Marley",
+          "votes": 7164
+        },
+        {
+          "to": "KENDALL, Kate",
+          "votes": 822
+        },
+        {
+          "to": "PAROLIN, Damien",
+          "votes": 320
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "PAROLIN, Damien",
+      "ballotPapers": 11339,
+      "flows": [
+        {
+          "to": "MCRAE MCLEOD, Marley",
+          "votes": 1495
+        },
+        {
+          "to": "KENDALL, Kate",
+          "votes": 9844
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1136,
+        7279,
+        1440,
+        6815,
+        1284,
+        0,
+        2325,
+        15250,
+        10313
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        0,
+        7492,
+        1477,
+        6907,
+        1742,
+        0,
+        2357,
+        15433,
+        10434
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        7641,
+        0,
+        7795,
+        1828,
+        0,
+        2668,
+        15464,
+        10446
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        7906,
+        0,
+        8224,
+        0,
+        0,
+        3034,
+        15883,
+        10795
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        8306,
+        0,
+        10298,
+        0,
+        0,
+        0,
+        16219,
+        11019
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        0,
+        0,
+        17462,
+        0,
+        0,
+        0,
+        17041,
+        11339
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    18957,
+    0,
+    0,
+    0,
+    26885,
+    0
+  ],
+  "grandTotal": 45842,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "MCRAE MCLEOD, Marley",
+      "votes": 18957
+    },
+    {
+      "candidate": "KENDALL, Kate",
+      "votes": 26885
+    }
+  ]
+}

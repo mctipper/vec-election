@@ -1,0 +1,289 @@
+{
+  "electorate": "Ivanhoe",
+  "scrapedAt": "2026-12-19T20:59:31.273Z",
+  "candidates": [
+    {
+      "name": "KENNEDY, Michelle",
+      "party": "Independent"
+    },
+    {
+      "name": "MILNE, Ben",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "CARBINES, Anthony",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "LOPEZ RIOS, Oscar",
+      "party": "Liberal"
+    },
+    {
+      "name": "HUTCHINSON, Wayne",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "CASONATO, Ren",
+      "party": "Family First"
+    },
+    {
+      "name": "CRAWLEY, Nina",
+      "party": "The Greens"
+    },
+    {
+      "name": "BERGMAN, Dora",
+      "party": "Independent"
+    }
+  ],
+  "firstPreferences": [
+    2418,
+    2601,
+    9206,
+    15622,
+    4574,
+    483,
+    8495,
+    237
+  ],
+  "totalFirstPreferences": 43636,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "BERGMAN, Dora",
+      "ballotPapers": 237,
+      "flows": [
+        {
+          "to": "KENNEDY, Michelle",
+          "votes": 128
+        },
+        {
+          "to": "MILNE, Ben",
+          "votes": 11
+        },
+        {
+          "to": "CARBINES, Anthony",
+          "votes": 20
+        },
+        {
+          "to": "LOPEZ RIOS, Oscar",
+          "votes": 19
+        },
+        {
+          "to": "HUTCHINSON, Wayne",
+          "votes": 9
+        },
+        {
+          "to": "CASONATO, Ren",
+          "votes": 13
+        },
+        {
+          "to": "CRAWLEY, Nina",
+          "votes": 37
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "CASONATO, Ren",
+      "ballotPapers": 496,
+      "flows": [
+        {
+          "to": "KENNEDY, Michelle",
+          "votes": 58
+        },
+        {
+          "to": "MILNE, Ben",
+          "votes": 33
+        },
+        {
+          "to": "CARBINES, Anthony",
+          "votes": 44
+        },
+        {
+          "to": "LOPEZ RIOS, Oscar",
+          "votes": 96
+        },
+        {
+          "to": "HUTCHINSON, Wayne",
+          "votes": 194
+        },
+        {
+          "to": "CRAWLEY, Nina",
+          "votes": 71
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "KENNEDY, Michelle",
+      "ballotPapers": 2604,
+      "flows": [
+        {
+          "to": "MILNE, Ben",
+          "votes": 588
+        },
+        {
+          "to": "CARBINES, Anthony",
+          "votes": 483
+        },
+        {
+          "to": "LOPEZ RIOS, Oscar",
+          "votes": 357
+        },
+        {
+          "to": "HUTCHINSON, Wayne",
+          "votes": 86
+        },
+        {
+          "to": "CRAWLEY, Nina",
+          "votes": 1090
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "MILNE, Ben",
+      "ballotPapers": 3233,
+      "flows": [
+        {
+          "to": "CARBINES, Anthony",
+          "votes": 465
+        },
+        {
+          "to": "LOPEZ RIOS, Oscar",
+          "votes": 133
+        },
+        {
+          "to": "HUTCHINSON, Wayne",
+          "votes": 50
+        },
+        {
+          "to": "CRAWLEY, Nina",
+          "votes": 2585
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "HUTCHINSON, Wayne",
+      "ballotPapers": 4913,
+      "flows": [
+        {
+          "to": "CARBINES, Anthony",
+          "votes": 286
+        },
+        {
+          "to": "LOPEZ RIOS, Oscar",
+          "votes": 4096
+        },
+        {
+          "to": "CRAWLEY, Nina",
+          "votes": 531
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "CARBINES, Anthony",
+      "ballotPapers": 10504,
+      "flows": [
+        {
+          "to": "LOPEZ RIOS, Oscar",
+          "votes": 2022
+        },
+        {
+          "to": "CRAWLEY, Nina",
+          "votes": 8482
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        2546,
+        2612,
+        9226,
+        15641,
+        4583,
+        496,
+        8532,
+        0
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        2604,
+        2645,
+        9270,
+        15737,
+        4777,
+        0,
+        8603,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        3233,
+        9753,
+        16094,
+        4863,
+        0,
+        9693,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        0,
+        10218,
+        16227,
+        4913,
+        0,
+        12278,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        0,
+        10504,
+        20323,
+        0,
+        0,
+        12809,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    22345,
+    0,
+    0,
+    21291,
+    0
+  ],
+  "grandTotal": 43636,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "LOPEZ RIOS, Oscar",
+      "votes": 22345
+    },
+    {
+      "candidate": "CRAWLEY, Nina",
+      "votes": 21291
+    }
+  ]
+}

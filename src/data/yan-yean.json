@@ -1,0 +1,289 @@
+{
+  "electorate": "Yan Yean",
+  "scrapedAt": "2026-12-19T21:00:12.847Z",
+  "candidates": [
+    {
+      "name": "KATHAGE, Lauren",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "JOHNSON, Jeremy",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "BELL, Andrew",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "HALL, James",
+      "party": "Family First"
+    },
+    {
+      "name": "OKATAN, Sinan",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "DOW, Amanda",
+      "party": "Liberal"
+    },
+    {
+      "name": "MOHAMMED, Gufran",
+      "party": "The Greens"
+    },
+    {
+      "name": "CHEERS, Troy",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    }
+  ],
+  "firstPreferences": [
+    9431,
+    14539,
+    1118,
+    1075,
+    1002,
+    17595,
+    4961,
+    248
+  ],
+  "totalFirstPreferences": 49969,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "CHEERS, Troy",
+      "ballotPapers": 248,
+      "flows": [
+        {
+          "to": "KATHAGE, Lauren",
+          "votes": 20
+        },
+        {
+          "to": "JOHNSON, Jeremy",
+          "votes": 47
+        },
+        {
+          "to": "BELL, Andrew",
+          "votes": 17
+        },
+        {
+          "to": "HALL, James",
+          "votes": 23
+        },
+        {
+          "to": "OKATAN, Sinan",
+          "votes": 24
+        },
+        {
+          "to": "DOW, Amanda",
+          "votes": 59
+        },
+        {
+          "to": "MOHAMMED, Gufran",
+          "votes": 58
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "OKATAN, Sinan",
+      "ballotPapers": 1026,
+      "flows": [
+        {
+          "to": "KATHAGE, Lauren",
+          "votes": 122
+        },
+        {
+          "to": "JOHNSON, Jeremy",
+          "votes": 101
+        },
+        {
+          "to": "BELL, Andrew",
+          "votes": 111
+        },
+        {
+          "to": "HALL, James",
+          "votes": 195
+        },
+        {
+          "to": "DOW, Amanda",
+          "votes": 94
+        },
+        {
+          "to": "MOHAMMED, Gufran",
+          "votes": 403
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "BELL, Andrew",
+      "ballotPapers": 1246,
+      "flows": [
+        {
+          "to": "KATHAGE, Lauren",
+          "votes": 153
+        },
+        {
+          "to": "JOHNSON, Jeremy",
+          "votes": 64
+        },
+        {
+          "to": "HALL, James",
+          "votes": 105
+        },
+        {
+          "to": "DOW, Amanda",
+          "votes": 73
+        },
+        {
+          "to": "MOHAMMED, Gufran",
+          "votes": 851
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "HALL, James",
+      "ballotPapers": 1398,
+      "flows": [
+        {
+          "to": "KATHAGE, Lauren",
+          "votes": 204
+        },
+        {
+          "to": "JOHNSON, Jeremy",
+          "votes": 561
+        },
+        {
+          "to": "DOW, Amanda",
+          "votes": 299
+        },
+        {
+          "to": "MOHAMMED, Gufran",
+          "votes": 334
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "MOHAMMED, Gufran",
+      "ballotPapers": 6607,
+      "flows": [
+        {
+          "to": "KATHAGE, Lauren",
+          "votes": 4738
+        },
+        {
+          "to": "JOHNSON, Jeremy",
+          "votes": 487
+        },
+        {
+          "to": "DOW, Amanda",
+          "votes": 1382
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "KATHAGE, Lauren",
+      "ballotPapers": 14668,
+      "flows": [
+        {
+          "to": "JOHNSON, Jeremy",
+          "votes": 2374
+        },
+        {
+          "to": "DOW, Amanda",
+          "votes": 12294
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        9451,
+        14586,
+        1135,
+        1098,
+        1026,
+        17654,
+        5019,
+        0
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        9573,
+        14687,
+        1246,
+        1293,
+        0,
+        17748,
+        5422,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        9726,
+        14751,
+        0,
+        1398,
+        0,
+        17821,
+        6273,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        9930,
+        15312,
+        0,
+        0,
+        0,
+        18120,
+        6607,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        14668,
+        15799,
+        0,
+        0,
+        0,
+        19502,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    18173,
+    0,
+    0,
+    0,
+    31796,
+    0,
+    0
+  ],
+  "grandTotal": 49969,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "JOHNSON, Jeremy",
+      "votes": 18173
+    },
+    {
+      "candidate": "DOW, Amanda",
+      "votes": 31796
+    }
+  ]
+}

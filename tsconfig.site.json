@@ -1,0 +1,12 @@
+// Code that runs in the browser: DOM types, and no Node types.
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": ["vite/client"],
+    "tsBuildInfoFile": "node_modules/.cache/tsc/site.tsbuildinfo"
+  },
+  "include": ["src/**/*.ts", "src/reference/*.json", "package.json"]
+}

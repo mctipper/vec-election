@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Electorate Preference Flow — 2026 Victorian Election</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <!-- Linked here, not imported by the script, so the first paint waits for the styles in development too. -->
+  <link rel="stylesheet" href="/src/frame/page.css" />
+  <link rel="stylesheet" href="/src/picker/search-picker.css" />
+  <link rel="stylesheet" href="/src/electorate/electorate-page.css" />
+  <script type="module" src="/src/pages/electorate.ts"></script>
+</head>
+<body>
+  <!-- frame:header -->
+
+  <main>
+    <section class="panel">
+      <div class="panel-header">
+        <h2 class="panel-title">How did preferences flow in a single electorate?</h2>
+      </div>
+      <div class="controls">
+        <div class="search-picker">
+          <input id="electorate-select" class="picker" type="text" role="combobox" aria-label="Electorate" aria-autocomplete="list"
+            aria-controls="electorate-list" aria-expanded="false" autocomplete="off" autocorrect="off" spellcheck="false" />
+          <ul id="electorate-list" role="listbox" aria-label="Electorates" hidden></ul>
+        </div>
+        <h3 class="step-title">Step through the eliminations and the flow of preferences</h3>
+        <div class="step-controls overview" id="step-controls">
+          <button id="btn-back" type="button" aria-label="Previous round">‹<span class="wide-only"> Previous</span></button>
+          <button id="btn-start" type="button" class="primary wide-only">Start ›</button>
+          <button id="btn-forward" type="button" class="primary" aria-label="Next round"><span class="wide-only">Next </span>›</button>
+          <span class="step-status" id="step-line"><span id="step-status"></span><span id="step-out" class="wide-only"></span></span>
+          <button id="btn-reset" type="button"><span class="wide-only">Show all rounds</span><span class="phone-only">Reset</span></button>
+        </div>
+        <!-- Apart from the status line, so phones announce who went out without showing it. -->
+        <p class="visually-hidden" id="step-announcement" aria-live="polite"></p>
+      </div>
+      <!-- The chart's description is set as its label, which only a role makes screen readers announce. -->
+      <div id="sankey-chart" class="sankey-box electorate-sankey" role="img"></div>
+      <div class="options shade-row">
+        <span><span class="shade-key" id="key-primary" aria-hidden="true"></span>Primary</span>
+        <span><span class="shade-key" id="key-preferences" aria-hidden="true"></span>Preferences</span>
+      </div>
+      <p class="panel-subtitle key-point" id="electorate-note"></p>
+    </section>
+  </main>
+
+  <!-- frame:footer -->
+</body>
+</html>

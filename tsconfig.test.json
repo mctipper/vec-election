@@ -1,0 +1,14 @@
+// The unit tests. Kept apart so that nothing under tests/ is part of the site's program.
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    // Tests run in Node. DOM types are only for the source files whose types the pure modules import.
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": ["node", "vite/client"],
+    "tsBuildInfoFile": "node_modules/.cache/tsc/test.tsbuildinfo"
+  },
+  // A composite project must list every file it reaches, so the sources are here as well.
+  "include": ["tests/**/*.ts", "src/**/*.ts", "scripts/**/*.ts", "src/reference/*.json", "package.json"]
+}

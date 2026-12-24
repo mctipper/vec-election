@@ -1,0 +1,289 @@
+{
+  "electorate": "Carrum",
+  "scrapedAt": "2026-12-19T20:59:14.383Z",
+  "candidates": [
+    {
+      "name": "MATHEWS, Joshua",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "ABABNEH, Reema",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "MOORE, Carolyn",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "MACKENZIE, Harley",
+      "party": "Legalise Cannabis Victoria"
+    },
+    {
+      "name": "SMITH, Trevor",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "KILKENNY, Sonya",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "PEGRUM, Zoe",
+      "party": "The Greens"
+    },
+    {
+      "name": "SHELLEY, Jeff",
+      "party": "Liberal"
+    }
+  ],
+  "firstPreferences": [
+    11704,
+    1166,
+    901,
+    1399,
+    480,
+    10046,
+    5781,
+    15812
+  ],
+  "totalFirstPreferences": 47289,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "SMITH, Trevor",
+      "ballotPapers": 480,
+      "flows": [
+        {
+          "to": "MATHEWS, Joshua",
+          "votes": 165
+        },
+        {
+          "to": "ABABNEH, Reema",
+          "votes": 22
+        },
+        {
+          "to": "MOORE, Carolyn",
+          "votes": 38
+        },
+        {
+          "to": "MACKENZIE, Harley",
+          "votes": 55
+        },
+        {
+          "to": "KILKENNY, Sonya",
+          "votes": 59
+        },
+        {
+          "to": "PEGRUM, Zoe",
+          "votes": 39
+        },
+        {
+          "to": "SHELLEY, Jeff",
+          "votes": 102
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "MOORE, Carolyn",
+      "ballotPapers": 939,
+      "flows": [
+        {
+          "to": "MATHEWS, Joshua",
+          "votes": 82
+        },
+        {
+          "to": "ABABNEH, Reema",
+          "votes": 108
+        },
+        {
+          "to": "MACKENZIE, Harley",
+          "votes": 260
+        },
+        {
+          "to": "KILKENNY, Sonya",
+          "votes": 104
+        },
+        {
+          "to": "PEGRUM, Zoe",
+          "votes": 295
+        },
+        {
+          "to": "SHELLEY, Jeff",
+          "votes": 90
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "ABABNEH, Reema",
+      "ballotPapers": 1296,
+      "flows": [
+        {
+          "to": "MATHEWS, Joshua",
+          "votes": 72
+        },
+        {
+          "to": "MACKENZIE, Harley",
+          "votes": 226
+        },
+        {
+          "to": "KILKENNY, Sonya",
+          "votes": 124
+        },
+        {
+          "to": "PEGRUM, Zoe",
+          "votes": 829
+        },
+        {
+          "to": "SHELLEY, Jeff",
+          "votes": 45
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "MACKENZIE, Harley",
+      "ballotPapers": 1940,
+      "flows": [
+        {
+          "to": "MATHEWS, Joshua",
+          "votes": 447
+        },
+        {
+          "to": "KILKENNY, Sonya",
+          "votes": 391
+        },
+        {
+          "to": "PEGRUM, Zoe",
+          "votes": 851
+        },
+        {
+          "to": "SHELLEY, Jeff",
+          "votes": 251
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "PEGRUM, Zoe",
+      "ballotPapers": 7795,
+      "flows": [
+        {
+          "to": "MATHEWS, Joshua",
+          "votes": 623
+        },
+        {
+          "to": "KILKENNY, Sonya",
+          "votes": 5837
+        },
+        {
+          "to": "SHELLEY, Jeff",
+          "votes": 1335
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "MATHEWS, Joshua",
+      "ballotPapers": 13093,
+      "flows": [
+        {
+          "to": "KILKENNY, Sonya",
+          "votes": 2084
+        },
+        {
+          "to": "SHELLEY, Jeff",
+          "votes": 11009
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        11869,
+        1188,
+        939,
+        1454,
+        0,
+        10105,
+        5820,
+        15914
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        11951,
+        1296,
+        0,
+        1714,
+        0,
+        10209,
+        6115,
+        16004
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        12023,
+        0,
+        0,
+        1940,
+        0,
+        10333,
+        6944,
+        16049
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        12470,
+        0,
+        0,
+        0,
+        0,
+        10724,
+        7795,
+        16300
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        13093,
+        0,
+        0,
+        0,
+        0,
+        16561,
+        0,
+        17635
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    18645,
+    0,
+    28644
+  ],
+  "grandTotal": 47289,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "KILKENNY, Sonya",
+      "votes": 18645
+    },
+    {
+      "candidate": "SHELLEY, Jeff",
+      "votes": 28644
+    }
+  ]
+}

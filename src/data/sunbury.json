@@ -1,0 +1,499 @@
+{
+  "electorate": "Sunbury",
+  "scrapedAt": "2026-12-19T21:00:05.785Z",
+  "candidates": [
+    {
+      "name": "BREMNER, Adam",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "DABROWSKI, Elita",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "VINE, Geoff",
+      "party": "The West Party"
+    },
+    {
+      "name": "COTTOM, Simmone",
+      "party": "Liberal"
+    },
+    {
+      "name": "BULL, Josh",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "MOHR, Rohanna",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "BETHI, Bhasker Reddy",
+      "party": "The Republican"
+    },
+    {
+      "name": "STAFFORD, John",
+      "party": "Labour DLP"
+    },
+    {
+      "name": "MEDCRAFT, Steve Jack",
+      "party": "Independent"
+    },
+    {
+      "name": "GRANGER-BROWN, Lauren",
+      "party": "The Greens"
+    },
+    {
+      "name": "BATRES, Elmer",
+      "party": "Family First"
+    }
+  ],
+  "firstPreferences": [
+    2659,
+    13486,
+    272,
+    13313,
+    7510,
+    773,
+    58,
+    395,
+    460,
+    4277,
+    842
+  ],
+  "totalFirstPreferences": 44045,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "BETHI, Bhasker Reddy",
+      "ballotPapers": 58,
+      "flows": [
+        {
+          "to": "BREMNER, Adam",
+          "votes": 10
+        },
+        {
+          "to": "DABROWSKI, Elita",
+          "votes": 4
+        },
+        {
+          "to": "VINE, Geoff",
+          "votes": 5
+        },
+        {
+          "to": "COTTOM, Simmone",
+          "votes": 8
+        },
+        {
+          "to": "BULL, Josh",
+          "votes": 4
+        },
+        {
+          "to": "MOHR, Rohanna",
+          "votes": 10
+        },
+        {
+          "to": "STAFFORD, John",
+          "votes": 5
+        },
+        {
+          "to": "MEDCRAFT, Steve Jack",
+          "votes": 3
+        },
+        {
+          "to": "GRANGER-BROWN, Lauren",
+          "votes": 2
+        },
+        {
+          "to": "BATRES, Elmer",
+          "votes": 7
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "VINE, Geoff",
+      "ballotPapers": 277,
+      "flows": [
+        {
+          "to": "BREMNER, Adam",
+          "votes": 45
+        },
+        {
+          "to": "DABROWSKI, Elita",
+          "votes": 45
+        },
+        {
+          "to": "COTTOM, Simmone",
+          "votes": 39
+        },
+        {
+          "to": "BULL, Josh",
+          "votes": 27
+        },
+        {
+          "to": "MOHR, Rohanna",
+          "votes": 26
+        },
+        {
+          "to": "STAFFORD, John",
+          "votes": 36
+        },
+        {
+          "to": "MEDCRAFT, Steve Jack",
+          "votes": 19
+        },
+        {
+          "to": "GRANGER-BROWN, Lauren",
+          "votes": 31
+        },
+        {
+          "to": "BATRES, Elmer",
+          "votes": 9
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "STAFFORD, John",
+      "ballotPapers": 436,
+      "flows": [
+        {
+          "to": "BREMNER, Adam",
+          "votes": 17
+        },
+        {
+          "to": "DABROWSKI, Elita",
+          "votes": 22
+        },
+        {
+          "to": "COTTOM, Simmone",
+          "votes": 122
+        },
+        {
+          "to": "BULL, Josh",
+          "votes": 90
+        },
+        {
+          "to": "MOHR, Rohanna",
+          "votes": 29
+        },
+        {
+          "to": "MEDCRAFT, Steve Jack",
+          "votes": 65
+        },
+        {
+          "to": "GRANGER-BROWN, Lauren",
+          "votes": 45
+        },
+        {
+          "to": "BATRES, Elmer",
+          "votes": 46
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "MEDCRAFT, Steve Jack",
+      "ballotPapers": 547,
+      "flows": [
+        {
+          "to": "BREMNER, Adam",
+          "votes": 42
+        },
+        {
+          "to": "DABROWSKI, Elita",
+          "votes": 58
+        },
+        {
+          "to": "COTTOM, Simmone",
+          "votes": 114
+        },
+        {
+          "to": "BULL, Josh",
+          "votes": 71
+        },
+        {
+          "to": "MOHR, Rohanna",
+          "votes": 61
+        },
+        {
+          "to": "GRANGER-BROWN, Lauren",
+          "votes": 78
+        },
+        {
+          "to": "BATRES, Elmer",
+          "votes": 123
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "MOHR, Rohanna",
+      "ballotPapers": 899,
+      "flows": [
+        {
+          "to": "BREMNER, Adam",
+          "votes": 138
+        },
+        {
+          "to": "DABROWSKI, Elita",
+          "votes": 76
+        },
+        {
+          "to": "COTTOM, Simmone",
+          "votes": 91
+        },
+        {
+          "to": "BULL, Josh",
+          "votes": 113
+        },
+        {
+          "to": "GRANGER-BROWN, Lauren",
+          "votes": 328
+        },
+        {
+          "to": "BATRES, Elmer",
+          "votes": 153
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "BATRES, Elmer",
+      "ballotPapers": 1180,
+      "flows": [
+        {
+          "to": "BREMNER, Adam",
+          "votes": 158
+        },
+        {
+          "to": "DABROWSKI, Elita",
+          "votes": 328
+        },
+        {
+          "to": "COTTOM, Simmone",
+          "votes": 264
+        },
+        {
+          "to": "BULL, Josh",
+          "votes": 104
+        },
+        {
+          "to": "GRANGER-BROWN, Lauren",
+          "votes": 326
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "BREMNER, Adam",
+      "ballotPapers": 3069,
+      "flows": [
+        {
+          "to": "DABROWSKI, Elita",
+          "votes": 409
+        },
+        {
+          "to": "COTTOM, Simmone",
+          "votes": 203
+        },
+        {
+          "to": "BULL, Josh",
+          "votes": 381
+        },
+        {
+          "to": "GRANGER-BROWN, Lauren",
+          "votes": 2076
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "GRANGER-BROWN, Lauren",
+      "ballotPapers": 7163,
+      "flows": [
+        {
+          "to": "DABROWSKI, Elita",
+          "votes": 628
+        },
+        {
+          "to": "COTTOM, Simmone",
+          "votes": 1152
+        },
+        {
+          "to": "BULL, Josh",
+          "votes": 5383
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "excluded": "BULL, Josh",
+      "ballotPapers": 13683,
+      "flows": [
+        {
+          "to": "DABROWSKI, Elita",
+          "votes": 1961
+        },
+        {
+          "to": "COTTOM, Simmone",
+          "votes": 11722
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        2669,
+        13490,
+        277,
+        13321,
+        7514,
+        783,
+        0,
+        400,
+        463,
+        4279,
+        849
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        2714,
+        13535,
+        0,
+        13360,
+        7541,
+        809,
+        0,
+        436,
+        482,
+        4310,
+        858
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        2731,
+        13557,
+        0,
+        13482,
+        7631,
+        838,
+        0,
+        0,
+        547,
+        4355,
+        904
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        2773,
+        13615,
+        0,
+        13596,
+        7702,
+        899,
+        0,
+        0,
+        0,
+        4433,
+        1027
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        2911,
+        13691,
+        0,
+        13687,
+        7815,
+        0,
+        0,
+        0,
+        0,
+        4761,
+        1180
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        3069,
+        14019,
+        0,
+        13951,
+        7919,
+        0,
+        0,
+        0,
+        0,
+        5087,
+        0
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        14428,
+        0,
+        14154,
+        8300,
+        0,
+        0,
+        0,
+        0,
+        7163,
+        0
+      ]
+    },
+    {
+      "afterRound": 8,
+      "totals": [
+        0,
+        15056,
+        0,
+        15306,
+        13683,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    17017,
+    0,
+    27028,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 44045,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "DABROWSKI, Elita",
+      "votes": 17017
+    },
+    {
+      "candidate": "COTTOM, Simmone",
+      "votes": 27028
+    }
+  ]
+}

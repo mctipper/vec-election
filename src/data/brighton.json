@@ -1,0 +1,289 @@
+{
+  "electorate": "Brighton",
+  "scrapedAt": "2026-12-19T20:59:09.674Z",
+  "candidates": [
+    {
+      "name": "FAGAN, Alexander",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "CASLEY, John",
+      "party": "Independent"
+    },
+    {
+      "name": "HAIN, Anthony",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "MULLAHY, Bridget",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "SMITH, Jessica",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "NEWBURY, James",
+      "party": "Liberal"
+    },
+    {
+      "name": "VINCENT, Barry",
+      "party": "Family First"
+    },
+    {
+      "name": "BAIN, Ebony",
+      "party": "The Greens"
+    }
+  ],
+  "firstPreferences": [
+    3747,
+    237,
+    343,
+    5475,
+    1165,
+    25665,
+    254,
+    8070
+  ],
+  "totalFirstPreferences": 44956,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "CASLEY, John",
+      "ballotPapers": 237,
+      "flows": [
+        {
+          "to": "FAGAN, Alexander",
+          "votes": 28
+        },
+        {
+          "to": "HAIN, Anthony",
+          "votes": 31
+        },
+        {
+          "to": "MULLAHY, Bridget",
+          "votes": 33
+        },
+        {
+          "to": "SMITH, Jessica",
+          "votes": 23
+        },
+        {
+          "to": "NEWBURY, James",
+          "votes": 44
+        },
+        {
+          "to": "VINCENT, Barry",
+          "votes": 21
+        },
+        {
+          "to": "BAIN, Ebony",
+          "votes": 57
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "VINCENT, Barry",
+      "ballotPapers": 275,
+      "flows": [
+        {
+          "to": "FAGAN, Alexander",
+          "votes": 68
+        },
+        {
+          "to": "HAIN, Anthony",
+          "votes": 33
+        },
+        {
+          "to": "MULLAHY, Bridget",
+          "votes": 22
+        },
+        {
+          "to": "SMITH, Jessica",
+          "votes": 30
+        },
+        {
+          "to": "NEWBURY, James",
+          "votes": 57
+        },
+        {
+          "to": "BAIN, Ebony",
+          "votes": 65
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "HAIN, Anthony",
+      "ballotPapers": 407,
+      "flows": [
+        {
+          "to": "FAGAN, Alexander",
+          "votes": 143
+        },
+        {
+          "to": "MULLAHY, Bridget",
+          "votes": 40
+        },
+        {
+          "to": "SMITH, Jessica",
+          "votes": 36
+        },
+        {
+          "to": "NEWBURY, James",
+          "votes": 149
+        },
+        {
+          "to": "BAIN, Ebony",
+          "votes": 39
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "SMITH, Jessica",
+      "ballotPapers": 1254,
+      "flows": [
+        {
+          "to": "FAGAN, Alexander",
+          "votes": 25
+        },
+        {
+          "to": "MULLAHY, Bridget",
+          "votes": 147
+        },
+        {
+          "to": "NEWBURY, James",
+          "votes": 92
+        },
+        {
+          "to": "BAIN, Ebony",
+          "votes": 990
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "FAGAN, Alexander",
+      "ballotPapers": 4011,
+      "flows": [
+        {
+          "to": "MULLAHY, Bridget",
+          "votes": 222
+        },
+        {
+          "to": "NEWBURY, James",
+          "votes": 3529
+        },
+        {
+          "to": "BAIN, Ebony",
+          "votes": 260
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "MULLAHY, Bridget",
+      "ballotPapers": 5939,
+      "flows": [
+        {
+          "to": "NEWBURY, James",
+          "votes": 1166
+        },
+        {
+          "to": "BAIN, Ebony",
+          "votes": 4773
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        3775,
+        0,
+        374,
+        5508,
+        1188,
+        25709,
+        275,
+        8127
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        3843,
+        0,
+        407,
+        5530,
+        1218,
+        25766,
+        0,
+        8192
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        3986,
+        0,
+        0,
+        5570,
+        1254,
+        25915,
+        0,
+        8231
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        4011,
+        0,
+        0,
+        5717,
+        0,
+        26007,
+        0,
+        9221
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        0,
+        0,
+        5939,
+        0,
+        29536,
+        0,
+        9481
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    30702,
+    0,
+    14254
+  ],
+  "grandTotal": 44956,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "NEWBURY, James",
+      "votes": 30702
+    },
+    {
+      "candidate": "BAIN, Ebony",
+      "votes": 14254
+    }
+  ]
+}

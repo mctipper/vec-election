@@ -1,0 +1,231 @@
+{
+  "electorate": "Ashwood",
+  "scrapedAt": "2026-12-19T20:59:01.682Z",
+  "candidates": [
+    {
+      "name": "UWIMANA, Enid",
+      "party": "Family First"
+    },
+    {
+      "name": "RANDALL, Tim",
+      "party": "The Greens"
+    },
+    {
+      "name": "FREGON, Matt",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "VAN DER EYNDEN, Jacob",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "ZOGRAPHOS, Theo",
+      "party": "Liberal"
+    },
+    {
+      "name": "JOSHI, Hitendra K.",
+      "party": "Independent"
+    },
+    {
+      "name": "MITCHELL, Steven",
+      "party": "One Nation Victoria"
+    }
+  ],
+  "firstPreferences": [
+    841,
+    8489,
+    8152,
+    1276,
+    22200,
+    2080,
+    4210
+  ],
+  "totalFirstPreferences": 47248,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "UWIMANA, Enid",
+      "ballotPapers": 841,
+      "flows": [
+        {
+          "to": "RANDALL, Tim",
+          "votes": 235
+        },
+        {
+          "to": "FREGON, Matt",
+          "votes": 97
+        },
+        {
+          "to": "VAN DER EYNDEN, Jacob",
+          "votes": 42
+        },
+        {
+          "to": "ZOGRAPHOS, Theo",
+          "votes": 165
+        },
+        {
+          "to": "JOSHI, Hitendra K.",
+          "votes": 74
+        },
+        {
+          "to": "MITCHELL, Steven",
+          "votes": 228
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "VAN DER EYNDEN, Jacob",
+      "ballotPapers": 1318,
+      "flows": [
+        {
+          "to": "RANDALL, Tim",
+          "votes": 975
+        },
+        {
+          "to": "FREGON, Matt",
+          "votes": 87
+        },
+        {
+          "to": "ZOGRAPHOS, Theo",
+          "votes": 66
+        },
+        {
+          "to": "JOSHI, Hitendra K.",
+          "votes": 167
+        },
+        {
+          "to": "MITCHELL, Steven",
+          "votes": 23
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "JOSHI, Hitendra K.",
+      "ballotPapers": 2321,
+      "flows": [
+        {
+          "to": "RANDALL, Tim",
+          "votes": 1230
+        },
+        {
+          "to": "FREGON, Matt",
+          "votes": 415
+        },
+        {
+          "to": "ZOGRAPHOS, Theo",
+          "votes": 565
+        },
+        {
+          "to": "MITCHELL, Steven",
+          "votes": 111
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "MITCHELL, Steven",
+      "ballotPapers": 4572,
+      "flows": [
+        {
+          "to": "RANDALL, Tim",
+          "votes": 522
+        },
+        {
+          "to": "FREGON, Matt",
+          "votes": 216
+        },
+        {
+          "to": "ZOGRAPHOS, Theo",
+          "votes": 3834
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "FREGON, Matt",
+      "ballotPapers": 8967,
+      "flows": [
+        {
+          "to": "RANDALL, Tim",
+          "votes": 7153
+        },
+        {
+          "to": "ZOGRAPHOS, Theo",
+          "votes": 1814
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        0,
+        8724,
+        8249,
+        1318,
+        22365,
+        2154,
+        4438
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        0,
+        9699,
+        8336,
+        0,
+        22431,
+        2321,
+        4461
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        10929,
+        8751,
+        0,
+        22996,
+        0,
+        4572
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        11451,
+        8967,
+        0,
+        26830,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    18604,
+    0,
+    0,
+    28644,
+    0,
+    0
+  ],
+  "grandTotal": 47248,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "RANDALL, Tim",
+      "votes": 18604
+    },
+    {
+      "candidate": "ZOGRAPHOS, Theo",
+      "votes": 28644
+    }
+  ]
+}

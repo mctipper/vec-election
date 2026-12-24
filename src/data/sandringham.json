@@ -1,0 +1,133 @@
+{
+  "electorate": "Sandringham",
+  "scrapedAt": "2026-12-19T21:00:01.786Z",
+  "candidates": [
+    {
+      "name": "STEVENSON, Lauren",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "FOTAKIS, Timon",
+      "party": "The Greens"
+    },
+    {
+      "name": "ROWSWELL, Brad",
+      "party": "Liberal"
+    },
+    {
+      "name": "SAGRIS-DESMOND, Anastasia",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "BLIGHT, Anthony",
+      "party": "One Nation Victoria"
+    }
+  ],
+  "firstPreferences": [
+    1674,
+    7773,
+    25006,
+    6527,
+    4740
+  ],
+  "totalFirstPreferences": 45720,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "STEVENSON, Lauren",
+      "ballotPapers": 1674,
+      "flows": [
+        {
+          "to": "FOTAKIS, Timon",
+          "votes": 1373
+        },
+        {
+          "to": "ROWSWELL, Brad",
+          "votes": 100
+        },
+        {
+          "to": "SAGRIS-DESMOND, Anastasia",
+          "votes": 165
+        },
+        {
+          "to": "BLIGHT, Anthony",
+          "votes": 36
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "BLIGHT, Anthony",
+      "ballotPapers": 4776,
+      "flows": [
+        {
+          "to": "FOTAKIS, Timon",
+          "votes": 461
+        },
+        {
+          "to": "ROWSWELL, Brad",
+          "votes": 4091
+        },
+        {
+          "to": "SAGRIS-DESMOND, Anastasia",
+          "votes": 224
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "SAGRIS-DESMOND, Anastasia",
+      "ballotPapers": 6916,
+      "flows": [
+        {
+          "to": "FOTAKIS, Timon",
+          "votes": 5651
+        },
+        {
+          "to": "ROWSWELL, Brad",
+          "votes": 1265
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        0,
+        9146,
+        25106,
+        6692,
+        4776
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        0,
+        9607,
+        29197,
+        6916,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    15258,
+    30462,
+    0,
+    0
+  ],
+  "grandTotal": 45720,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "FOTAKIS, Timon",
+      "votes": 15258
+    },
+    {
+      "candidate": "ROWSWELL, Brad",
+      "votes": 30462
+    }
+  ]
+}

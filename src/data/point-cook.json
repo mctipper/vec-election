@@ -1,0 +1,353 @@
+{
+  "electorate": "Point Cook",
+  "scrapedAt": "2026-12-19T20:59:54.633Z",
+  "candidates": [
+    {
+      "name": "LAINE, Taylor",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "GRECH, Mark",
+      "party": "The West Party"
+    },
+    {
+      "name": "KELLY, Paul",
+      "party": "Labour DLP"
+    },
+    {
+      "name": "HILAKARI, Mathew",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "ALLE, Kirti",
+      "party": "The Republican"
+    },
+    {
+      "name": "KRISHNA PANDI, Ponraj",
+      "party": "The Greens"
+    },
+    {
+      "name": "MEURE, Keith",
+      "party": "Family First"
+    },
+    {
+      "name": "REDDY, Raja",
+      "party": "Liberal"
+    },
+    {
+      "name": "REID, Cameron",
+      "party": "One Nation Victoria"
+    }
+  ],
+  "firstPreferences": [
+    2336,
+    1359,
+    611,
+    12144,
+    120,
+    5259,
+    888,
+    14923,
+    10086
+  ],
+  "totalFirstPreferences": 47726,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "ALLE, Kirti",
+      "ballotPapers": 120,
+      "flows": [
+        {
+          "to": "LAINE, Taylor",
+          "votes": 15
+        },
+        {
+          "to": "GRECH, Mark",
+          "votes": 14
+        },
+        {
+          "to": "KELLY, Paul",
+          "votes": 8
+        },
+        {
+          "to": "HILAKARI, Mathew",
+          "votes": 33
+        },
+        {
+          "to": "KRISHNA PANDI, Ponraj",
+          "votes": 13
+        },
+        {
+          "to": "MEURE, Keith",
+          "votes": 15
+        },
+        {
+          "to": "REDDY, Raja",
+          "votes": 19
+        },
+        {
+          "to": "REID, Cameron",
+          "votes": 3
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "KELLY, Paul",
+      "ballotPapers": 619,
+      "flows": [
+        {
+          "to": "LAINE, Taylor",
+          "votes": 75
+        },
+        {
+          "to": "GRECH, Mark",
+          "votes": 79
+        },
+        {
+          "to": "HILAKARI, Mathew",
+          "votes": 209
+        },
+        {
+          "to": "KRISHNA PANDI, Ponraj",
+          "votes": 83
+        },
+        {
+          "to": "MEURE, Keith",
+          "votes": 45
+        },
+        {
+          "to": "REDDY, Raja",
+          "votes": 81
+        },
+        {
+          "to": "REID, Cameron",
+          "votes": 47
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "MEURE, Keith",
+      "ballotPapers": 948,
+      "flows": [
+        {
+          "to": "LAINE, Taylor",
+          "votes": 79
+        },
+        {
+          "to": "GRECH, Mark",
+          "votes": 135
+        },
+        {
+          "to": "HILAKARI, Mathew",
+          "votes": 80
+        },
+        {
+          "to": "KRISHNA PANDI, Ponraj",
+          "votes": 154
+        },
+        {
+          "to": "REDDY, Raja",
+          "votes": 166
+        },
+        {
+          "to": "REID, Cameron",
+          "votes": 334
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "GRECH, Mark",
+      "ballotPapers": 1587,
+      "flows": [
+        {
+          "to": "LAINE, Taylor",
+          "votes": 328
+        },
+        {
+          "to": "HILAKARI, Mathew",
+          "votes": 285
+        },
+        {
+          "to": "KRISHNA PANDI, Ponraj",
+          "votes": 274
+        },
+        {
+          "to": "REDDY, Raja",
+          "votes": 465
+        },
+        {
+          "to": "REID, Cameron",
+          "votes": 235
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "LAINE, Taylor",
+      "ballotPapers": 2833,
+      "flows": [
+        {
+          "to": "HILAKARI, Mathew",
+          "votes": 797
+        },
+        {
+          "to": "KRISHNA PANDI, Ponraj",
+          "votes": 1645
+        },
+        {
+          "to": "REDDY, Raja",
+          "votes": 206
+        },
+        {
+          "to": "REID, Cameron",
+          "votes": 185
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "KRISHNA PANDI, Ponraj",
+      "ballotPapers": 7428,
+      "flows": [
+        {
+          "to": "HILAKARI, Mathew",
+          "votes": 5556
+        },
+        {
+          "to": "REDDY, Raja",
+          "votes": 1411
+        },
+        {
+          "to": "REID, Cameron",
+          "votes": 461
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "REID, Cameron",
+      "ballotPapers": 11351,
+      "flows": [
+        {
+          "to": "HILAKARI, Mathew",
+          "votes": 2143
+        },
+        {
+          "to": "REDDY, Raja",
+          "votes": 9208
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        2351,
+        1373,
+        619,
+        12177,
+        0,
+        5272,
+        903,
+        14942,
+        10089
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        2426,
+        1452,
+        0,
+        12386,
+        0,
+        5355,
+        948,
+        15023,
+        10136
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        2505,
+        1587,
+        0,
+        12466,
+        0,
+        5509,
+        0,
+        15189,
+        10470
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        2833,
+        0,
+        0,
+        12751,
+        0,
+        5783,
+        0,
+        15654,
+        10705
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        0,
+        0,
+        13548,
+        0,
+        7428,
+        0,
+        15860,
+        10890
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        0,
+        0,
+        19104,
+        0,
+        0,
+        0,
+        17271,
+        11351
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    21247,
+    0,
+    0,
+    0,
+    26479,
+    0
+  ],
+  "grandTotal": 47726,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "HILAKARI, Mathew",
+      "votes": 21247
+    },
+    {
+      "candidate": "REDDY, Raja",
+      "votes": 26479
+    }
+  ]
+}

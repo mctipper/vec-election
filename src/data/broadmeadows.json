@@ -1,0 +1,423 @@
+{
+  "electorate": "Broadmeadows",
+  "scrapedAt": "2026-12-19T20:59:10.489Z",
+  "candidates": [
+    {
+      "name": "YOLBULAN, Mutullah Can",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "EL YOUSSEF, Mohamad",
+      "party": "Independent"
+    },
+    {
+      "name": "DUZOVA, Baris",
+      "party": "Liberal"
+    },
+    {
+      "name": "NASIM, Maryam",
+      "party": "The Greens"
+    },
+    {
+      "name": "ELMUSTAPHA, Mohamad",
+      "party": "Independent"
+    },
+    {
+      "name": "MATTHEWS-WARD, Kathleen",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "WILSON, Russell",
+      "party": "Family First"
+    },
+    {
+      "name": "KEIRS, Ethan",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "UNICOMB, Rachel",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "BOLTON, Sue",
+      "party": "Socialist Alliance"
+    }
+  ],
+  "firstPreferences": [
+    2881,
+    696,
+    7597,
+    6957,
+    892,
+    9997,
+    731,
+    7073,
+    608,
+    2074
+  ],
+  "totalFirstPreferences": 39506,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "UNICOMB, Rachel",
+      "ballotPapers": 608,
+      "flows": [
+        {
+          "to": "YOLBULAN, Mutullah Can",
+          "votes": 56
+        },
+        {
+          "to": "EL YOUSSEF, Mohamad",
+          "votes": 10
+        },
+        {
+          "to": "DUZOVA, Baris",
+          "votes": 42
+        },
+        {
+          "to": "NASIM, Maryam",
+          "votes": 153
+        },
+        {
+          "to": "ELMUSTAPHA, Mohamad",
+          "votes": 23
+        },
+        {
+          "to": "MATTHEWS-WARD, Kathleen",
+          "votes": 72
+        },
+        {
+          "to": "WILSON, Russell",
+          "votes": 103
+        },
+        {
+          "to": "KEIRS, Ethan",
+          "votes": 65
+        },
+        {
+          "to": "BOLTON, Sue",
+          "votes": 84
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "EL YOUSSEF, Mohamad",
+      "ballotPapers": 706,
+      "flows": [
+        {
+          "to": "YOLBULAN, Mutullah Can",
+          "votes": 152
+        },
+        {
+          "to": "DUZOVA, Baris",
+          "votes": 53
+        },
+        {
+          "to": "NASIM, Maryam",
+          "votes": 185
+        },
+        {
+          "to": "ELMUSTAPHA, Mohamad",
+          "votes": 243
+        },
+        {
+          "to": "MATTHEWS-WARD, Kathleen",
+          "votes": 44
+        },
+        {
+          "to": "WILSON, Russell",
+          "votes": 19
+        },
+        {
+          "to": "KEIRS, Ethan",
+          "votes": 2
+        },
+        {
+          "to": "BOLTON, Sue",
+          "votes": 8
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "WILSON, Russell",
+      "ballotPapers": 853,
+      "flows": [
+        {
+          "to": "YOLBULAN, Mutullah Can",
+          "votes": 47
+        },
+        {
+          "to": "DUZOVA, Baris",
+          "votes": 108
+        },
+        {
+          "to": "NASIM, Maryam",
+          "votes": 102
+        },
+        {
+          "to": "ELMUSTAPHA, Mohamad",
+          "votes": 47
+        },
+        {
+          "to": "MATTHEWS-WARD, Kathleen",
+          "votes": 144
+        },
+        {
+          "to": "KEIRS, Ethan",
+          "votes": 295
+        },
+        {
+          "to": "BOLTON, Sue",
+          "votes": 110
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "ELMUSTAPHA, Mohamad",
+      "ballotPapers": 1205,
+      "flows": [
+        {
+          "to": "YOLBULAN, Mutullah Can",
+          "votes": 171
+        },
+        {
+          "to": "DUZOVA, Baris",
+          "votes": 85
+        },
+        {
+          "to": "NASIM, Maryam",
+          "votes": 513
+        },
+        {
+          "to": "MATTHEWS-WARD, Kathleen",
+          "votes": 157
+        },
+        {
+          "to": "KEIRS, Ethan",
+          "votes": 50
+        },
+        {
+          "to": "BOLTON, Sue",
+          "votes": 229
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "BOLTON, Sue",
+      "ballotPapers": 2505,
+      "flows": [
+        {
+          "to": "YOLBULAN, Mutullah Can",
+          "votes": 796
+        },
+        {
+          "to": "DUZOVA, Baris",
+          "votes": 63
+        },
+        {
+          "to": "NASIM, Maryam",
+          "votes": 1180
+        },
+        {
+          "to": "MATTHEWS-WARD, Kathleen",
+          "votes": 237
+        },
+        {
+          "to": "KEIRS, Ethan",
+          "votes": 229
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "YOLBULAN, Mutullah Can",
+      "ballotPapers": 4103,
+      "flows": [
+        {
+          "to": "DUZOVA, Baris",
+          "votes": 666
+        },
+        {
+          "to": "NASIM, Maryam",
+          "votes": 2986
+        },
+        {
+          "to": "MATTHEWS-WARD, Kathleen",
+          "votes": 346
+        },
+        {
+          "to": "KEIRS, Ethan",
+          "votes": 105
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "KEIRS, Ethan",
+      "ballotPapers": 7819,
+      "flows": [
+        {
+          "to": "DUZOVA, Baris",
+          "votes": 5911
+        },
+        {
+          "to": "NASIM, Maryam",
+          "votes": 902
+        },
+        {
+          "to": "MATTHEWS-WARD, Kathleen",
+          "votes": 1006
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "MATTHEWS-WARD, Kathleen",
+      "ballotPapers": 12003,
+      "flows": [
+        {
+          "to": "DUZOVA, Baris",
+          "votes": 3052
+        },
+        {
+          "to": "NASIM, Maryam",
+          "votes": 8951
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        2937,
+        706,
+        7639,
+        7110,
+        915,
+        10069,
+        834,
+        7138,
+        0,
+        2158
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        3089,
+        0,
+        7692,
+        7295,
+        1158,
+        10113,
+        853,
+        7140,
+        0,
+        2166
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        3136,
+        0,
+        7800,
+        7397,
+        1205,
+        10257,
+        0,
+        7435,
+        0,
+        2276
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        3307,
+        0,
+        7885,
+        7910,
+        0,
+        10414,
+        0,
+        7485,
+        0,
+        2505
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        4103,
+        0,
+        7948,
+        9090,
+        0,
+        10651,
+        0,
+        7714,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        0,
+        8614,
+        12076,
+        0,
+        10997,
+        0,
+        7819,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        0,
+        14525,
+        12978,
+        0,
+        12003,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    17577,
+    21929,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 39506,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "DUZOVA, Baris",
+      "votes": 17577
+    },
+    {
+      "candidate": "NASIM, Maryam",
+      "votes": 21929
+    }
+  ]
+}

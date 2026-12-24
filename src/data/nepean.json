@@ -1,0 +1,353 @@
+{
+  "electorate": "Nepean",
+  "scrapedAt": "2026-12-19T20:59:48.598Z",
+  "candidates": [
+    {
+      "name": "HEALY, Sianan",
+      "party": "The Greens"
+    },
+    {
+      "name": "SNOWBALL, Surbhi",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "CHAMPION, Tamara",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "HERCUS, Darren",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "ROBBINS, Kim",
+      "party": "Independent"
+    },
+    {
+      "name": "TOSCANO, Joseph",
+      "party": "Independent"
+    },
+    {
+      "name": "WILLCOCKS, Seth",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "MARSH, Anthony",
+      "party": "Liberal"
+    },
+    {
+      "name": "BROWN, Mike",
+      "party": "Family First"
+    }
+  ],
+  "firstPreferences": [
+    6220,
+    4137,
+    746,
+    8775,
+    3245,
+    144,
+    515,
+    20278,
+    458
+  ],
+  "totalFirstPreferences": 44518,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "TOSCANO, Joseph",
+      "ballotPapers": 144,
+      "flows": [
+        {
+          "to": "HEALY, Sianan",
+          "votes": 19
+        },
+        {
+          "to": "SNOWBALL, Surbhi",
+          "votes": 12
+        },
+        {
+          "to": "CHAMPION, Tamara",
+          "votes": 6
+        },
+        {
+          "to": "HERCUS, Darren",
+          "votes": 9
+        },
+        {
+          "to": "ROBBINS, Kim",
+          "votes": 74
+        },
+        {
+          "to": "WILLCOCKS, Seth",
+          "votes": 12
+        },
+        {
+          "to": "MARSH, Anthony",
+          "votes": 7
+        },
+        {
+          "to": "BROWN, Mike",
+          "votes": 5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "BROWN, Mike",
+      "ballotPapers": 463,
+      "flows": [
+        {
+          "to": "HEALY, Sianan",
+          "votes": 49
+        },
+        {
+          "to": "SNOWBALL, Surbhi",
+          "votes": 13
+        },
+        {
+          "to": "CHAMPION, Tamara",
+          "votes": 53
+        },
+        {
+          "to": "HERCUS, Darren",
+          "votes": 171
+        },
+        {
+          "to": "ROBBINS, Kim",
+          "votes": 36
+        },
+        {
+          "to": "WILLCOCKS, Seth",
+          "votes": 31
+        },
+        {
+          "to": "MARSH, Anthony",
+          "votes": 110
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "WILLCOCKS, Seth",
+      "ballotPapers": 558,
+      "flows": [
+        {
+          "to": "HEALY, Sianan",
+          "votes": 326
+        },
+        {
+          "to": "SNOWBALL, Surbhi",
+          "votes": 48
+        },
+        {
+          "to": "CHAMPION, Tamara",
+          "votes": 53
+        },
+        {
+          "to": "HERCUS, Darren",
+          "votes": 17
+        },
+        {
+          "to": "ROBBINS, Kim",
+          "votes": 83
+        },
+        {
+          "to": "MARSH, Anthony",
+          "votes": 31
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "CHAMPION, Tamara",
+      "ballotPapers": 858,
+      "flows": [
+        {
+          "to": "HEALY, Sianan",
+          "votes": 445
+        },
+        {
+          "to": "SNOWBALL, Surbhi",
+          "votes": 90
+        },
+        {
+          "to": "HERCUS, Darren",
+          "votes": 91
+        },
+        {
+          "to": "ROBBINS, Kim",
+          "votes": 145
+        },
+        {
+          "to": "MARSH, Anthony",
+          "votes": 87
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "ROBBINS, Kim",
+      "ballotPapers": 3583,
+      "flows": [
+        {
+          "to": "HEALY, Sianan",
+          "votes": 1650
+        },
+        {
+          "to": "SNOWBALL, Surbhi",
+          "votes": 862
+        },
+        {
+          "to": "HERCUS, Darren",
+          "votes": 349
+        },
+        {
+          "to": "MARSH, Anthony",
+          "votes": 722
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "SNOWBALL, Surbhi",
+      "ballotPapers": 5162,
+      "flows": [
+        {
+          "to": "HEALY, Sianan",
+          "votes": 4396
+        },
+        {
+          "to": "HERCUS, Darren",
+          "votes": 228
+        },
+        {
+          "to": "MARSH, Anthony",
+          "votes": 538
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "HERCUS, Darren",
+      "ballotPapers": 9640,
+      "flows": [
+        {
+          "to": "HEALY, Sianan",
+          "votes": 1476
+        },
+        {
+          "to": "MARSH, Anthony",
+          "votes": 8164
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        6239,
+        4149,
+        752,
+        8784,
+        3319,
+        0,
+        527,
+        20285,
+        463
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        6288,
+        4162,
+        805,
+        8955,
+        3355,
+        0,
+        558,
+        20395,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        6614,
+        4210,
+        858,
+        8972,
+        3438,
+        0,
+        0,
+        20426,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        7059,
+        4300,
+        0,
+        9063,
+        3583,
+        0,
+        0,
+        20513,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        8709,
+        5162,
+        0,
+        9412,
+        0,
+        0,
+        0,
+        21235,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        13105,
+        0,
+        0,
+        9640,
+        0,
+        0,
+        0,
+        21773,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    14581,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    29937,
+    0
+  ],
+  "grandTotal": 44518,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "HEALY, Sianan",
+      "votes": 14581
+    },
+    {
+      "candidate": "MARSH, Anthony",
+      "votes": 29937
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "electorate": "Bass",
+  "scrapedAt": "2026-12-19T20:59:02.498Z",
+  "candidates": [
+    {
+      "name": "JOBE, Chris",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "THORN, Sophie",
+      "party": "The Greens"
+    },
+    {
+      "name": "SCHELLEKENS, Nikole",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "HALSTEAD, Rochelle",
+      "party": "Liberal"
+    },
+    {
+      "name": "CAUNEAC, Ben",
+      "party": "Family First"
+    },
+    {
+      "name": "BUCKINGHAM, Chris",
+      "party": "Australian Labor Party"
+    }
+  ],
+  "firstPreferences": [
+    1826,
+    6994,
+    16265,
+    18249,
+    1056,
+    7614
+  ],
+  "totalFirstPreferences": 52004,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "CAUNEAC, Ben",
+      "ballotPapers": 1056,
+      "flows": [
+        {
+          "to": "JOBE, Chris",
+          "votes": 164
+        },
+        {
+          "to": "THORN, Sophie",
+          "votes": 182
+        },
+        {
+          "to": "SCHELLEKENS, Nikole",
+          "votes": 347
+        },
+        {
+          "to": "HALSTEAD, Rochelle",
+          "votes": 205
+        },
+        {
+          "to": "BUCKINGHAM, Chris",
+          "votes": 158
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "JOBE, Chris",
+      "ballotPapers": 1990,
+      "flows": [
+        {
+          "to": "THORN, Sophie",
+          "votes": 1464
+        },
+        {
+          "to": "SCHELLEKENS, Nikole",
+          "votes": 182
+        },
+        {
+          "to": "HALSTEAD, Rochelle",
+          "votes": 150
+        },
+        {
+          "to": "BUCKINGHAM, Chris",
+          "votes": 194
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "BUCKINGHAM, Chris",
+      "ballotPapers": 7966,
+      "flows": [
+        {
+          "to": "THORN, Sophie",
+          "votes": 6127
+        },
+        {
+          "to": "SCHELLEKENS, Nikole",
+          "votes": 523
+        },
+        {
+          "to": "HALSTEAD, Rochelle",
+          "votes": 1316
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "THORN, Sophie",
+      "ballotPapers": 14767,
+      "flows": [
+        {
+          "to": "SCHELLEKENS, Nikole",
+          "votes": 2173
+        },
+        {
+          "to": "HALSTEAD, Rochelle",
+          "votes": 12594
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1990,
+        7176,
+        16612,
+        18454,
+        0,
+        7772
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        0,
+        8640,
+        16794,
+        18604,
+        0,
+        7966
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        14767,
+        17317,
+        19920,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    19490,
+    32514,
+    0,
+    0
+  ],
+  "grandTotal": 52004,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "SCHELLEKENS, Nikole",
+      "votes": 19490
+    },
+    {
+      "candidate": "HALSTEAD, Rochelle",
+      "votes": 32514
+    }
+  ]
+}

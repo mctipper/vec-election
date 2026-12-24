@@ -1,0 +1,499 @@
+{
+  "electorate": "Frankston",
+  "scrapedAt": "2026-12-19T20:59:25.033Z",
+  "candidates": [
+    {
+      "name": "KNIPE, Jeff",
+      "party": "Legalise Cannabis Victoria"
+    },
+    {
+      "name": "KELSALL, Henry",
+      "party": "Independent"
+    },
+    {
+      "name": "BARRY, Nicola",
+      "party": "Independent"
+    },
+    {
+      "name": "NICHOLES, Peter",
+      "party": "Family First"
+    },
+    {
+      "name": "EDBROOKE, Paul",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "ABRAHAM, Chrysten",
+      "party": "Independent"
+    },
+    {
+      "name": "AMBRY, Bree",
+      "party": "Liberal"
+    },
+    {
+      "name": "STAFFORD, Paul",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "HARMAN, Julie",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "GOULAS, Katie",
+      "party": "The Greens"
+    },
+    {
+      "name": "CHEESEMAN, Andrew",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    1794,
+    278,
+    181,
+    658,
+    8156,
+    868,
+    13057,
+    9005,
+    822,
+    6568,
+    1291
+  ],
+  "totalFirstPreferences": 42678,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "BARRY, Nicola",
+      "ballotPapers": 181,
+      "flows": [
+        {
+          "to": "KNIPE, Jeff",
+          "votes": 10
+        },
+        {
+          "to": "KELSALL, Henry",
+          "votes": 70
+        },
+        {
+          "to": "NICHOLES, Peter",
+          "votes": 15
+        },
+        {
+          "to": "EDBROOKE, Paul",
+          "votes": 15
+        },
+        {
+          "to": "ABRAHAM, Chrysten",
+          "votes": 29
+        },
+        {
+          "to": "AMBRY, Bree",
+          "votes": 12
+        },
+        {
+          "to": "STAFFORD, Paul",
+          "votes": 7
+        },
+        {
+          "to": "HARMAN, Julie",
+          "votes": 7
+        },
+        {
+          "to": "GOULAS, Katie",
+          "votes": 12
+        },
+        {
+          "to": "CHEESEMAN, Andrew",
+          "votes": 4
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "KELSALL, Henry",
+      "ballotPapers": 348,
+      "flows": [
+        {
+          "to": "KNIPE, Jeff",
+          "votes": 63
+        },
+        {
+          "to": "NICHOLES, Peter",
+          "votes": 21
+        },
+        {
+          "to": "EDBROOKE, Paul",
+          "votes": 43
+        },
+        {
+          "to": "ABRAHAM, Chrysten",
+          "votes": 95
+        },
+        {
+          "to": "AMBRY, Bree",
+          "votes": 21
+        },
+        {
+          "to": "STAFFORD, Paul",
+          "votes": 13
+        },
+        {
+          "to": "HARMAN, Julie",
+          "votes": 12
+        },
+        {
+          "to": "GOULAS, Katie",
+          "votes": 60
+        },
+        {
+          "to": "CHEESEMAN, Andrew",
+          "votes": 20
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "NICHOLES, Peter",
+      "ballotPapers": 694,
+      "flows": [
+        {
+          "to": "KNIPE, Jeff",
+          "votes": 72
+        },
+        {
+          "to": "EDBROOKE, Paul",
+          "votes": 83
+        },
+        {
+          "to": "ABRAHAM, Chrysten",
+          "votes": 55
+        },
+        {
+          "to": "AMBRY, Bree",
+          "votes": 111
+        },
+        {
+          "to": "STAFFORD, Paul",
+          "votes": 253
+        },
+        {
+          "to": "HARMAN, Julie",
+          "votes": 52
+        },
+        {
+          "to": "GOULAS, Katie",
+          "votes": 48
+        },
+        {
+          "to": "CHEESEMAN, Andrew",
+          "votes": 20
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "HARMAN, Julie",
+      "ballotPapers": 893,
+      "flows": [
+        {
+          "to": "KNIPE, Jeff",
+          "votes": 156
+        },
+        {
+          "to": "EDBROOKE, Paul",
+          "votes": 66
+        },
+        {
+          "to": "ABRAHAM, Chrysten",
+          "votes": 38
+        },
+        {
+          "to": "AMBRY, Bree",
+          "votes": 66
+        },
+        {
+          "to": "STAFFORD, Paul",
+          "votes": 64
+        },
+        {
+          "to": "GOULAS, Katie",
+          "votes": 417
+        },
+        {
+          "to": "CHEESEMAN, Andrew",
+          "votes": 86
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "ABRAHAM, Chrysten",
+      "ballotPapers": 1085,
+      "flows": [
+        {
+          "to": "KNIPE, Jeff",
+          "votes": 167
+        },
+        {
+          "to": "EDBROOKE, Paul",
+          "votes": 180
+        },
+        {
+          "to": "AMBRY, Bree",
+          "votes": 247
+        },
+        {
+          "to": "STAFFORD, Paul",
+          "votes": 158
+        },
+        {
+          "to": "GOULAS, Katie",
+          "votes": 244
+        },
+        {
+          "to": "CHEESEMAN, Andrew",
+          "votes": 89
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "CHEESEMAN, Andrew",
+      "ballotPapers": 1510,
+      "flows": [
+        {
+          "to": "KNIPE, Jeff",
+          "votes": 207
+        },
+        {
+          "to": "EDBROOKE, Paul",
+          "votes": 85
+        },
+        {
+          "to": "AMBRY, Bree",
+          "votes": 50
+        },
+        {
+          "to": "STAFFORD, Paul",
+          "votes": 37
+        },
+        {
+          "to": "GOULAS, Katie",
+          "votes": 1131
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "KNIPE, Jeff",
+      "ballotPapers": 2469,
+      "flows": [
+        {
+          "to": "EDBROOKE, Paul",
+          "votes": 695
+        },
+        {
+          "to": "AMBRY, Bree",
+          "votes": 327
+        },
+        {
+          "to": "STAFFORD, Paul",
+          "votes": 425
+        },
+        {
+          "to": "GOULAS, Katie",
+          "votes": 1022
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "EDBROOKE, Paul",
+      "ballotPapers": 9323,
+      "flows": [
+        {
+          "to": "AMBRY, Bree",
+          "votes": 1562
+        },
+        {
+          "to": "STAFFORD, Paul",
+          "votes": 509
+        },
+        {
+          "to": "GOULAS, Katie",
+          "votes": 7252
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "excluded": "STAFFORD, Paul",
+      "ballotPapers": 10471,
+      "flows": [
+        {
+          "to": "AMBRY, Bree",
+          "votes": 8271
+        },
+        {
+          "to": "GOULAS, Katie",
+          "votes": 2200
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1804,
+        348,
+        0,
+        673,
+        8171,
+        897,
+        13069,
+        9012,
+        829,
+        6580,
+        1295
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1867,
+        0,
+        0,
+        694,
+        8214,
+        992,
+        13090,
+        9025,
+        841,
+        6640,
+        1315
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        1939,
+        0,
+        0,
+        0,
+        8297,
+        1047,
+        13201,
+        9278,
+        893,
+        6688,
+        1335
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        2095,
+        0,
+        0,
+        0,
+        8363,
+        1085,
+        13267,
+        9342,
+        0,
+        7105,
+        1421
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        2262,
+        0,
+        0,
+        0,
+        8543,
+        0,
+        13514,
+        9500,
+        0,
+        7349,
+        1510
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        2469,
+        0,
+        0,
+        0,
+        8628,
+        0,
+        13564,
+        9537,
+        0,
+        8480,
+        0
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        9323,
+        0,
+        13891,
+        9962,
+        0,
+        9502,
+        0
+      ]
+    },
+    {
+      "afterRound": 8,
+      "totals": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15453,
+        10471,
+        0,
+        16754,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    23724,
+    0,
+    0,
+    18954,
+    0
+  ],
+  "grandTotal": 42678,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "AMBRY, Bree",
+      "votes": 23724
+    },
+    {
+      "candidate": "GOULAS, Katie",
+      "votes": 18954
+    }
+  ]
+}

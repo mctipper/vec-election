@@ -1,0 +1,231 @@
+{
+  "electorate": "Murray Plains",
+  "scrapedAt": "2026-12-19T20:59:45.414Z",
+  "candidates": [
+    {
+      "name": "COLLARD, Peita",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "HOSKING, Brett",
+      "party": "The Nationals"
+    },
+    {
+      "name": "MCDONALD, Ewan",
+      "party": "Family First"
+    },
+    {
+      "name": "SMITH, Garner",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "GRUNDY, Christine",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "SANIF, Asyiqin",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "COOK, Zoe",
+      "party": "The Greens"
+    }
+  ],
+  "firstPreferences": [
+    947,
+    16062,
+    886,
+    18491,
+    2640,
+    401,
+    2410
+  ],
+  "totalFirstPreferences": 41837,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "SANIF, Asyiqin",
+      "ballotPapers": 401,
+      "flows": [
+        {
+          "to": "COLLARD, Peita",
+          "votes": 52
+        },
+        {
+          "to": "HOSKING, Brett",
+          "votes": 30
+        },
+        {
+          "to": "MCDONALD, Ewan",
+          "votes": 16
+        },
+        {
+          "to": "SMITH, Garner",
+          "votes": 16
+        },
+        {
+          "to": "GRUNDY, Christine",
+          "votes": 39
+        },
+        {
+          "to": "COOK, Zoe",
+          "votes": 248
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "MCDONALD, Ewan",
+      "ballotPapers": 902,
+      "flows": [
+        {
+          "to": "COLLARD, Peita",
+          "votes": 164
+        },
+        {
+          "to": "HOSKING, Brett",
+          "votes": 265
+        },
+        {
+          "to": "SMITH, Garner",
+          "votes": 324
+        },
+        {
+          "to": "GRUNDY, Christine",
+          "votes": 69
+        },
+        {
+          "to": "COOK, Zoe",
+          "votes": 80
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "COLLARD, Peita",
+      "ballotPapers": 1163,
+      "flows": [
+        {
+          "to": "HOSKING, Brett",
+          "votes": 467
+        },
+        {
+          "to": "SMITH, Garner",
+          "votes": 161
+        },
+        {
+          "to": "GRUNDY, Christine",
+          "votes": 161
+        },
+        {
+          "to": "COOK, Zoe",
+          "votes": 374
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "GRUNDY, Christine",
+      "ballotPapers": 2909,
+      "flows": [
+        {
+          "to": "HOSKING, Brett",
+          "votes": 899
+        },
+        {
+          "to": "SMITH, Garner",
+          "votes": 138
+        },
+        {
+          "to": "COOK, Zoe",
+          "votes": 1872
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "COOK, Zoe",
+      "ballotPapers": 4984,
+      "flows": [
+        {
+          "to": "HOSKING, Brett",
+          "votes": 4260
+        },
+        {
+          "to": "SMITH, Garner",
+          "votes": 724
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        999,
+        16092,
+        902,
+        18507,
+        2679,
+        0,
+        2658
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1163,
+        16357,
+        0,
+        18831,
+        2748,
+        0,
+        2738
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        16824,
+        0,
+        18992,
+        2909,
+        0,
+        3112
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        17723,
+        0,
+        19130,
+        0,
+        0,
+        4984
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    21983,
+    0,
+    19854,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 41837,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "HOSKING, Brett",
+      "votes": 21983
+    },
+    {
+      "candidate": "SMITH, Garner",
+      "votes": 19854
+    }
+  ]
+}

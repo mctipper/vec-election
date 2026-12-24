@@ -1,0 +1,231 @@
+{
+  "electorate": "Albert Park",
+  "scrapedAt": "2026-12-19T21:02:00.614Z",
+  "candidates": [
+    {
+      "name": "DRAGWIDGE, Georgie",
+      "party": "Independent"
+    },
+    {
+      "name": "SEMMENS, Sonya",
+      "party": "The Greens"
+    },
+    {
+      "name": "COOK, Andrew",
+      "party": "Liberal"
+    },
+    {
+      "name": "TAYLOR, Nina",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "KING, Adrian William",
+      "party": "Independent"
+    },
+    {
+      "name": "LINDRUM, Tam",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "BOLGER, Colleen",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    2332,
+    9811,
+    16050,
+    7497,
+    811,
+    4312,
+    1796
+  ],
+  "totalFirstPreferences": 42609,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "KING, Adrian William",
+      "ballotPapers": 811,
+      "flows": [
+        {
+          "to": "DRAGWIDGE, Georgie",
+          "votes": 318
+        },
+        {
+          "to": "SEMMENS, Sonya",
+          "votes": 120
+        },
+        {
+          "to": "COOK, Andrew",
+          "votes": 198
+        },
+        {
+          "to": "TAYLOR, Nina",
+          "votes": 70
+        },
+        {
+          "to": "LINDRUM, Tam",
+          "votes": 74
+        },
+        {
+          "to": "BOLGER, Colleen",
+          "votes": 31
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "BOLGER, Colleen",
+      "ballotPapers": 1827,
+      "flows": [
+        {
+          "to": "DRAGWIDGE, Georgie",
+          "votes": 162
+        },
+        {
+          "to": "SEMMENS, Sonya",
+          "votes": 1449
+        },
+        {
+          "to": "COOK, Andrew",
+          "votes": 34
+        },
+        {
+          "to": "TAYLOR, Nina",
+          "votes": 145
+        },
+        {
+          "to": "LINDRUM, Tam",
+          "votes": 37
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "DRAGWIDGE, Georgie",
+      "ballotPapers": 2812,
+      "flows": [
+        {
+          "to": "SEMMENS, Sonya",
+          "votes": 1445
+        },
+        {
+          "to": "COOK, Andrew",
+          "votes": 675
+        },
+        {
+          "to": "TAYLOR, Nina",
+          "votes": 520
+        },
+        {
+          "to": "LINDRUM, Tam",
+          "votes": 172
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "LINDRUM, Tam",
+      "ballotPapers": 4595,
+      "flows": [
+        {
+          "to": "SEMMENS, Sonya",
+          "votes": 557
+        },
+        {
+          "to": "COOK, Andrew",
+          "votes": 3786
+        },
+        {
+          "to": "TAYLOR, Nina",
+          "votes": 252
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "TAYLOR, Nina",
+      "ballotPapers": 8484,
+      "flows": [
+        {
+          "to": "SEMMENS, Sonya",
+          "votes": 7036
+        },
+        {
+          "to": "COOK, Andrew",
+          "votes": 1448
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        2650,
+        9931,
+        16248,
+        7567,
+        0,
+        4386,
+        1827
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        2812,
+        11380,
+        16282,
+        7712,
+        0,
+        4423,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        12825,
+        16957,
+        8232,
+        0,
+        4595,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        13382,
+        20743,
+        8484,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    20418,
+    22191,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 42609,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "SEMMENS, Sonya",
+      "votes": 20418
+    },
+    {
+      "candidate": "COOK, Andrew",
+      "votes": 22191
+    }
+  ]
+}

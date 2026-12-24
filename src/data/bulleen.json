@@ -1,0 +1,289 @@
+{
+  "electorate": "Bulleen",
+  "scrapedAt": "2026-12-19T20:59:12.537Z",
+  "candidates": [
+    {
+      "name": "RUBLEE, Greg",
+      "party": "Independent"
+    },
+    {
+      "name": "LIGHTBODY, Tomas",
+      "party": "The Greens"
+    },
+    {
+      "name": "HARVEY, Bradley",
+      "party": "Family First"
+    },
+    {
+      "name": "GUY, Matthew",
+      "party": "Liberal"
+    },
+    {
+      "name": "PALIOURAS, Amanda",
+      "party": "Independent"
+    },
+    {
+      "name": "TAFIDIS, Dimitrios",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "DALE, Tim",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "ATHARI, Mahdi",
+      "party": "One Nation Victoria"
+    }
+  ],
+  "firstPreferences": [
+    927,
+    5456,
+    656,
+    23852,
+    406,
+    1058,
+    6538,
+    5607
+  ],
+  "totalFirstPreferences": 44500,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "PALIOURAS, Amanda",
+      "ballotPapers": 406,
+      "flows": [
+        {
+          "to": "RUBLEE, Greg",
+          "votes": 173
+        },
+        {
+          "to": "LIGHTBODY, Tomas",
+          "votes": 18
+        },
+        {
+          "to": "HARVEY, Bradley",
+          "votes": 29
+        },
+        {
+          "to": "GUY, Matthew",
+          "votes": 98
+        },
+        {
+          "to": "TAFIDIS, Dimitrios",
+          "votes": 49
+        },
+        {
+          "to": "DALE, Tim",
+          "votes": 20
+        },
+        {
+          "to": "ATHARI, Mahdi",
+          "votes": 19
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "HARVEY, Bradley",
+      "ballotPapers": 685,
+      "flows": [
+        {
+          "to": "RUBLEE, Greg",
+          "votes": 76
+        },
+        {
+          "to": "LIGHTBODY, Tomas",
+          "votes": 126
+        },
+        {
+          "to": "GUY, Matthew",
+          "votes": 213
+        },
+        {
+          "to": "TAFIDIS, Dimitrios",
+          "votes": 32
+        },
+        {
+          "to": "DALE, Tim",
+          "votes": 60
+        },
+        {
+          "to": "ATHARI, Mahdi",
+          "votes": 178
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "TAFIDIS, Dimitrios",
+      "ballotPapers": 1139,
+      "flows": [
+        {
+          "to": "RUBLEE, Greg",
+          "votes": 120
+        },
+        {
+          "to": "LIGHTBODY, Tomas",
+          "votes": 750
+        },
+        {
+          "to": "GUY, Matthew",
+          "votes": 107
+        },
+        {
+          "to": "DALE, Tim",
+          "votes": 126
+        },
+        {
+          "to": "ATHARI, Mahdi",
+          "votes": 36
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "RUBLEE, Greg",
+      "ballotPapers": 1296,
+      "flows": [
+        {
+          "to": "LIGHTBODY, Tomas",
+          "votes": 737
+        },
+        {
+          "to": "GUY, Matthew",
+          "votes": 280
+        },
+        {
+          "to": "DALE, Tim",
+          "votes": 188
+        },
+        {
+          "to": "ATHARI, Mahdi",
+          "votes": 91
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "ATHARI, Mahdi",
+      "ballotPapers": 5931,
+      "flows": [
+        {
+          "to": "LIGHTBODY, Tomas",
+          "votes": 572
+        },
+        {
+          "to": "GUY, Matthew",
+          "votes": 5052
+        },
+        {
+          "to": "DALE, Tim",
+          "votes": 307
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "DALE, Tim",
+      "ballotPapers": 7239,
+      "flows": [
+        {
+          "to": "LIGHTBODY, Tomas",
+          "votes": 5521
+        },
+        {
+          "to": "GUY, Matthew",
+          "votes": 1718
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1100,
+        5474,
+        685,
+        23950,
+        0,
+        1107,
+        6558,
+        5626
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1176,
+        5600,
+        0,
+        24163,
+        0,
+        1139,
+        6618,
+        5804
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        1296,
+        6350,
+        0,
+        24270,
+        0,
+        0,
+        6744,
+        5840
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        7087,
+        0,
+        24550,
+        0,
+        0,
+        6932,
+        5931
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        7659,
+        0,
+        29602,
+        0,
+        0,
+        7239,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    13180,
+    0,
+    31320,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 44500,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "LIGHTBODY, Tomas",
+      "votes": 13180
+    },
+    {
+      "candidate": "GUY, Matthew",
+      "votes": 31320
+    }
+  ]
+}

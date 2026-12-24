@@ -1,0 +1,289 @@
+{
+  "electorate": "Bellarine",
+  "scrapedAt": "2026-12-19T20:59:04.141Z",
+  "candidates": [
+    {
+      "name": "WHITEHEAD, Callum",
+      "party": "Liberal"
+    },
+    {
+      "name": "MARCHANT, Alison",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "MCRAE, Ross",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "KEOGH, Ronan",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "LOCKHART, Kate",
+      "party": "Independent"
+    },
+    {
+      "name": "MANUELL, Guy",
+      "party": "Family First"
+    },
+    {
+      "name": "WILLIAMS, Dom",
+      "party": "Socialist Alliance"
+    },
+    {
+      "name": "POPE, Mitch",
+      "party": "The Greens"
+    }
+  ],
+  "firstPreferences": [
+    19292,
+    11792,
+    10069,
+    637,
+    1227,
+    682,
+    218,
+    9121
+  ],
+  "totalFirstPreferences": 53038,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "WILLIAMS, Dom",
+      "ballotPapers": 218,
+      "flows": [
+        {
+          "to": "WHITEHEAD, Callum",
+          "votes": 4
+        },
+        {
+          "to": "MARCHANT, Alison",
+          "votes": 18
+        },
+        {
+          "to": "MCRAE, Ross",
+          "votes": 5
+        },
+        {
+          "to": "KEOGH, Ronan",
+          "votes": 92
+        },
+        {
+          "to": "LOCKHART, Kate",
+          "votes": 13
+        },
+        {
+          "to": "MANUELL, Guy",
+          "votes": 17
+        },
+        {
+          "to": "POPE, Mitch",
+          "votes": 69
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "MANUELL, Guy",
+      "ballotPapers": 699,
+      "flows": [
+        {
+          "to": "WHITEHEAD, Callum",
+          "votes": 114
+        },
+        {
+          "to": "MARCHANT, Alison",
+          "votes": 49
+        },
+        {
+          "to": "MCRAE, Ross",
+          "votes": 308
+        },
+        {
+          "to": "KEOGH, Ronan",
+          "votes": 37
+        },
+        {
+          "to": "LOCKHART, Kate",
+          "votes": 65
+        },
+        {
+          "to": "POPE, Mitch",
+          "votes": 126
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "KEOGH, Ronan",
+      "ballotPapers": 766,
+      "flows": [
+        {
+          "to": "WHITEHEAD, Callum",
+          "votes": 29
+        },
+        {
+          "to": "MARCHANT, Alison",
+          "votes": 56
+        },
+        {
+          "to": "MCRAE, Ross",
+          "votes": 32
+        },
+        {
+          "to": "LOCKHART, Kate",
+          "votes": 93
+        },
+        {
+          "to": "POPE, Mitch",
+          "votes": 556
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "LOCKHART, Kate",
+      "ballotPapers": 1398,
+      "flows": [
+        {
+          "to": "WHITEHEAD, Callum",
+          "votes": 235
+        },
+        {
+          "to": "MARCHANT, Alison",
+          "votes": 244
+        },
+        {
+          "to": "MCRAE, Ross",
+          "votes": 125
+        },
+        {
+          "to": "POPE, Mitch",
+          "votes": 794
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "MCRAE, Ross",
+      "ballotPapers": 10539,
+      "flows": [
+        {
+          "to": "WHITEHEAD, Callum",
+          "votes": 8666
+        },
+        {
+          "to": "MARCHANT, Alison",
+          "votes": 599
+        },
+        {
+          "to": "POPE, Mitch",
+          "votes": 1274
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "POPE, Mitch",
+      "ballotPapers": 11940,
+      "flows": [
+        {
+          "to": "WHITEHEAD, Callum",
+          "votes": 3061
+        },
+        {
+          "to": "MARCHANT, Alison",
+          "votes": 8879
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        19296,
+        11810,
+        10074,
+        729,
+        1240,
+        699,
+        0,
+        9190
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        19410,
+        11859,
+        10382,
+        766,
+        1305,
+        0,
+        0,
+        9316
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        19439,
+        11915,
+        10414,
+        0,
+        1398,
+        0,
+        0,
+        9872
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        19674,
+        12159,
+        10539,
+        0,
+        0,
+        0,
+        0,
+        10666
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        28340,
+        12758,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11940
+      ]
+    }
+  ],
+  "finalTotals": [
+    31401,
+    21637,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 53038,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "WHITEHEAD, Callum",
+      "votes": 31401
+    },
+    {
+      "candidate": "MARCHANT, Alison",
+      "votes": 21637
+    }
+  ]
+}

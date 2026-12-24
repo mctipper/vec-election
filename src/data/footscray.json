@@ -1,0 +1,859 @@
+{
+  "electorate": "Footscray",
+  "scrapedAt": "2026-12-19T20:59:24.225Z",
+  "candidates": [
+    {
+      "name": "DINH, Hai",
+      "party": "Independent"
+    },
+    {
+      "name": "PEREYRA, Elena",
+      "party": "The Greens"
+    },
+    {
+      "name": "NGUYEN, Minh Quan",
+      "party": "The West Party"
+    },
+    {
+      "name": "FELATE, Andualem",
+      "party": "The Republican"
+    },
+    {
+      "name": "HESS, Kristina",
+      "party": "I'm Voting to Avoid the Fine"
+    },
+    {
+      "name": "LOPEZ, Alexander",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "LEWIS, Daniel",
+      "party": "Free Palestine"
+    },
+    {
+      "name": "IBRAHIM, Marcus",
+      "party": "Independent"
+    },
+    {
+      "name": "FLORES, Ana",
+      "party": "Family First"
+    },
+    {
+      "name": "HALL, Katie",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "MARSH, Jess",
+      "party": "Independent"
+    },
+    {
+      "name": "CALDER, Daryle",
+      "party": "Climate Action Now"
+    },
+    {
+      "name": "CUMMING, Catherine",
+      "party": "Independent"
+    },
+    {
+      "name": "CHANG, Tim",
+      "party": "Liberal"
+    },
+    {
+      "name": "DUFF, Jasmine",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    793,
+    10280,
+    698,
+    95,
+    212,
+    3813,
+    170,
+    87,
+    369,
+    9105,
+    2138,
+    86,
+    360,
+    8057,
+    5840
+  ],
+  "totalFirstPreferences": 42103,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "CALDER, Daryle",
+      "ballotPapers": 86,
+      "flows": [
+        {
+          "to": "DINH, Hai",
+          "votes": 2
+        },
+        {
+          "to": "PEREYRA, Elena",
+          "votes": 27
+        },
+        {
+          "to": "NGUYEN, Minh Quan",
+          "votes": 2
+        },
+        {
+          "to": "FELATE, Andualem",
+          "votes": 2
+        },
+        {
+          "to": "HESS, Kristina",
+          "votes": 4
+        },
+        {
+          "to": "LOPEZ, Alexander",
+          "votes": 3
+        },
+        {
+          "to": "LEWIS, Daniel",
+          "votes": 3
+        },
+        {
+          "to": "FLORES, Ana",
+          "votes": 6
+        },
+        {
+          "to": "HALL, Katie",
+          "votes": 9
+        },
+        {
+          "to": "MARSH, Jess",
+          "votes": 3
+        },
+        {
+          "to": "CUMMING, Catherine",
+          "votes": 12
+        },
+        {
+          "to": "CHANG, Tim",
+          "votes": 7
+        },
+        {
+          "to": "DUFF, Jasmine",
+          "votes": 6
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "IBRAHIM, Marcus",
+      "ballotPapers": 87,
+      "flows": [
+        {
+          "to": "DINH, Hai",
+          "votes": 7
+        },
+        {
+          "to": "PEREYRA, Elena",
+          "votes": 7
+        },
+        {
+          "to": "NGUYEN, Minh Quan",
+          "votes": 7
+        },
+        {
+          "to": "FELATE, Andualem",
+          "votes": 2
+        },
+        {
+          "to": "HESS, Kristina",
+          "votes": 5
+        },
+        {
+          "to": "LOPEZ, Alexander",
+          "votes": 4
+        },
+        {
+          "to": "LEWIS, Daniel",
+          "votes": 14
+        },
+        {
+          "to": "FLORES, Ana",
+          "votes": 7
+        },
+        {
+          "to": "HALL, Katie",
+          "votes": 10
+        },
+        {
+          "to": "MARSH, Jess",
+          "votes": 13
+        },
+        {
+          "to": "CUMMING, Catherine",
+          "votes": 1
+        },
+        {
+          "to": "CHANG, Tim",
+          "votes": 4
+        },
+        {
+          "to": "DUFF, Jasmine",
+          "votes": 6
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "FELATE, Andualem",
+      "ballotPapers": 99,
+      "flows": [
+        {
+          "to": "DINH, Hai",
+          "votes": 11
+        },
+        {
+          "to": "PEREYRA, Elena",
+          "votes": 11
+        },
+        {
+          "to": "NGUYEN, Minh Quan",
+          "votes": 15
+        },
+        {
+          "to": "HESS, Kristina",
+          "votes": 8
+        },
+        {
+          "to": "LOPEZ, Alexander",
+          "votes": 9
+        },
+        {
+          "to": "LEWIS, Daniel",
+          "votes": 6
+        },
+        {
+          "to": "FLORES, Ana",
+          "votes": 4
+        },
+        {
+          "to": "HALL, Katie",
+          "votes": 17
+        },
+        {
+          "to": "MARSH, Jess",
+          "votes": 1
+        },
+        {
+          "to": "CUMMING, Catherine",
+          "votes": 2
+        },
+        {
+          "to": "CHANG, Tim",
+          "votes": 9
+        },
+        {
+          "to": "DUFF, Jasmine",
+          "votes": 6
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "LEWIS, Daniel",
+      "ballotPapers": 193,
+      "flows": [
+        {
+          "to": "DINH, Hai",
+          "votes": 6
+        },
+        {
+          "to": "PEREYRA, Elena",
+          "votes": 38
+        },
+        {
+          "to": "NGUYEN, Minh Quan",
+          "votes": 10
+        },
+        {
+          "to": "HESS, Kristina",
+          "votes": 21
+        },
+        {
+          "to": "LOPEZ, Alexander",
+          "votes": 22
+        },
+        {
+          "to": "FLORES, Ana",
+          "votes": 23
+        },
+        {
+          "to": "HALL, Katie",
+          "votes": 28
+        },
+        {
+          "to": "MARSH, Jess",
+          "votes": 6
+        },
+        {
+          "to": "CUMMING, Catherine",
+          "votes": 6
+        },
+        {
+          "to": "CHANG, Tim",
+          "votes": 14
+        },
+        {
+          "to": "DUFF, Jasmine",
+          "votes": 19
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "HESS, Kristina",
+      "ballotPapers": 250,
+      "flows": [
+        {
+          "to": "DINH, Hai",
+          "votes": 21
+        },
+        {
+          "to": "PEREYRA, Elena",
+          "votes": 44
+        },
+        {
+          "to": "NGUYEN, Minh Quan",
+          "votes": 41
+        },
+        {
+          "to": "LOPEZ, Alexander",
+          "votes": 31
+        },
+        {
+          "to": "FLORES, Ana",
+          "votes": 39
+        },
+        {
+          "to": "HALL, Katie",
+          "votes": 22
+        },
+        {
+          "to": "MARSH, Jess",
+          "votes": 5
+        },
+        {
+          "to": "CUMMING, Catherine",
+          "votes": 12
+        },
+        {
+          "to": "CHANG, Tim",
+          "votes": 18
+        },
+        {
+          "to": "DUFF, Jasmine",
+          "votes": 17
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "CUMMING, Catherine",
+      "ballotPapers": 393,
+      "flows": [
+        {
+          "to": "DINH, Hai",
+          "votes": 30
+        },
+        {
+          "to": "PEREYRA, Elena",
+          "votes": 37
+        },
+        {
+          "to": "NGUYEN, Minh Quan",
+          "votes": 23
+        },
+        {
+          "to": "LOPEZ, Alexander",
+          "votes": 89
+        },
+        {
+          "to": "FLORES, Ana",
+          "votes": 12
+        },
+        {
+          "to": "HALL, Katie",
+          "votes": 50
+        },
+        {
+          "to": "MARSH, Jess",
+          "votes": 62
+        },
+        {
+          "to": "CHANG, Tim",
+          "votes": 57
+        },
+        {
+          "to": "DUFF, Jasmine",
+          "votes": 33
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "FLORES, Ana",
+      "ballotPapers": 460,
+      "flows": [
+        {
+          "to": "DINH, Hai",
+          "votes": 27
+        },
+        {
+          "to": "PEREYRA, Elena",
+          "votes": 58
+        },
+        {
+          "to": "NGUYEN, Minh Quan",
+          "votes": 43
+        },
+        {
+          "to": "LOPEZ, Alexander",
+          "votes": 128
+        },
+        {
+          "to": "HALL, Katie",
+          "votes": 74
+        },
+        {
+          "to": "MARSH, Jess",
+          "votes": 26
+        },
+        {
+          "to": "CHANG, Tim",
+          "votes": 73
+        },
+        {
+          "to": "DUFF, Jasmine",
+          "votes": 31
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "NGUYEN, Minh Quan",
+      "ballotPapers": 839,
+      "flows": [
+        {
+          "to": "DINH, Hai",
+          "votes": 300
+        },
+        {
+          "to": "PEREYRA, Elena",
+          "votes": 158
+        },
+        {
+          "to": "LOPEZ, Alexander",
+          "votes": 65
+        },
+        {
+          "to": "HALL, Katie",
+          "votes": 99
+        },
+        {
+          "to": "MARSH, Jess",
+          "votes": 50
+        },
+        {
+          "to": "CHANG, Tim",
+          "votes": 119
+        },
+        {
+          "to": "DUFF, Jasmine",
+          "votes": 48
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "excluded": "DINH, Hai",
+      "ballotPapers": 1197,
+      "flows": [
+        {
+          "to": "PEREYRA, Elena",
+          "votes": 510
+        },
+        {
+          "to": "LOPEZ, Alexander",
+          "votes": 95
+        },
+        {
+          "to": "HALL, Katie",
+          "votes": 145
+        },
+        {
+          "to": "MARSH, Jess",
+          "votes": 157
+        },
+        {
+          "to": "CHANG, Tim",
+          "votes": 247
+        },
+        {
+          "to": "DUFF, Jasmine",
+          "votes": 43
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "excluded": "MARSH, Jess",
+      "ballotPapers": 2461,
+      "flows": [
+        {
+          "to": "PEREYRA, Elena",
+          "votes": 1077
+        },
+        {
+          "to": "LOPEZ, Alexander",
+          "votes": 50
+        },
+        {
+          "to": "HALL, Katie",
+          "votes": 449
+        },
+        {
+          "to": "CHANG, Tim",
+          "votes": 284
+        },
+        {
+          "to": "DUFF, Jasmine",
+          "votes": 601
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "excluded": "LOPEZ, Alexander",
+      "ballotPapers": 4309,
+      "flows": [
+        {
+          "to": "PEREYRA, Elena",
+          "votes": 530
+        },
+        {
+          "to": "HALL, Katie",
+          "votes": 358
+        },
+        {
+          "to": "CHANG, Tim",
+          "votes": 3127
+        },
+        {
+          "to": "DUFF, Jasmine",
+          "votes": 294
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "excluded": "DUFF, Jasmine",
+      "ballotPapers": 6944,
+      "flows": [
+        {
+          "to": "PEREYRA, Elena",
+          "votes": 5989
+        },
+        {
+          "to": "HALL, Katie",
+          "votes": 605
+        },
+        {
+          "to": "CHANG, Tim",
+          "votes": 350
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "excluded": "HALL, Katie",
+      "ballotPapers": 10971,
+      "flows": [
+        {
+          "to": "PEREYRA, Elena",
+          "votes": 8842
+        },
+        {
+          "to": "CHANG, Tim",
+          "votes": 2129
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        795,
+        10307,
+        700,
+        97,
+        216,
+        3816,
+        173,
+        87,
+        375,
+        9114,
+        2141,
+        0,
+        372,
+        8064,
+        5846
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        802,
+        10314,
+        707,
+        99,
+        221,
+        3820,
+        187,
+        0,
+        382,
+        9124,
+        2154,
+        0,
+        373,
+        8068,
+        5852
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        813,
+        10325,
+        722,
+        0,
+        229,
+        3829,
+        193,
+        0,
+        386,
+        9141,
+        2155,
+        0,
+        375,
+        8077,
+        5858
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        819,
+        10363,
+        732,
+        0,
+        250,
+        3851,
+        0,
+        0,
+        409,
+        9169,
+        2161,
+        0,
+        381,
+        8091,
+        5877
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        840,
+        10407,
+        773,
+        0,
+        0,
+        3882,
+        0,
+        0,
+        448,
+        9191,
+        2166,
+        0,
+        393,
+        8109,
+        5894
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        870,
+        10444,
+        796,
+        0,
+        0,
+        3971,
+        0,
+        0,
+        460,
+        9241,
+        2228,
+        0,
+        0,
+        8166,
+        5927
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        897,
+        10502,
+        839,
+        0,
+        0,
+        4099,
+        0,
+        0,
+        0,
+        9315,
+        2254,
+        0,
+        0,
+        8239,
+        5958
+      ]
+    },
+    {
+      "afterRound": 8,
+      "totals": [
+        1197,
+        10660,
+        0,
+        0,
+        0,
+        4164,
+        0,
+        0,
+        0,
+        9414,
+        2304,
+        0,
+        0,
+        8358,
+        6006
+      ]
+    },
+    {
+      "afterRound": 9,
+      "totals": [
+        0,
+        11170,
+        0,
+        0,
+        0,
+        4259,
+        0,
+        0,
+        0,
+        9559,
+        2461,
+        0,
+        0,
+        8605,
+        6049
+      ]
+    },
+    {
+      "afterRound": 10,
+      "totals": [
+        0,
+        12247,
+        0,
+        0,
+        0,
+        4309,
+        0,
+        0,
+        0,
+        10008,
+        0,
+        0,
+        0,
+        8889,
+        6650
+      ]
+    },
+    {
+      "afterRound": 11,
+      "totals": [
+        0,
+        12777,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10366,
+        0,
+        0,
+        0,
+        12016,
+        6944
+      ]
+    },
+    {
+      "afterRound": 12,
+      "totals": [
+        0,
+        18766,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10971,
+        0,
+        0,
+        0,
+        12366,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    27608,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    14495,
+    0
+  ],
+  "grandTotal": 42103,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "PEREYRA, Elena",
+      "votes": 27608
+    },
+    {
+      "candidate": "CHANG, Tim",
+      "votes": 14495
+    }
+  ]
+}

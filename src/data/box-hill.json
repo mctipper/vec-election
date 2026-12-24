@@ -1,0 +1,289 @@
+{
+  "electorate": "Box Hill",
+  "scrapedAt": "2026-12-19T20:59:08.947Z",
+  "candidates": [
+    {
+      "name": "QIN, Aaron",
+      "party": "The Greens"
+    },
+    {
+      "name": "CHEUNG, Heena",
+      "party": "Independent"
+    },
+    {
+      "name": "BAKER, Jamie",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "HOUGUET, Sally",
+      "party": "Liberal"
+    },
+    {
+      "name": "McGRATH, Sue-Ellen",
+      "party": "Labour DLP"
+    },
+    {
+      "name": "HAMER, Paul",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "AFAJ, Saravina",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "FAGG, Peter",
+      "party": "Family First"
+    }
+  ],
+  "firstPreferences": [
+    8084,
+    2077,
+    3971,
+    20375,
+    355,
+    9877,
+    1455,
+    838
+  ],
+  "totalFirstPreferences": 47032,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "McGRATH, Sue-Ellen",
+      "ballotPapers": 355,
+      "flows": [
+        {
+          "to": "QIN, Aaron",
+          "votes": 58
+        },
+        {
+          "to": "CHEUNG, Heena",
+          "votes": 9
+        },
+        {
+          "to": "BAKER, Jamie",
+          "votes": 36
+        },
+        {
+          "to": "HOUGUET, Sally",
+          "votes": 75
+        },
+        {
+          "to": "HAMER, Paul",
+          "votes": 123
+        },
+        {
+          "to": "AFAJ, Saravina",
+          "votes": 11
+        },
+        {
+          "to": "FAGG, Peter",
+          "votes": 43
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "FAGG, Peter",
+      "ballotPapers": 881,
+      "flows": [
+        {
+          "to": "QIN, Aaron",
+          "votes": 90
+        },
+        {
+          "to": "CHEUNG, Heena",
+          "votes": 135
+        },
+        {
+          "to": "BAKER, Jamie",
+          "votes": 289
+        },
+        {
+          "to": "HOUGUET, Sally",
+          "votes": 235
+        },
+        {
+          "to": "HAMER, Paul",
+          "votes": 75
+        },
+        {
+          "to": "AFAJ, Saravina",
+          "votes": 57
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "AFAJ, Saravina",
+      "ballotPapers": 1523,
+      "flows": [
+        {
+          "to": "QIN, Aaron",
+          "votes": 1078
+        },
+        {
+          "to": "CHEUNG, Heena",
+          "votes": 242
+        },
+        {
+          "to": "BAKER, Jamie",
+          "votes": 17
+        },
+        {
+          "to": "HOUGUET, Sally",
+          "votes": 42
+        },
+        {
+          "to": "HAMER, Paul",
+          "votes": 144
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "CHEUNG, Heena",
+      "ballotPapers": 2463,
+      "flows": [
+        {
+          "to": "QIN, Aaron",
+          "votes": 1593
+        },
+        {
+          "to": "BAKER, Jamie",
+          "votes": 140
+        },
+        {
+          "to": "HOUGUET, Sally",
+          "votes": 340
+        },
+        {
+          "to": "HAMER, Paul",
+          "votes": 390
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "BAKER, Jamie",
+      "ballotPapers": 4453,
+      "flows": [
+        {
+          "to": "QIN, Aaron",
+          "votes": 469
+        },
+        {
+          "to": "HOUGUET, Sally",
+          "votes": 3747
+        },
+        {
+          "to": "HAMER, Paul",
+          "votes": 237
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "HAMER, Paul",
+      "ballotPapers": 10846,
+      "flows": [
+        {
+          "to": "QIN, Aaron",
+          "votes": 8618
+        },
+        {
+          "to": "HOUGUET, Sally",
+          "votes": 2228
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        8142,
+        2086,
+        4007,
+        20450,
+        0,
+        10000,
+        1466,
+        881
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        8232,
+        2221,
+        4296,
+        20685,
+        0,
+        10075,
+        1523,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        9310,
+        2463,
+        4313,
+        20727,
+        0,
+        10219,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        10903,
+        0,
+        4453,
+        21067,
+        0,
+        10609,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        11372,
+        0,
+        0,
+        24814,
+        0,
+        10846,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    19990,
+    0,
+    0,
+    27042,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 47032,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "QIN, Aaron",
+      "votes": 19990
+    },
+    {
+      "candidate": "HOUGUET, Sally",
+      "votes": 27042
+    }
+  ]
+}

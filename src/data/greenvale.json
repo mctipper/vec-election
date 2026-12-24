@@ -1,0 +1,423 @@
+{
+  "electorate": "Greenvale",
+  "scrapedAt": "2026-12-19T20:59:29.018Z",
+  "candidates": [
+    {
+      "name": "SAID, Hassan",
+      "party": "Independent"
+    },
+    {
+      "name": "SMELOV, Kirill",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "MCGINNESS, Declan",
+      "party": "The Greens"
+    },
+    {
+      "name": "MOORE, Chris",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "ZOUGHAIB, Yehya",
+      "party": "Independent"
+    },
+    {
+      "name": "YOHANNA, Mazen",
+      "party": "Citizens Party"
+    },
+    {
+      "name": "TITHERIDGE, Michael",
+      "party": "Family First"
+    },
+    {
+      "name": "FURINA, Rosanna",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "OVEREND, Jim",
+      "party": "Liberal"
+    },
+    {
+      "name": "WALTERS, Iwan",
+      "party": "Australian Labor Party"
+    }
+  ],
+  "firstPreferences": [
+    2652,
+    2067,
+    4660,
+    10030,
+    614,
+    1016,
+    783,
+    479,
+    10698,
+    10084
+  ],
+  "totalFirstPreferences": 43083,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "FURINA, Rosanna",
+      "ballotPapers": 479,
+      "flows": [
+        {
+          "to": "SAID, Hassan",
+          "votes": 22
+        },
+        {
+          "to": "SMELOV, Kirill",
+          "votes": 36
+        },
+        {
+          "to": "MCGINNESS, Declan",
+          "votes": 92
+        },
+        {
+          "to": "MOORE, Chris",
+          "votes": 36
+        },
+        {
+          "to": "ZOUGHAIB, Yehya",
+          "votes": 16
+        },
+        {
+          "to": "YOHANNA, Mazen",
+          "votes": 32
+        },
+        {
+          "to": "TITHERIDGE, Michael",
+          "votes": 132
+        },
+        {
+          "to": "OVEREND, Jim",
+          "votes": 51
+        },
+        {
+          "to": "WALTERS, Iwan",
+          "votes": 62
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "ZOUGHAIB, Yehya",
+      "ballotPapers": 630,
+      "flows": [
+        {
+          "to": "SAID, Hassan",
+          "votes": 288
+        },
+        {
+          "to": "SMELOV, Kirill",
+          "votes": 20
+        },
+        {
+          "to": "MCGINNESS, Declan",
+          "votes": 49
+        },
+        {
+          "to": "MOORE, Chris",
+          "votes": 32
+        },
+        {
+          "to": "YOHANNA, Mazen",
+          "votes": 47
+        },
+        {
+          "to": "TITHERIDGE, Michael",
+          "votes": 30
+        },
+        {
+          "to": "OVEREND, Jim",
+          "votes": 125
+        },
+        {
+          "to": "WALTERS, Iwan",
+          "votes": 39
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "TITHERIDGE, Michael",
+      "ballotPapers": 945,
+      "flows": [
+        {
+          "to": "SAID, Hassan",
+          "votes": 61
+        },
+        {
+          "to": "SMELOV, Kirill",
+          "votes": 62
+        },
+        {
+          "to": "MCGINNESS, Declan",
+          "votes": 115
+        },
+        {
+          "to": "MOORE, Chris",
+          "votes": 235
+        },
+        {
+          "to": "YOHANNA, Mazen",
+          "votes": 185
+        },
+        {
+          "to": "OVEREND, Jim",
+          "votes": 173
+        },
+        {
+          "to": "WALTERS, Iwan",
+          "votes": 114
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "YOHANNA, Mazen",
+      "ballotPapers": 1280,
+      "flows": [
+        {
+          "to": "SAID, Hassan",
+          "votes": 181
+        },
+        {
+          "to": "SMELOV, Kirill",
+          "votes": 79
+        },
+        {
+          "to": "MCGINNESS, Declan",
+          "votes": 146
+        },
+        {
+          "to": "MOORE, Chris",
+          "votes": 334
+        },
+        {
+          "to": "OVEREND, Jim",
+          "votes": 277
+        },
+        {
+          "to": "WALTERS, Iwan",
+          "votes": 263
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "SMELOV, Kirill",
+      "ballotPapers": 2264,
+      "flows": [
+        {
+          "to": "SAID, Hassan",
+          "votes": 331
+        },
+        {
+          "to": "MCGINNESS, Declan",
+          "votes": 1437
+        },
+        {
+          "to": "MOORE, Chris",
+          "votes": 112
+        },
+        {
+          "to": "OVEREND, Jim",
+          "votes": 117
+        },
+        {
+          "to": "WALTERS, Iwan",
+          "votes": 267
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "SAID, Hassan",
+      "ballotPapers": 3535,
+      "flows": [
+        {
+          "to": "MCGINNESS, Declan",
+          "votes": 2286
+        },
+        {
+          "to": "MOORE, Chris",
+          "votes": 283
+        },
+        {
+          "to": "OVEREND, Jim",
+          "votes": 385
+        },
+        {
+          "to": "WALTERS, Iwan",
+          "votes": 581
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "MCGINNESS, Declan",
+      "ballotPapers": 8785,
+      "flows": [
+        {
+          "to": "MOORE, Chris",
+          "votes": 1409
+        },
+        {
+          "to": "OVEREND, Jim",
+          "votes": 1481
+        },
+        {
+          "to": "WALTERS, Iwan",
+          "votes": 5895
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "MOORE, Chris",
+      "ballotPapers": 12471,
+      "flows": [
+        {
+          "to": "OVEREND, Jim",
+          "votes": 10913
+        },
+        {
+          "to": "WALTERS, Iwan",
+          "votes": 1558
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        2674,
+        2103,
+        4752,
+        10066,
+        630,
+        1048,
+        915,
+        0,
+        10749,
+        10146
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        2962,
+        2123,
+        4801,
+        10098,
+        0,
+        1095,
+        945,
+        0,
+        10874,
+        10185
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        3023,
+        2185,
+        4916,
+        10333,
+        0,
+        1280,
+        0,
+        0,
+        11047,
+        10299
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        3204,
+        2264,
+        5062,
+        10667,
+        0,
+        0,
+        0,
+        0,
+        11324,
+        10562
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        3535,
+        0,
+        6499,
+        10779,
+        0,
+        0,
+        0,
+        0,
+        11441,
+        10829
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        0,
+        8785,
+        11062,
+        0,
+        0,
+        0,
+        0,
+        11826,
+        11410
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        0,
+        0,
+        12471,
+        0,
+        0,
+        0,
+        0,
+        13307,
+        17305
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    24220,
+    18863
+  ],
+  "grandTotal": 43083,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "OVEREND, Jim",
+      "votes": 24220
+    },
+    {
+      "candidate": "WALTERS, Iwan",
+      "votes": 18863
+    }
+  ]
+}

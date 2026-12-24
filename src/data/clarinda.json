@@ -1,0 +1,231 @@
+{
+  "electorate": "Clarinda",
+  "scrapedAt": "2026-12-19T20:59:15.844Z",
+  "candidates": [
+    {
+      "name": "ROCHE, Liam",
+      "party": "Libertarian (formerly Liberal Democrats)"
+    },
+    {
+      "name": "BOYD-EEDLE, Conor",
+      "party": "The Greens"
+    },
+    {
+      "name": "TAK, Meng Heang",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "MESSAGE, Kit",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "WHITE, Caroline",
+      "party": "Independent"
+    },
+    {
+      "name": "BAIN, Gavin",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "PAGANIS, John",
+      "party": "Liberal"
+    }
+  ],
+  "firstPreferences": [
+    821,
+    4966,
+    12386,
+    1005,
+    3247,
+    5976,
+    13926
+  ],
+  "totalFirstPreferences": 42327,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "ROCHE, Liam",
+      "ballotPapers": 821,
+      "flows": [
+        {
+          "to": "BOYD-EEDLE, Conor",
+          "votes": 315
+        },
+        {
+          "to": "TAK, Meng Heang",
+          "votes": 127
+        },
+        {
+          "to": "MESSAGE, Kit",
+          "votes": 42
+        },
+        {
+          "to": "WHITE, Caroline",
+          "votes": 78
+        },
+        {
+          "to": "BAIN, Gavin",
+          "votes": 109
+        },
+        {
+          "to": "PAGANIS, John",
+          "votes": 150
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "MESSAGE, Kit",
+      "ballotPapers": 1047,
+      "flows": [
+        {
+          "to": "BOYD-EEDLE, Conor",
+          "votes": 737
+        },
+        {
+          "to": "TAK, Meng Heang",
+          "votes": 127
+        },
+        {
+          "to": "WHITE, Caroline",
+          "votes": 112
+        },
+        {
+          "to": "BAIN, Gavin",
+          "votes": 37
+        },
+        {
+          "to": "PAGANIS, John",
+          "votes": 34
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "WHITE, Caroline",
+      "ballotPapers": 3437,
+      "flows": [
+        {
+          "to": "BOYD-EEDLE, Conor",
+          "votes": 629
+        },
+        {
+          "to": "TAK, Meng Heang",
+          "votes": 534
+        },
+        {
+          "to": "BAIN, Gavin",
+          "votes": 620
+        },
+        {
+          "to": "PAGANIS, John",
+          "votes": 1654
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "BOYD-EEDLE, Conor",
+      "ballotPapers": 6647,
+      "flows": [
+        {
+          "to": "TAK, Meng Heang",
+          "votes": 5603
+        },
+        {
+          "to": "BAIN, Gavin",
+          "votes": 384
+        },
+        {
+          "to": "PAGANIS, John",
+          "votes": 660
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "BAIN, Gavin",
+      "ballotPapers": 7126,
+      "flows": [
+        {
+          "to": "TAK, Meng Heang",
+          "votes": 951
+        },
+        {
+          "to": "PAGANIS, John",
+          "votes": 6175
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        0,
+        5281,
+        12513,
+        1047,
+        3325,
+        6085,
+        14076
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        0,
+        6018,
+        12640,
+        0,
+        3437,
+        6122,
+        14110
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        6647,
+        13174,
+        0,
+        0,
+        6742,
+        15764
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        0,
+        18777,
+        0,
+        0,
+        7126,
+        16424
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    19728,
+    0,
+    0,
+    0,
+    22599
+  ],
+  "grandTotal": 42327,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "TAK, Meng Heang",
+      "votes": 19728
+    },
+    {
+      "candidate": "PAGANIS, John",
+      "votes": 22599
+    }
+  ]
+}

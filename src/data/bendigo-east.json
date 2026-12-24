@@ -1,0 +1,353 @@
+{
+  "electorate": "Bendigo East",
+  "scrapedAt": "2026-12-19T20:59:05.782Z",
+  "candidates": [
+    {
+      "name": "JOHN, Des",
+      "party": "Family First"
+    },
+    {
+      "name": "DUNN, Bonnie",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "NORSEN, Denali",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "HAWKEN, Cheryl",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "LETHLEAN, Andrew",
+      "party": "The Nationals"
+    },
+    {
+      "name": "WRIGHT, Liz",
+      "party": "Independent"
+    },
+    {
+      "name": "HOSKINS, Kristie",
+      "party": "Independent"
+    },
+    {
+      "name": "RICKWOOD, Tim",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "TOLHURST, Michael",
+      "party": "The Greens"
+    }
+  ],
+  "firstPreferences": [
+    1435,
+    1338,
+    1204,
+    10804,
+    18705,
+    892,
+    238,
+    8216,
+    5944
+  ],
+  "totalFirstPreferences": 48776,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "HOSKINS, Kristie",
+      "ballotPapers": 238,
+      "flows": [
+        {
+          "to": "JOHN, Des",
+          "votes": 12
+        },
+        {
+          "to": "DUNN, Bonnie",
+          "votes": 8
+        },
+        {
+          "to": "NORSEN, Denali",
+          "votes": 4
+        },
+        {
+          "to": "HAWKEN, Cheryl",
+          "votes": 11
+        },
+        {
+          "to": "LETHLEAN, Andrew",
+          "votes": 17
+        },
+        {
+          "to": "WRIGHT, Liz",
+          "votes": 159
+        },
+        {
+          "to": "RICKWOOD, Tim",
+          "votes": 14
+        },
+        {
+          "to": "TOLHURST, Michael",
+          "votes": 13
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "WRIGHT, Liz",
+      "ballotPapers": 1051,
+      "flows": [
+        {
+          "to": "JOHN, Des",
+          "votes": 83
+        },
+        {
+          "to": "DUNN, Bonnie",
+          "votes": 144
+        },
+        {
+          "to": "NORSEN, Denali",
+          "votes": 122
+        },
+        {
+          "to": "HAWKEN, Cheryl",
+          "votes": 59
+        },
+        {
+          "to": "LETHLEAN, Andrew",
+          "votes": 222
+        },
+        {
+          "to": "RICKWOOD, Tim",
+          "votes": 170
+        },
+        {
+          "to": "TOLHURST, Michael",
+          "votes": 251
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "NORSEN, Denali",
+      "ballotPapers": 1330,
+      "flows": [
+        {
+          "to": "JOHN, Des",
+          "votes": 48
+        },
+        {
+          "to": "DUNN, Bonnie",
+          "votes": 260
+        },
+        {
+          "to": "HAWKEN, Cheryl",
+          "votes": 23
+        },
+        {
+          "to": "LETHLEAN, Andrew",
+          "votes": 53
+        },
+        {
+          "to": "RICKWOOD, Tim",
+          "votes": 101
+        },
+        {
+          "to": "TOLHURST, Michael",
+          "votes": 845
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "JOHN, Des",
+      "ballotPapers": 1578,
+      "flows": [
+        {
+          "to": "DUNN, Bonnie",
+          "votes": 507
+        },
+        {
+          "to": "HAWKEN, Cheryl",
+          "votes": 541
+        },
+        {
+          "to": "LETHLEAN, Andrew",
+          "votes": 277
+        },
+        {
+          "to": "RICKWOOD, Tim",
+          "votes": 123
+        },
+        {
+          "to": "TOLHURST, Michael",
+          "votes": 130
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "DUNN, Bonnie",
+      "ballotPapers": 2257,
+      "flows": [
+        {
+          "to": "HAWKEN, Cheryl",
+          "votes": 540
+        },
+        {
+          "to": "LETHLEAN, Andrew",
+          "votes": 336
+        },
+        {
+          "to": "RICKWOOD, Tim",
+          "votes": 294
+        },
+        {
+          "to": "TOLHURST, Michael",
+          "votes": 1087
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "TOLHURST, Michael",
+      "ballotPapers": 8270,
+      "flows": [
+        {
+          "to": "HAWKEN, Cheryl",
+          "votes": 473
+        },
+        {
+          "to": "LETHLEAN, Andrew",
+          "votes": 1446
+        },
+        {
+          "to": "RICKWOOD, Tim",
+          "votes": 6351
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "HAWKEN, Cheryl",
+      "ballotPapers": 12451,
+      "flows": [
+        {
+          "to": "LETHLEAN, Andrew",
+          "votes": 11460
+        },
+        {
+          "to": "RICKWOOD, Tim",
+          "votes": 991
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        1447,
+        1346,
+        1208,
+        10815,
+        18722,
+        1051,
+        0,
+        8230,
+        5957
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        1530,
+        1490,
+        1330,
+        10874,
+        18944,
+        0,
+        0,
+        8400,
+        6208
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        1578,
+        1750,
+        0,
+        10897,
+        18997,
+        0,
+        0,
+        8501,
+        7053
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        2257,
+        0,
+        11438,
+        19274,
+        0,
+        0,
+        8624,
+        7183
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        0,
+        0,
+        11978,
+        19610,
+        0,
+        0,
+        8918,
+        8270
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        0,
+        0,
+        12451,
+        21056,
+        0,
+        0,
+        15269,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    0,
+    0,
+    0,
+    32516,
+    0,
+    0,
+    16260,
+    0
+  ],
+  "grandTotal": 48776,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "LETHLEAN, Andrew",
+      "votes": 32516
+    },
+    {
+      "candidate": "RICKWOOD, Tim",
+      "votes": 16260
+    }
+  ]
+}

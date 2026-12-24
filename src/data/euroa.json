@@ -1,0 +1,231 @@
+{
+  "electorate": "Euroa",
+  "scrapedAt": "2026-12-19T20:59:22.773Z",
+  "candidates": [
+    {
+      "name": "CLEELAND, Annabelle",
+      "party": "The Nationals"
+    },
+    {
+      "name": "TAOUK, Moussa",
+      "party": "Family First"
+    },
+    {
+      "name": "REGAN, Alysia",
+      "party": "The Greens"
+    },
+    {
+      "name": "KELLY, Karina",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "KELLY, Julian",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "CAMPBELL, Steve",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "LYLE, Zoe",
+      "party": "Victorian Socialists"
+    }
+  ],
+  "firstPreferences": [
+    20107,
+    763,
+    3438,
+    1000,
+    4463,
+    15643,
+    897
+  ],
+  "totalFirstPreferences": 46311,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "TAOUK, Moussa",
+      "ballotPapers": 763,
+      "flows": [
+        {
+          "to": "CLEELAND, Annabelle",
+          "votes": 207
+        },
+        {
+          "to": "REGAN, Alysia",
+          "votes": 100
+        },
+        {
+          "to": "KELLY, Karina",
+          "votes": 127
+        },
+        {
+          "to": "KELLY, Julian",
+          "votes": 43
+        },
+        {
+          "to": "CAMPBELL, Steve",
+          "votes": 254
+        },
+        {
+          "to": "LYLE, Zoe",
+          "votes": 32
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "LYLE, Zoe",
+      "ballotPapers": 929,
+      "flows": [
+        {
+          "to": "CLEELAND, Annabelle",
+          "votes": 71
+        },
+        {
+          "to": "REGAN, Alysia",
+          "votes": 464
+        },
+        {
+          "to": "KELLY, Karina",
+          "votes": 233
+        },
+        {
+          "to": "KELLY, Julian",
+          "votes": 104
+        },
+        {
+          "to": "CAMPBELL, Steve",
+          "votes": 57
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "KELLY, Karina",
+      "ballotPapers": 1360,
+      "flows": [
+        {
+          "to": "CLEELAND, Annabelle",
+          "votes": 267
+        },
+        {
+          "to": "REGAN, Alysia",
+          "votes": 735
+        },
+        {
+          "to": "KELLY, Julian",
+          "votes": 158
+        },
+        {
+          "to": "CAMPBELL, Steve",
+          "votes": 200
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "REGAN, Alysia",
+      "ballotPapers": 4737,
+      "flows": [
+        {
+          "to": "CLEELAND, Annabelle",
+          "votes": 1347
+        },
+        {
+          "to": "KELLY, Julian",
+          "votes": 3112
+        },
+        {
+          "to": "CAMPBELL, Steve",
+          "votes": 278
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "KELLY, Julian",
+      "ballotPapers": 7880,
+      "flows": [
+        {
+          "to": "CLEELAND, Annabelle",
+          "votes": 7005
+        },
+        {
+          "to": "CAMPBELL, Steve",
+          "votes": 875
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        20314,
+        0,
+        3538,
+        1127,
+        4506,
+        15897,
+        929
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        20385,
+        0,
+        4002,
+        1360,
+        4610,
+        15954,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        20652,
+        0,
+        4737,
+        0,
+        4768,
+        16154,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        21999,
+        0,
+        0,
+        0,
+        7880,
+        16432,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    29004,
+    0,
+    0,
+    0,
+    0,
+    17307,
+    0
+  ],
+  "grandTotal": 46311,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "CLEELAND, Annabelle",
+      "votes": 29004
+    },
+    {
+      "candidate": "CAMPBELL, Steve",
+      "votes": 17307
+    }
+  ]
+}

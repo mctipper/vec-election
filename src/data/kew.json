@@ -1,0 +1,415 @@
+{
+  "electorate": "Kew",
+  "scrapedAt": "2026-12-19T20:59:32.910Z",
+  "candidates": [
+    {
+      "name": "LIANG, Man",
+      "party": "Independent"
+    },
+    {
+      "name": "TORNEY, Sophie",
+      "party": "Independent"
+    },
+    {
+      "name": "CARTER, Jackie",
+      "party": "The Greens"
+    },
+    {
+      "name": "SUN, David",
+      "party": "Australian Labor Party"
+    },
+    {
+      "name": "LAIRD, David",
+      "party": "One Nation Victoria"
+    },
+    {
+      "name": "LINCOLNE, Samantha",
+      "party": "Victorian Socialists"
+    },
+    {
+      "name": "WILSON, Jess",
+      "party": "Liberal"
+    },
+    {
+      "name": "SEELEY, Ann",
+      "party": "Family First"
+    },
+    {
+      "name": "HALES, Juliet",
+      "party": "Animal Justice Party"
+    },
+    {
+      "name": "DAVIS, Finlay",
+      "party": "Independent"
+    }
+  ],
+  "firstPreferences": [
+    285,
+    9619,
+    3596,
+    2901,
+    2483,
+    963,
+    24571,
+    331,
+    322,
+    75
+  ],
+  "totalFirstPreferences": 45146,
+  "rounds": [
+    {
+      "order": 1,
+      "excluded": "DAVIS, Finlay",
+      "ballotPapers": 75,
+      "flows": [
+        {
+          "to": "LIANG, Man",
+          "votes": 14
+        },
+        {
+          "to": "TORNEY, Sophie",
+          "votes": 17
+        },
+        {
+          "to": "CARTER, Jackie",
+          "votes": 4
+        },
+        {
+          "to": "LAIRD, David",
+          "votes": 6
+        },
+        {
+          "to": "WILSON, Jess",
+          "votes": 6
+        },
+        {
+          "to": "SEELEY, Ann",
+          "votes": 11
+        },
+        {
+          "to": "HALES, Juliet",
+          "votes": 17
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "excluded": "LIANG, Man",
+      "ballotPapers": 299,
+      "flows": [
+        {
+          "to": "TORNEY, Sophie",
+          "votes": 190
+        },
+        {
+          "to": "CARTER, Jackie",
+          "votes": 29
+        },
+        {
+          "to": "SUN, David",
+          "votes": 28
+        },
+        {
+          "to": "LAIRD, David",
+          "votes": 5
+        },
+        {
+          "to": "LINCOLNE, Samantha",
+          "votes": 6
+        },
+        {
+          "to": "WILSON, Jess",
+          "votes": 26
+        },
+        {
+          "to": "SEELEY, Ann",
+          "votes": 8
+        },
+        {
+          "to": "HALES, Juliet",
+          "votes": 7
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "excluded": "HALES, Juliet",
+      "ballotPapers": 346,
+      "flows": [
+        {
+          "to": "TORNEY, Sophie",
+          "votes": 74
+        },
+        {
+          "to": "CARTER, Jackie",
+          "votes": 126
+        },
+        {
+          "to": "SUN, David",
+          "votes": 20
+        },
+        {
+          "to": "LAIRD, David",
+          "votes": 8
+        },
+        {
+          "to": "LINCOLNE, Samantha",
+          "votes": 37
+        },
+        {
+          "to": "WILSON, Jess",
+          "votes": 33
+        },
+        {
+          "to": "SEELEY, Ann",
+          "votes": 48
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "excluded": "SEELEY, Ann",
+      "ballotPapers": 398,
+      "flows": [
+        {
+          "to": "TORNEY, Sophie",
+          "votes": 43
+        },
+        {
+          "to": "CARTER, Jackie",
+          "votes": 38
+        },
+        {
+          "to": "SUN, David",
+          "votes": 17
+        },
+        {
+          "to": "LAIRD, David",
+          "votes": 146
+        },
+        {
+          "to": "LINCOLNE, Samantha",
+          "votes": 26
+        },
+        {
+          "to": "WILSON, Jess",
+          "votes": 128
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "excluded": "LINCOLNE, Samantha",
+      "ballotPapers": 1032,
+      "flows": [
+        {
+          "to": "TORNEY, Sophie",
+          "votes": 164
+        },
+        {
+          "to": "CARTER, Jackie",
+          "votes": 762
+        },
+        {
+          "to": "SUN, David",
+          "votes": 51
+        },
+        {
+          "to": "LAIRD, David",
+          "votes": 12
+        },
+        {
+          "to": "WILSON, Jess",
+          "votes": 43
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "excluded": "LAIRD, David",
+      "ballotPapers": 2660,
+      "flows": [
+        {
+          "to": "TORNEY, Sophie",
+          "votes": 309
+        },
+        {
+          "to": "CARTER, Jackie",
+          "votes": 110
+        },
+        {
+          "to": "SUN, David",
+          "votes": 67
+        },
+        {
+          "to": "WILSON, Jess",
+          "votes": 2174
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "excluded": "SUN, David",
+      "ballotPapers": 3084,
+      "flows": [
+        {
+          "to": "TORNEY, Sophie",
+          "votes": 1434
+        },
+        {
+          "to": "CARTER, Jackie",
+          "votes": 1056
+        },
+        {
+          "to": "WILSON, Jess",
+          "votes": 594
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "excluded": "CARTER, Jackie",
+      "ballotPapers": 5721,
+      "flows": [
+        {
+          "to": "TORNEY, Sophie",
+          "votes": 4559
+        },
+        {
+          "to": "WILSON, Jess",
+          "votes": 1162
+        }
+      ]
+    }
+  ],
+  "progressiveTotals": [
+    {
+      "afterRound": 1,
+      "totals": [
+        299,
+        9636,
+        3600,
+        2901,
+        2489,
+        963,
+        24577,
+        342,
+        339,
+        0
+      ]
+    },
+    {
+      "afterRound": 2,
+      "totals": [
+        0,
+        9826,
+        3629,
+        2929,
+        2494,
+        969,
+        24603,
+        350,
+        346,
+        0
+      ]
+    },
+    {
+      "afterRound": 3,
+      "totals": [
+        0,
+        9900,
+        3755,
+        2949,
+        2502,
+        1006,
+        24636,
+        398,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 4,
+      "totals": [
+        0,
+        9943,
+        3793,
+        2966,
+        2648,
+        1032,
+        24764,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 5,
+      "totals": [
+        0,
+        10107,
+        4555,
+        3017,
+        2660,
+        0,
+        24807,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 6,
+      "totals": [
+        0,
+        10416,
+        4665,
+        3084,
+        0,
+        0,
+        26981,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "afterRound": 7,
+      "totals": [
+        0,
+        11850,
+        5721,
+        0,
+        0,
+        0,
+        27575,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finalTotals": [
+    0,
+    16409,
+    0,
+    0,
+    0,
+    0,
+    28737,
+    0,
+    0,
+    0
+  ],
+  "grandTotal": 45146,
+  "twoCandidatePreferred": [
+    {
+      "candidate": "TORNEY, Sophie",
+      "votes": 16409
+    },
+    {
+      "candidate": "WILSON, Jess",
+      "votes": 28737
+    }
+  ]
+}
