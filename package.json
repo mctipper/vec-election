@@ -6,13 +6,16 @@
   "imports": {
     "#src/*": "./src/*",
     "#scripts/*": "./scripts/*",
-    "#vite/*": "./vite/*"
+    "#vite/*": "./vite/*",
+    "#tests/*": "./tests/*"
   },
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc -b",
     "build": "npm run typecheck && vite build",
     "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
     "scrape": "node scripts/scrape-vec-data.ts",
     "scrape:dev": "node scripts/scrape-vec-data.ts Albert-Park",
     "prototype": "node prototype/build-bundle.mjs"
@@ -23,7 +26,8 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "typescript": "^7.1.2",
-    "vite": "^8.4.5"
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=26"
