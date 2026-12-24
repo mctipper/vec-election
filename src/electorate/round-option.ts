@@ -37,7 +37,7 @@ export function roundOption({ electorate, stages, step, description }: Electorat
   }
 
   // Names do not fit beside the bars on a phone, so the eliminated candidate is spelt out below.
-  const eliminated = textGraphic(`${excluded.surname} ${excluded.abbreviation} out: ${fmt(excluded.total)} votes`,
+  const eliminated = textGraphic(`${excluded.surname} (${excluded.abbreviation}): ${fmt(excluded.total)} votes`,
     { x: size.width / 2, y: size.height - 12 });
 
   // Aligned outwards from the bars, as centred headings collide on a phone.

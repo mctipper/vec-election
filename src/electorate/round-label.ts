@@ -7,21 +7,32 @@ import type { Standing } from "#src/vote-model/electorate-stages.ts";
 const BOLD = { fontWeight: 700 } as const;
 const GAIN = { fontWeight: 700, color: INK } as const;
 
+/** A label's size and slant, which its bold fragments must be given too. */
+interface Lettering {
+  readonly fontSize: number;
+  readonly fontStyle?: "italic";
+}
+
+// The eliminated candidate is what the round is about, so before the round their label is set large
+// and slanted, and everyone else's small. After the round all candidates are set alike.
+const ELIMINATED: Lettering = { fontSize: 14, fontStyle: "italic" };
+const CONTINUING: Lettering = { fontSize: 10 };
+const AFTER: Lettering = { fontSize: 12 };
+
 /** An ECharts rich-text node label. */
-export interface RoundLabel {
+export interface RoundLabel extends Lettering {
   readonly show: true;
   readonly position: "left" | "right";
   readonly color: string;
-  readonly fontSize: number;
   readonly formatter: string;
-  readonly rich: { readonly b: typeof BOLD; readonly g: typeof GAIN };
+  readonly rich: { readonly b: typeof BOLD & Lettering; readonly g: typeof GAIN };
 }
 
-/** Before the round: party and share of the vote, or the total going out. Sits left of the bar. */
+/** Before the round: party and share of the vote, or the eliminated candidate's total. Sits left of the bar. */
 export function beforeRoundLabel(candidate: Standing, totalVotes: number): RoundLabel {
   const { abbreviation, total, excluded } = candidate;
-  const figure = excluded ? `out · ${fmt(total)}` : pct1(total, totalVotes);
-  return label("left", `{b|${labelText(abbreviation)}} ${figure}`);
+  const figure = excluded ? fmt(total) : pct1(total, totalVotes);
+  return label("left", `{b|${labelText(abbreviation)}} ${figure}`, excluded ? ELIMINATED : CONTINUING);
 }
 
 /**
@@ -38,10 +49,12 @@ export function afterRoundLabel(
   const { surname, abbreviation, total, received } = candidate;
   const heading = named ? `{b|${labelText(surname)}}\n` : "";
   const share = crowded ? "  " : `${pct1(total, totalVotes)}\n`;
-  return label("right", `${heading}{b|${labelText(abbreviation)}} ${share}{g|${received > 0 ? gain : "+0"}}`);
+  const text = `${heading}{b|${labelText(abbreviation)}} ${share}{g|${received > 0 ? gain : "+0"}}`;
+  return label("right", text, AFTER);
 }
 
 /** The styling both sides share. */
-function label(position: RoundLabel["position"], formatter: string): RoundLabel {
-  return { show: true, position, color: INK, fontSize: 12, formatter, rich: { b: BOLD, g: GAIN } };
+function label(position: RoundLabel["position"], formatter: string, lettering: Lettering): RoundLabel {
+  // ECharts does not pass the label's size or slant on to rich text fragments, so they are repeated.
+  return { show: true, position, color: INK, ...lettering, formatter, rich: { b: { ...BOLD, ...lettering }, g: GAIN } };
 }
