@@ -47,10 +47,12 @@ export function gainLabel(
 }
 
 /**
- * Who is going out and with how many votes, to the left of their bar.
+ * Who is being eliminated, to the left of their bar: surname, then abbreviation and votes.
  * Bottom-anchored, as the eliminated bar sits on the chart's lower edge.
  */
 export function eliminatedLabel({ surname, abbreviation, total }: Standing, scale: number): StepLabel {
+  // The name has a line to itself so it fits the fixed left margin. A very long surname may still
+  // be cut off, which is accepted rather than widening the margin.
   return {
     show: true,
     position: [-6, total * scale + 4],
@@ -61,6 +63,6 @@ export function eliminatedLabel({ surname, abbreviation, total }: Standing, scal
     lineHeight: 15,
     fontWeight: 700,
     ...HALO,
-    formatter: `${labelText(`${surname} ${abbreviation}`)} out\n${fmt(total)} votes`,
+    formatter: `${labelText(surname)}\n${labelText(abbreviation)} ${fmt(total)} votes`,
   };
 }
