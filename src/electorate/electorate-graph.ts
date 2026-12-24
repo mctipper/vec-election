@@ -81,7 +81,7 @@ export function electorateGraph(stages: readonly Stage[], totalVotes: number, fo
     // In the recipients' order, each one's kept votes first, so transfers stack below them.
     for (const recipient of next.candidates) {
       const carried = recipient.primary + recipient.earlier;
-      if (carried > 0) links.push(carriedLink(index, recipient, carried, activeRound ? 0.07 : 0.16));
+      if (carried > 0) links.push(carriedLink(index, round.order, recipient, carried, activeRound ? 0.07 : 0.16));
       if (excluded && recipient.received > 0) {
         const link = transferLink(index, round.order, excluded, recipient, round.ballotPapers, totalVotes);
         links.push(live ? link : { ...link, lineStyle: { ...link.lineStyle, opacity: 0.06 } });
@@ -109,16 +109,19 @@ function candidateNode(candidate: Standing, stage: number, depth: number, lit: b
     stage,
     value: total,
     candidate,
-    tip: candidateTip(candidate),
+    tip: candidateTip(candidate, stage),
     itemStyle: { color: segmented(segments, false), borderWidth: 0, opacity: lit ? 1 : 0.2 },
     label: { show: false },
   };
 }
 
-/** Tooltip for a candidate's bar, itemising the split at that point in the count. */
-function candidateTip({ name, abbreviation, primary, earlier, received, total }: Standing): string {
+/** Tooltip for a candidate's bar, naming its point in the count and itemising the split there. */
+function candidateTip({ name, abbreviation, primary, earlier, received, total }: Standing, stage: number): string {
   const preferences = earlier + received;
-  return `<strong>${escapeHtml(name)}</strong> (${escapeHtml(abbreviation)})<br/>` +
+  // The last stage is numbered like any other, so a visitor can tell how many rounds the count took.
+  const when = stage === 0 ? "Primary votes" : `After round ${stage}`;
+  return `<strong>${when}</strong><br/>` +
+    `<strong>${escapeHtml(name)}</strong> (${escapeHtml(abbreviation)})<br/>` +
     `Total: <strong>${fmt(total)}</strong><br/>` +
     `Primary: ${fmt(primary)}<br/>` +
     `Just received: ${fmt(received)}<br/>` +
@@ -127,12 +130,19 @@ function candidateTip({ name, abbreviation, primary, earlier, received, total }:
 }
 
 /** A candidate's own votes moving on to the next column, kept faint so transfers stand out. */
-function carriedLink(stage: number, candidate: Standing, votes: number, opacity: number): CandidateLink {
+function carriedLink(
+  stage: number,
+  order: number,
+  candidate: Standing,
+  votes: number,
+  opacity: number,
+): CandidateLink {
   return {
     source: nodeName(stage, candidate),
     target: nodeName(stage + 1, candidate),
     value: votes,
-    tip: `${escapeHtml(candidate.surname)} (${escapeHtml(candidate.abbreviation)}) keeps ${fmt(votes)}`,
+    tip: `<strong>Round ${order}</strong><br/>` +
+      `${escapeHtml(candidate.surname)} (${escapeHtml(candidate.abbreviation)}) keeps ${fmt(votes)}`,
     lineStyle: { color: candidate.colour, opacity, curveness: 0.5 },
   };
 }
