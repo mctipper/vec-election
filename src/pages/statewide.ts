@@ -1,5 +1,4 @@
 // Entry for the statewide page: its controls and chart are wired up here.
-import "#src/frame/page.css";
 import { readParam, replaceParam } from "#src/dom/query-param.ts";
 import { requireElement } from "#src/dom/require-element.ts";
 import { PARTY_DICTIONARY } from "#src/party/victorian-parties.ts";

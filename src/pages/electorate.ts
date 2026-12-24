@@ -1,7 +1,4 @@
 // Entry for the electorate page: its controls and chart are wired up here.
-import "#src/frame/page.css";
-import "#src/picker/search-picker.css";
-import "#src/electorate/electorate-page.css";
 import { readParam, replaceParam } from "#src/dom/query-param.ts";
 import { requireElement } from "#src/dom/require-element.ts";
 import type { DistributionRound, Electorate } from "#src/election/types.ts";
