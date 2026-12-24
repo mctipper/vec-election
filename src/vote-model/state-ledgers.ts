@@ -33,10 +33,10 @@ export interface StateLedger {
   readonly receivedFrom: ReadonlyMap<string, number>;
   /** `given`, broken down by the key that received them. */
   readonly givenTo: ReadonlyMap<string, number>;
-  /** Per recipient, how many of this key's exclusions happened while it was still in the count. */
+  /** Per key, how many of this key's exclusions happened while that key was still in the count. */
   readonly available: ReadonlyMap<string, number>;
   /**
-   * Per recipient, the votes given while it was still in the count. The honest denominator for a
+   * Per key, the votes given while that key was still in the count. The honest denominator for a
    * party that was often eliminated first.
    */
   readonly eligible: ReadonlyMap<string, number>;
@@ -149,21 +149,23 @@ function addElectorate(
   };
 
   // Phase 2: each exclusion moves one parcel from the excluded candidate to those remaining.
+  // Tracked here because flows omit anyone who received no votes, though they were still in the count.
+  const remaining = new Set<Entrant>(entrants.values());
   for (const round of electorate.rounds) {
     const from = entrantOf(round.excluded);
     from.tally.given += round.ballotPapers;
     from.tally.givenOwnPrimary += from.primary;
     from.tally.exclusions += 1;
+    remaining.delete(from);
 
-    const stillCounting = new Set<string>();
     for (const flow of round.flows) {
       const to = entrantOf(flow.to);
       add(from.tally.givenTo, to.key, flow.votes);
       add(to.tally.receivedFrom, from.key, flow.votes);
       to.tally.received += flow.votes;
-      stillCounting.add(to.key);
     }
     // Once per key per round, as two candidates of one key must not count the parcel twice.
+    const stillCounting = new Set<string>(Array.from(remaining, (entrant: Entrant): string => entrant.key));
     for (const key of stillCounting) {
       add(from.tally.available, key, 1);
       add(from.tally.eligible, key, round.ballotPapers);

@@ -92,6 +92,39 @@ describe("stateLedgers across electorates and candidates", (): void => {
     expect(green.available).toEqual(new Map([["IND", 1]]));
     expect(green.eligible).toEqual(new Map([["IND", 10]]));
   });
+
+  it("counts a remaining candidate who receives no votes as still in the count", (): void => {
+    const shutOut = makeElectorate(
+      [
+        { name: ADAMS, party: "Liberal", primary: 40 },
+        { name: BROWN, party: "Australian Labor Party", primary: 30 },
+        { name: CHAN, party: "The Greens", primary: 10 },
+      ],
+      [[CHAN, { [ADAMS]: 10 }]],
+    );
+    const green = ledger([shutOut], "GRN");
+    expect(green.givenTo).toEqual(new Map([["LIB", 10]]));
+    expect(green.available).toEqual(new Map([["LIB", 1], ["ALP", 1]]));
+    expect(green.eligible).toEqual(new Map([["LIB", 10], ["ALP", 10]]));
+  });
+
+  it("does not count a candidate excluded in an earlier round", (): void => {
+    const twoExclusions = makeElectorate(
+      [
+        { name: ADAMS, party: "Liberal", primary: 40 },
+        { name: BROWN, party: "Australian Labor Party", primary: 30 },
+        { name: CHAN, party: "The Greens", primary: 20 },
+        { name: DIAZ, party: "Family First", primary: 10 },
+      ],
+      [
+        [DIAZ, { [ADAMS]: 10 }],
+        [CHAN, { [BROWN]: 20 }],
+      ],
+    );
+    const green = ledger([twoExclusions], "GRN", true);
+    expect(green.available).toEqual(new Map([["LIB", 1], ["ALP", 1]]));
+    expect(green.eligible).toEqual(new Map([["LIB", 20], ["ALP", 20]]));
+  });
 });
 
 describe("stateLedgers errors", (): void => {
