@@ -42,7 +42,8 @@ export function roundOption({ electorate, stages, step, description }: Electorat
 
   // Aligned outwards from the bars, as centred headings collide on a phone.
   const headings = [
-    eliminated,
+    // Stronger than the column headings, as it is what the round is about.
+    { ...eliminated, style: { ...eliminated.style, font: "italic 700 13px sans-serif" } },
     textGraphic(step === 1 ? "Primary" : `After round ${step - 1}`, { x: BOX.left + NODE_WIDTH, y: 12 }, "right"),
     textGraphic(`After round ${step}`, { x: size.width - BOX.right - NODE_WIDTH, y: 12 }, "left"),
   ];
