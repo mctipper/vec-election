@@ -1,4 +1,4 @@
-/** Labels naming the final two beside their bars, with a wording for each width. */
+/** The overview's labels naming the final two beside their bars, with a wording for each width. */
 import { fmt, pct1 } from "#src/format/numbers.ts";
 import { labelText } from "#src/sankey/label-text.ts";
 import { INK, MUTED } from "#src/sankey/theme.ts";
@@ -19,15 +19,12 @@ export interface FinalistLabel {
   readonly rich: { readonly b: typeof BOLD; readonly rule: typeof RULE };
 }
 
-/**
- * Name, then total and share, then a rule with a gain beneath it. The caller supplies the gain, as
- * it covers one round when stepping and the whole count otherwise; it must be free of markup.
- */
-export function finalistLabel(candidate: Standing, totalVotes: number, gain: string): FinalistLabel {
-  const { surname, abbreviation, total } = candidate;
+/** Name, then total and share, then a rule with all the preferences gained beneath it. */
+export function finalistLabel(candidate: Standing, totalVotes: number): FinalistLabel {
+  const { surname, abbreviation, total, primary } = candidate;
   return label(
     `{b|${labelText(`${surname} ${abbreviation}`)}}\n{b|${fmt(total)} · ${pct1(total, totalVotes)}}` +
-    `\n{rule|}\n${gain}`,
+    `\n{rule|}\n+${fmt(total - primary)} prefs`,
   );
 }
 

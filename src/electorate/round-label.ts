@@ -26,12 +26,19 @@ export function beforeRoundLabel(candidate: Standing, totalVotes: number): Round
 
 /**
  * After the round: party, share and gain, right of the bar. Two-line labels collide once bars thin
- * out, so `crowded` rounds keep only the gain. `gain` must be free of markup.
+ * out, so `crowded` rounds keep only the gain. `gain` must be free of markup. `named` puts the
+ * surname on a line above, for the last step, where the candidates are the final two.
  */
-export function afterRoundLabel(candidate: Standing, totalVotes: number, gain: string, crowded: boolean): RoundLabel {
-  const { abbreviation, total, received } = candidate;
+export function afterRoundLabel(
+  candidate: Standing,
+  totalVotes: number,
+  gain: string,
+  { crowded, named }: { readonly crowded: boolean; readonly named: boolean },
+): RoundLabel {
+  const { surname, abbreviation, total, received } = candidate;
+  const heading = named ? `{b|${labelText(surname)}}\n` : "";
   const share = crowded ? "  " : `${pct1(total, totalVotes)}\n`;
-  return label("right", `{b|${labelText(abbreviation)}} ${share}{g|${received > 0 ? gain : "+0"}}`);
+  return label("right", `${heading}{b|${labelText(abbreviation)}} ${share}{g|${received > 0 ? gain : "+0"}}`);
 }
 
 /** The styling both sides share. */

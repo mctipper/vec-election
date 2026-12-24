@@ -9,7 +9,6 @@ import { finalistLabel, narrowFinalistLabel } from "#src/electorate/finalist-lab
 import { roundOption } from "#src/electorate/round-option.ts";
 import { eliminatedLabel, gainLabel } from "#src/electorate/step-labels.ts";
 import { roundGain } from "#src/electorate/step-text.ts";
-import { fmt } from "#src/format/numbers.ts";
 import { baseSeries, chartOption, type SankeyChartOption } from "#src/sankey/chart-option.ts";
 import type { ChartSize } from "#src/sankey/mount-chart.ts";
 import { spreadColumns } from "#src/sankey/spread-columns.ts";
@@ -46,16 +45,11 @@ function acrossOption({ electorate, stages, step, description }: ElectorateView,
   const active = step ? roundOutcome(electorate, stages, step) : null;
   for (const node of graph.columns.flat()) {
     const { candidate, stage } = node;
-    if (stage === last && (!active || step === last)) {
-      if (active) {
-        node.label = finalistLabel(candidate, totalVotes, roundGain(candidate, active.ballotPapers));
-      } else if (size.narrow) {
-        node.label = narrowFinalistLabel(candidate, totalVotes);
-      } else {
-        node.label = finalistLabel(candidate, totalVotes, `+${fmt(candidate.total - candidate.primary)} prefs`);
-      }
+    if (!active && stage === last) {
+      node.label = size.narrow ? narrowFinalistLabel(candidate, totalVotes) : finalistLabel(candidate, totalVotes);
     } else if (active && stage === step && candidate.received > 0) {
-      node.label = gainLabel(candidate, roundGain(candidate, active.ballotPapers), nodeWidth, scale);
+      const gain = roundGain(candidate, active.ballotPapers);
+      node.label = gainLabel(candidate, gain, nodeWidth, scale, step === last);
     } else if (stage === step - 1 && candidate.excluded) {
       node.label = eliminatedLabel(candidate, scale);
     }

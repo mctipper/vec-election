@@ -22,19 +22,27 @@ export interface StepLabel {
 
 /**
  * A recipient's gain, anchored to the received segment at the foot of the bar, not to the bar's
- * centre. `scale` is pixels per vote; `gain` must be free of markup.
+ * centre. `scale` is pixels per vote; `gain` must be free of markup. `named` puts the surname on a
+ * line above, for the last step, where the candidates are the final two.
  */
-export function gainLabel(candidate: Standing, gain: string, nodeWidth: number, scale: number): StepLabel {
-  const { abbreviation, total, received } = candidate;
+export function gainLabel(
+  candidate: Standing,
+  gain: string,
+  nodeWidth: number,
+  scale: number,
+  named: boolean,
+): StepLabel {
+  const { surname, abbreviation, total, received } = candidate;
   return {
     show: true,
     position: [nodeWidth + 4, (total - received / 2) * scale],
     verticalAlign: "middle",
     color: INK,
     fontSize: 11,
+    lineHeight: 14,
     fontWeight: 700,
     ...HALO,
-    formatter: `${labelText(abbreviation)} ${gain}`,
+    formatter: `${named ? `${labelText(surname)}\n` : ""}${labelText(abbreviation)} ${gain}`,
   };
 }
 

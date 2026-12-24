@@ -1,7 +1,6 @@
 /** The phone's stepping view: only the active round, with room to name every candidate and figure. */
 import { electorateGraph } from "#src/electorate/electorate-graph.ts";
 import type { ElectorateView } from "#src/electorate/electorate-view.ts";
-import { finalistLabel } from "#src/electorate/finalist-label.ts";
 import { afterRoundLabel, beforeRoundLabel } from "#src/electorate/round-label.ts";
 import { roundGain } from "#src/electorate/step-text.ts";
 import { fmt } from "#src/format/numbers.ts";
@@ -26,26 +25,24 @@ export function roundOption({ electorate, stages, step, description }: Electorat
   const graph = electorateGraph(stages, totalVotes, { activeRound: step, first: step - 1, last: step });
   spreadColumns(graph.columns, size.height - BOX.top - BOX.bottom, GAP, false);
 
-  const finalRound = step === stages.length - 1;
-  const crowded = after.length > CROWDED_OVER;
+  const wording = { crowded: after.length > CROWDED_OVER, named: step === stages.length - 1 };
   for (const node of graph.columns.flat()) {
     const { candidate, stage } = node;
     node.itemStyle.opacity = 1; // nothing to fade out when only one round is shown
     if (stage < step) {
       node.label = beforeRoundLabel(candidate, totalVotes);
     } else {
-      const gain = roundGain(candidate, ballotPapers);
-      node.label = finalRound
-        ? finalistLabel(candidate, totalVotes, gain)
-        : afterRoundLabel(candidate, totalVotes, gain, crowded);
+      node.label = afterRoundLabel(candidate, totalVotes, roundGain(candidate, ballotPapers), wording);
     }
   }
 
+  // Names do not fit beside the bars on a phone, so the eliminated candidate is spelt out below.
+  const eliminated = textGraphic(`${excluded.surname} ${excluded.abbreviation} out: ${fmt(excluded.total)} votes`,
+    { x: size.width / 2, y: size.height - 12 });
+
   // Aligned outwards from the bars, as centred headings collide on a phone.
   const headings = [
-    // Names do not fit beside the bars on a phone, so the eliminated candidate is spelt out below.
-    textGraphic(`${excluded.surname} ${excluded.abbreviation} out: ${fmt(excluded.total)} votes`,
-      { x: size.width / 2, y: size.height - 12 }),
+    eliminated,
     textGraphic(step === 1 ? "Primary" : `After round ${step - 1}`, { x: BOX.left + NODE_WIDTH, y: 12 }, "right"),
     textGraphic(`After round ${step}`, { x: size.width - BOX.right - NODE_WIDTH, y: 12 }, "left"),
   ];
