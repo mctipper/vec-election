@@ -15,16 +15,72 @@
   <title>2026 Victorian Election</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="stylesheet" href="/frame/page.css" />
+  <link rel="stylesheet" href="/landing-page.css" />
 </head>
 <body>
   <!-- frame:header -->
 
   <main>
-    <!-- Relative, as Vite does not add the base path to a link. -->
-    <ul>
-      <li><a href="statewide/">Statewide Preference Flow</a></li>
-      <li><a href="electorate/">Electorate Preference Flow</a></li>
-    </ul>
+    <div class="landing">
+      <div class="landing-intro">
+        <h2>Follow the preferences</h2>
+        <p>Three ways to see how preferences moved in the 2026 Victorian Election.</p>
+      </div>
+
+      <!--
+        One link per page, in the header's order. Their addresses are relative, as Vite does not add
+        the base path to a link. The drawings are decoration and show no real data.
+      -->
+      <div class="landing-cards">
+        <a class="card" href="statewide/">
+          <svg class="card-art" viewBox="0 0 320 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none">
+            <!-- A small sankey: filled ribbons rather than strokes, so they stack exactly against the bar. -->
+            <g fill-opacity=".45">
+              <path d="M70 30C112 30 112 54 154 54V74C112 74 112 50 70 50Z" fill="#1E64B7" />
+              <path d="M70 73C112 73 112 74 154 74V88C112 88 112 87 70 87Z" fill="#2E8B57" />
+              <path d="M70 110C112 110 112 88 154 88V104C112 104 112 126 70 126Z" fill="#C8501E" />
+              <path d="M166 54C208 54 208 34 250 34V62C208 62 208 82 166 82Z" fill="#D9A400" />
+              <path d="M166 82C208 82 208 102 250 102V124C208 124 208 104 166 104Z" fill="#1A9BA8" />
+            </g>
+            <path d="M160 54V104" stroke="#7A4FB0" stroke-width="12" />
+          </svg>
+          <div class="card-text">
+            <h3>Statewide</h3>
+            <p>Pick a party and see who its preferences came from and went to, across all 88 electorates.</p>
+          </div>
+        </a>
+        <a class="card" href="electorate/">
+          <svg class="card-art" viewBox="0 0 320 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <!-- Three rounds of bars, a colour per candidate, with each eliminated one's votes moving on. -->
+            <g fill="#1E64B7">
+              <rect x="78" y="30" width="12" height="34" />
+              <rect x="154" y="30" width="12" height="42" />
+              <rect x="230" y="30" width="12" height="58" />
+            </g>
+            <g fill="#C8501E">
+              <rect x="78" y="72" width="12" height="28" />
+              <rect x="154" y="80" width="12" height="36" />
+              <rect x="230" y="96" width="12" height="36" />
+            </g>
+            <g fill="#2E8B57">
+              <rect x="78" y="108" width="12" height="16" />
+              <rect x="154" y="124" width="12" height="8" />
+            </g>
+            <rect x="78" y="132" width="12" height="8" fill="#7A4FB0" />
+            <g fill="none" stroke-opacity=".4">
+              <path d="M90 136C125 136 120 68 154 68" stroke="#7A4FB0" stroke-width="8" />
+              <path d="M166 128C205 128 195 82 230 82" stroke="#2E8B57" stroke-width="8" />
+            </g>
+          </svg>
+          <div class="card-text">
+            <h3>Electorate</h3>
+            <p>Pick an electorate and step through its count, one elimination at a time.</p>
+          </div>
+        </a>
+      </div>
+
+      <p class="landing-disclaimer">Data collected from the VEC’s websites. It may contain errors: the maintainer takes no responsibility for its accuracy, or for what anyone does with it. This site is not connected to the VEC.</p>
+    </div>
   </main>
 
   <!-- frame:footer -->

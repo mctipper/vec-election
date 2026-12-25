@@ -109,4 +109,4 @@ main > .panel { flex: 1 0 auto; }
 /* Matches the width at which the sankey switches to its phone layout. */
 @media (max-width: 609px) { .picker { align-self: center; font-size: 14px; } }
 /* Below this the footer no longer fits on one line, so the credit takes a second and the divider goes. */
-@media (max-width: 500px) { .footer-divider { display: none; } .footer-credit { display: block; width: fit-content; margin-top: 4px; } }
+@media (max-width: 680px) { .footer-divider { display: none; } .footer-credit { display: block; width: fit-content; margin-top: 4px; } }

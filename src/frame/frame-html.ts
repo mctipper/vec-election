@@ -34,10 +34,13 @@ export function renderHeader(page: Page, basePath: string): string {
   </header>`;
 }
 
-/** Markup of the footer shared by every page: the data source and the credit. */
+/**
+ * Markup of the footer shared by every page: the data source, that the site is not the VEC's, and
+ * the credit.
+ */
 export function renderFooter(): string {
   return `<footer>
-    <span>Source: Victorian Electoral Commission (VEC)</span>
+    <span>Source: Victorian Electoral Commission (VEC). This site is not connected to the VEC.</span>
     <span class="footer-divider" aria-hidden="true">|</span>
     <span class="footer-credit">Slopped together by <a href="${REPO_URL}">mctipper</a></span>
   </footer>`;
