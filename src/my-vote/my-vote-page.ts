@@ -56,6 +56,7 @@ const resultView = mountResultView(
     headline: requireElement("result-headline", HTMLParagraphElement),
     firstChoice: requireElement("result-first-choice", HTMLParagraphElement),
     neverNeeded: requireElement("result-never-needed", HTMLParagraphElement),
+    path: requireElement("result-path", HTMLOListElement),
     change: requireElement("btn-change", HTMLButtonElement),
     startAgain: requireElement("btn-start-again", HTMLButtonElement),
   },
@@ -85,7 +86,7 @@ function showBallot(): void {
   swap(ballotSection, resultSection, ballotPickerSlot, ballotHeading);
 }
 
-/** Follows the ballot through the count and shows who it ended with. */
+/** Follows the ballot through the count and shows the path it took. */
 function showResult({ electorate, state }: Filling): void {
   resultView.show(votePath(electorate, electorateStages(electorate, PARTY_DICTIONARY), state.numbered));
   swap(resultSection, ballotSection, resultPickerSlot, resultHeading);

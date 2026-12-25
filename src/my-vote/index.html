@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="/picker/search-picker.css" />
   <link rel="stylesheet" href="/my-vote/pencil-digits.css" />
   <link rel="stylesheet" href="/my-vote/my-vote-page.css" />
+  <link rel="stylesheet" href="/my-vote/vote-path.css" />
   <script type="module" src="/my-vote/my-vote-page.ts"></script>
 </head>
 <body>
@@ -71,6 +72,8 @@
           <p id="result-first-choice"></p>
           <p id="result-never-needed"></p>
         </div>
+        <!-- The role is restated as some browsers drop it from a list with no markers. -->
+        <ol class="vote-path" id="result-path" role="list"></ol>
         <div class="result-actions">
           <button type="button" class="button" id="btn-change">Change my vote</button>
           <button type="button" class="button" id="btn-start-again">Start again</button>

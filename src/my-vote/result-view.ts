@@ -1,8 +1,9 @@
 /**
- * The result panel: who the vote counted for, and the ways back to the ballot. Works nothing out,
- * showing only what the vote path's wording says.
+ * The result panel: who the vote counted for, the path that led there and the ways back to the
+ * ballot. Works nothing out, showing only what the vote path's wording says.
  */
-import { voteSummary, type VoteSummary } from "#src/my-vote/vote-path-text.ts";
+import { voteSummary, votePathRows, type VoteSummary } from "#src/my-vote/vote-path-text.ts";
+import { drawVotePath } from "#src/my-vote/vote-path-view.ts";
 import type { VotePath } from "#src/vote-model/vote-path.ts";
 
 export interface ResultViewElements {
@@ -10,6 +11,8 @@ export interface ResultViewElements {
   readonly firstChoice: HTMLElement;
   /** Hidden when the count reached every number. */
   readonly neverNeeded: HTMLElement;
+  /** The list the vote path is drawn in. */
+  readonly path: HTMLOListElement;
   readonly change: HTMLButtonElement;
   readonly startAgain: HTMLButtonElement;
 }
@@ -22,13 +25,16 @@ export interface ResultActions {
 }
 
 export interface ResultView {
-  /** Writes the result of one ballot. Showing the panel is left to the caller. */
+  /**
+   * Writes the result of one ballot. Showing the panel is left to the caller, and the path starts
+   * drawing only then.
+   */
   show(path: VotePath): void;
 }
 
 /** Wires the panel's buttons. */
 export function mountResultView(elements: ResultViewElements, actions: ResultActions): ResultView {
-  const { headline, firstChoice, neverNeeded, change, startAgain } = elements;
+  const { headline, firstChoice, neverNeeded, path: list, change, startAgain } = elements;
   change.addEventListener("click", actions.onChange);
   startAgain.addEventListener("click", actions.onStartAgain);
 
@@ -39,6 +45,7 @@ export function mountResultView(elements: ResultViewElements, actions: ResultAct
       firstChoice.textContent = summary.firstChoice;
       neverNeeded.textContent = summary.neverNeeded;
       neverNeeded.hidden = summary.neverNeeded === null;
+      drawVotePath(list, votePathRows(path));
     },
   };
 }

@@ -51,8 +51,8 @@
 /* The site's panel, holding one centred column that is the same on desktop and phone. */
 .result-column { display: flex; flex-direction: column; gap: 14px; width: 100%; max-width: 460px; margin: 0 auto; }
 .result-heading { margin: 0; font-size: 18px; }
-.summary { display: flex; flex-direction: column; gap: 6px; }
-.summary .headline { font-size: 17px; font-weight: 700; }
+.summary { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+.summary .headline { font-size: 17px; line-height: 1.35; font-weight: 700; }
 .result-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 
 /* Matches the width at which the picker takes its phone size. */
