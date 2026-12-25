@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="/my-vote/pencil-digits.css" />
   <link rel="stylesheet" href="/my-vote/my-vote-page.css" />
   <link rel="stylesheet" href="/my-vote/vote-path.css" />
+  <link rel="stylesheet" href="/my-vote/voting-animation.css" />
   <script type="module" src="/my-vote/my-vote-page.ts"></script>
 </head>
 <body>
@@ -20,7 +21,7 @@
     <!-- The page is the paper: nothing here may look like a panel. -->
     <section class="ballot" id="ballot" aria-labelledby="ballot-heading">
       <p class="privacy"><b>Only you can see this.</b> Nothing you enter is saved or sent anywhere. Refresh or close the page and it is gone.</p>
-      <div class="paper">
+      <div class="paper" id="ballot-paper">
         <!-- Under everything on the paper. The squares are opaque, so it never runs behind a number. -->
         <svg class="diagonal" aria-hidden="true">
           <defs>

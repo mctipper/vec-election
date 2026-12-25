@@ -5,6 +5,7 @@ import type { Electorate } from "#src/election/types.ts";
 import { mountBallotView } from "#src/my-vote/ballot-view.ts";
 import { mountResultView } from "#src/my-vote/result-view.ts";
 import { ShownBallot, type Filling } from "#src/my-vote/shown-ballot.ts";
+import { mountVotingAnimation } from "#src/my-vote/voting-animation.ts";
 import { PARTY_DICTIONARY } from "#src/party/victorian-parties.ts";
 import { mountSearchPicker, type PickerOption } from "#src/picker/search-picker.ts";
 import { loadElectorates } from "#src/site-data/electorates.ts";
@@ -69,6 +70,12 @@ const resultView = mountResultView(
   },
 );
 
+const votingAnimation = mountVotingAnimation({
+  ballot: ballotSection,
+  paper: requireElement("ballot-paper", HTMLDivElement),
+  result: resultSection,
+});
+
 /**
  * Swaps the ballot for the result or back. The one picker moves with the visitor, so it always
  * shows the same choice, and focus goes to the heading of what is now shown, from the top.
@@ -86,10 +93,10 @@ function showBallot(): void {
   swap(ballotSection, resultSection, ballotPickerSlot, ballotHeading);
 }
 
-/** Follows the ballot through the count and shows the path it took. */
+/** Follows the ballot through the count, posts it, then shows the path it took. */
 function showResult({ electorate, state }: Filling): void {
   resultView.show(votePath(electorate, electorateStages(electorate, PARTY_DICTIONARY), state.numbered));
-  swap(resultSection, ballotSection, resultPickerSlot, resultHeading);
+  votingAnimation.play((): void => swap(resultSection, ballotSection, resultPickerSlot, resultHeading));
 }
 
 mountSearchPicker({
