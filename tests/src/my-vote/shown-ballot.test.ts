@@ -1,10 +1,11 @@
 import { describe, expect, it } from "vitest";
+import type { Candidate } from "#src/election/types.ts";
 import { ShownBallot } from "#src/my-vote/shown-ballot.ts";
 import { overtaking } from "#tests/helpers/electorate.ts";
 import { thrownBy } from "#tests/helpers/expect-thrown.ts";
 
 const electorate = { ...overtaking(), slug: "testville" };
-const names = electorate.candidates.map(({ name }): string => name);
+const names = electorate.candidates.map(({ name }: Candidate): string => name);
 const [first = "", second = ""] = names;
 
 describe("the ballot on screen", (): void => {

@@ -5,6 +5,7 @@ import type { VotePath } from "#src/vote-model/vote-path.ts";
 import { ADAMS, BROWN, CHAN, DIAZ, makeElectorate } from "#tests/helpers/electorate.ts";
 import { longestPath, pathOf, realPath } from "#tests/helpers/vote-path.ts";
 
+/** The spec's agreed sketch, which exercises every kind of row. */
 const sketch = (): VotePath =>
   realPath("albert-park", "BOLGER", "KING", "LINDRUM", "TAYLOR", "SEMMENS", "DRAGWIDGE", "COOK");
 

@@ -20,13 +20,16 @@ export function watchForInterruption(limitMs: number): Interruption {
     resolve = done;
   });
 
+  /** Records the interruption and releases whoever is waiting. Safe to repeat. */
   const interrupt = (): void => {
     occurred = true;
     resolve();
   };
+  /** Ignores a resize event that leaves the window as it was. */
   const onResize = (): void => {
     if (`${innerWidth}x${innerHeight}` !== size) interrupt();
   };
+  /** Only hiding counts: coming back into view disturbs nothing. */
   const onVisibility = (): void => {
     if (document.hidden) interrupt();
   };
@@ -37,6 +40,7 @@ export function watchForInterruption(limitMs: number): Interruption {
 
   return {
     happened,
+    /** Read live, so it is current however long ago the watch began. */
     get occurred(): boolean {
       return occurred;
     },

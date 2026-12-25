@@ -21,6 +21,7 @@ export function blockInput(parts: readonly HTMLElement[]): InputBlock {
   let held = parts.filter((part: HTMLElement): boolean => !part.inert);
   for (const part of held) part.inert = true;
 
+  /** Stops an event dead, unless it is a shortcut the browser should still get. */
   const swallow = (event: Event): void => {
     if (event instanceof KeyboardEvent && (event.ctrlKey || event.metaKey || event.altKey || BROWSER_KEY.test(event.key))) return;
     event.preventDefault();
