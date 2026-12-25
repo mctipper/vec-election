@@ -1,11 +1,12 @@
 # vec-election
 
-Where preferences went in the 2026 Victorian Election: a static site with two pages.
+Where preferences went in the 2026 Victorian Election: a static site with a landing page that introduces three pages.
 
 - **Statewide Preference Flow**: the preferences each party received and gave across all 88 electorates.
 - **Electorate Preference Flow**: every round of the count in one electorate, all at once or one elimination at a time.
+- **My Vote**: fill in a ballot and see where that vote would have gone in the real count. Nothing entered is saved or sent anywhere.
 
-`?party=` and `?electorate=` open a page on a particular party or electorate, such as `?party=GRN` or `?electorate=footscray`.
+`?party=` opens Statewide on a particular party, such as `statewide/?party=GRN`, and `?electorate=` opens Electorate on a particular electorate, such as `electorate/?electorate=footscray`. Links to the old addresses, `/?party=` and `/electorate.html?electorate=`, are forwarded.
 
 ## Getting started
 
@@ -34,7 +35,7 @@ The figures come from the VEC's public results pages. The scraper writes one fil
 
 - **Checked before writing.** The scraper replays each count and refuses data that does not add up, leaving the existing file alone. A full run carries on past a failure, lists what failed at the end, and exits with an error.
 - **Checked again on loading.** The site uses the same rules, so a bad file stops the page rather than showing wrong figures.
-- **Names must match the VEC's.** Spell an electorate as in `2026-electorates.json`, including capitals.
+- **Names must match the VEC's.** Spell an electorate as in `scripts/scraper/2026-electorates.json`, including capitals.
 - **Parties** are defined in `src/reference/parties.json`: name, abbreviation, group and colour. A party missing from it is an error, never quietly counted as OTH.
 
 After a scrape, review the changes with `git diff src/data`, then run `npm test`. If the VEC has corrected a count, the reference figures in the tests will fail: update them with the data, and in the same commit.
@@ -58,7 +59,7 @@ Versions follow [semantic versioning](https://semver.org), as read by someone us
 | Minor | A new page, chart or option | `1.1.0` |
 | Patch | A fix, a wording change or corrected data | `1.0.1` |
 
-`package.json` holds the version. Both pages log it to the browser console, such as `vec-election v1.0.0`, which shows what is deployed.
+`package.json` holds the version. Statewide, Electorate and My Vote log it to the browser console, such as `vec-election v1.1.0`, which shows what is deployed. The landing page logs nothing.
 
 To release:
 
@@ -73,12 +74,12 @@ To release:
 | --- | --- |
 | `src/election`, `src/party`, `src/json` | Data types, validation and the party dictionary, shared with the scraper |
 | `src/vote-model` | All vote arithmetic, with no rendering |
-| `src/statewide`, `src/electorate` | What is specific to each page |
-| `src/sankey` | Chart helpers shared by both pages |
-| `src/pages` | Page entries, which wire controls to charts |
+| `src/statewide`, `src/electorate`, `src/my-vote` | Each page's HTML, entry script and what is specific to it. The landing page is `src/index.html` |
+| `src/sankey` | Chart helpers shared by Statewide and Electorate |
 | `src/version` | Logs the deployed version to the console |
 | `src/frame`, `vite` | The shared header and footer, added at build time |
-| `scripts` | The scraper |
+| `public` | Files published as they are: the favicon and the forward from the old Electorate address |
+| `scripts` | The scraper, and the list of electorates it reads |
 | `tests` | Unit tests, mirroring `src` and `scripts` |
 
 **ECharts is pinned to exactly 5.6.0.** The step animation reads chart internals that have no public API, so any other version could break it. `npm audit` reports GHSA-fgmj-fm8m-jvvx against this version; it only affects the "Lines" series with the default tooltip, and the site uses neither.

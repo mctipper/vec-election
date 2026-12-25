@@ -16,7 +16,8 @@
 /* Set here rather than inline, so the minimum follows a resize across the phone breakpoint. */
 .electorate-sankey { --sankey-min: 620px; }
 
-.shade-row { margin: 8px 0 0; }
+/* Named with .options too: the build may link the frame's styles after these, and .options must not win. */
+.options.shade-row { margin: 8px 0 0; }
 .shade-key { display: inline-block; width: 22px; height: 10px; vertical-align: -1px; margin-right: 4px; }
 .key-point { margin: 4px 0 0; }
 
