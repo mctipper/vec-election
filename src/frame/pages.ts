@@ -1,7 +1,7 @@
 /** One page of the site, as the shared frame and the build need to know it. */
 export interface Page {
   /** Stable key naming the page's build entry. */
-  readonly id: "landing" | "statewide" | "electorate";
+  readonly id: "landing" | "statewide" | "electorate" | "my-vote";
   /**
    * The page's address below the base path, which is also its folder below `src/`. Empty for the
    * landing page, and otherwise ends in a slash, so no link relies on the host adding one.
@@ -39,8 +39,14 @@ export const ELECTORATE_PAGE: NavPage = {
   sharedSuffix: FLOW_SUFFIX,
 };
 
+export const MY_VOTE_PAGE: NavPage = {
+  id: "my-vote",
+  path: "my-vote/",
+  name: "My Vote",
+};
+
 /** The pages the header links to, in the order it lists them. */
-export const NAV_PAGES: readonly NavPage[] = [STATEWIDE_PAGE, ELECTORATE_PAGE];
+export const NAV_PAGES: readonly NavPage[] = [STATEWIDE_PAGE, ELECTORATE_PAGE, MY_VOTE_PAGE];
 
 /** Every page the build outputs. */
 export const PAGES: readonly Page[] = [LANDING_PAGE, ...NAV_PAGES];

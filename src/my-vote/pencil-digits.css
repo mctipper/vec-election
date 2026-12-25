@@ -1,0 +1,7 @@
+/* The strokes of `pencil-digits.ts`. Each path has a length of 1, so one rule draws them all. */
+.pencil-digits { display: block; width: 100%; height: 100%; }
+.pencil-digits path { fill: none; stroke: #35353b; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1 2; }
+/* Hidden until its turn: each stroke's duration and delay are set on the path itself. */
+.pencil-digits.drawing path { stroke-dashoffset: 1.05; animation-name: pencil-draw; animation-timing-function: linear; animation-fill-mode: forwards; }
+@keyframes pencil-draw { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .pencil-digits.drawing path { animation: none; stroke-dashoffset: 0; } }

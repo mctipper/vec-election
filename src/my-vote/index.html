@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Where would my vote go? — 2026 Victorian Election</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <!-- Linked here, not imported by the script, so the first paint waits for the styles in development too. -->
+  <link rel="stylesheet" href="/frame/page.css" />
+  <link rel="stylesheet" href="/picker/search-picker.css" />
+  <link rel="stylesheet" href="/my-vote/pencil-digits.css" />
+  <link rel="stylesheet" href="/my-vote/my-vote-page.css" />
+  <script type="module" src="/my-vote/my-vote-page.ts"></script>
+</head>
+<body>
+  <!-- frame:header -->
+
+  <main class="my-vote">
+    <!-- The page is the paper: nothing here may look like a panel. -->
+    <section class="ballot" id="ballot" aria-labelledby="ballot-heading">
+      <p class="privacy"><b>Only you can see this.</b> Nothing you enter is saved or sent anywhere. Refresh or close the page and it is gone.</p>
+      <div class="paper">
+        <!-- Under everything on the paper. The squares are opaque, so it never runs behind a number. -->
+        <svg class="diagonal" aria-hidden="true">
+          <defs>
+            <pattern id="diagonal-text" width="262" height="84" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+              <text x="4" y="30">NOT A BALLOT PAPER</text>
+              <text x="-127" y="72">NOT A BALLOT PAPER</text>
+              <text x="135" y="72">NOT A BALLOT PAPER</text>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#diagonal-text)" />
+        </svg>
+        <p class="band">This is not a ballot paper</p>
+        <div class="sheet">
+          <h2 id="ballot-heading" tabindex="-1">Where would my vote go?</h2>
+          <div class="choose">
+            <label for="electorate-select">Electorate</label>
+            <div id="ballot-picker-slot">
+              <!-- The only picker: it moves to the result and back. -->
+              <div class="search-picker" id="electorate-picker">
+                <input id="electorate-select" class="picker" type="text" role="combobox" aria-label="Electorate" aria-autocomplete="list"
+                  aria-controls="electorate-list" aria-expanded="false" placeholder="Choose an electorate" autocomplete="off" autocorrect="off" spellcheck="false" />
+                <ul id="electorate-list" role="listbox" aria-label="Electorates" hidden></ul>
+              </div>
+            </div>
+          </div>
+          <p class="ballot-prompt" id="ballot-prompt">Choose an electorate to see its candidates.</p>
+          <div id="ballot-filled" hidden>
+            <p class="instruction">Number every square from <b>1</b> to <b id="ballot-total"></b>. Start with your first choice, then your second, and so on.</p>
+            <ol class="ballot-rows" id="ballot-rows"></ol>
+            <div class="ballot-foot">
+              <p class="ballot-status" id="ballot-status" aria-live="polite"></p>
+              <button type="button" class="button" id="btn-undo">Undo</button>
+              <button type="button" class="button" id="btn-reset">Reset</button>
+              <button type="button" class="button primary" id="btn-vote">Vote!</button>
+            </div>
+          </div>
+        </div>
+        <p class="band">This is not a ballot paper. Nothing here is a vote.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="result" aria-labelledby="result-heading" hidden>
+      <div class="result-column">
+        <h2 class="result-heading" id="result-heading" tabindex="-1">Where would my vote go?</h2>
+        <div id="result-picker-slot"></div>
+        <p class="privacy"><b>Only you can see this.</b> Nothing you enter is saved or sent anywhere. Refresh or close the page and it is gone.</p>
+        <div class="summary">
+          <p class="headline" id="result-headline"></p>
+          <p id="result-first-choice"></p>
+          <p id="result-never-needed"></p>
+        </div>
+        <div class="result-actions">
+          <button type="button" class="button" id="btn-change">Change my vote</button>
+          <button type="button" class="button" id="btn-start-again">Start again</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- frame:footer -->
+</body>
+</html>

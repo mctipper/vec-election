@@ -15,8 +15,8 @@ export interface SearchPickerSettings {
   /** Has `role="listbox"`, an id, and starts hidden. */
   readonly list: HTMLUListElement;
   readonly options: readonly PickerOption[];
-  /** The initial choice; must be the value of one of the options. */
-  readonly value: string;
+  /** The initial choice, which must be the value of one of the options, or null for none. */
+  readonly value: string | null;
   /** Runs only when the choice changes. */
   readonly onPick: (value: string) => void;
 }
@@ -24,14 +24,15 @@ export interface SearchPickerSettings {
 /**
  * Turns an input and an empty list into a searchable dropdown. Search matches any part of a label.
  *
- * Invariant: when closed, the input shows the current choice; an unfinished search is dropped.
+ * Invariant: when closed, the input shows the current choice, or nothing (leaving any placeholder)
+ * until there is one; an unfinished search is dropped.
  * Side effects: fills the list, sets the input's text and listens on both elements.
- * Throws if `value` is not one of the options.
+ * Throws if `value` is neither null nor one of the options.
  */
 export function mountSearchPicker({ input, list, options, value, onPick }: SearchPickerSettings): void {
   const initial = options.find((option: PickerOption): boolean => option.value === value);
-  if (!initial) throw new Error(`Search picker: "${value}" is not one of the options`);
-  let current: PickerOption = initial;
+  if (value !== null && !initial) throw new Error(`Search picker: "${value}" is not one of the options`);
+  let current: PickerOption | null = initial ?? null;
   let shown: readonly PickerOption[] = [];
   let active = -1;
 
@@ -77,7 +78,8 @@ export function mountSearchPicker({ input, list, options, value, onPick }: Searc
     list.hidden = false;
     input.setAttribute("aria-expanded", "true");
     // A search starts at its first result; browsing starts at the current choice.
-    highlight(text ? 0 : shown.indexOf(current));
+    // With no choice yet, browsing highlights nothing, so Enter cannot choose by accident.
+    highlight(text ? 0 : shown.findIndex((option: PickerOption): boolean => option === current));
   };
 
   /** Hides the list and drops any unfinished search. */
@@ -85,7 +87,7 @@ export function mountSearchPicker({ input, list, options, value, onPick }: Searc
     list.hidden = true;
     input.setAttribute("aria-expanded", "false");
     input.removeAttribute("aria-activedescendant");
-    input.value = current.label;
+    input.value = current?.label ?? "";
   };
 
   /** Opens the whole list. Selecting the text means typing replaces the current name straight away. */
@@ -100,7 +102,7 @@ export function mountSearchPicker({ input, list, options, value, onPick }: Searc
     if (option) current = option;
     close();
     input.blur(); // also puts a phone's keyboard away
-    if (changed) onPick(current.value);
+    if (changed) onPick(option.value);
   };
 
   input.addEventListener("focus", browse);
