@@ -31,6 +31,14 @@ describe("the ballot on screen", (): void => {
     expect(ballot.open(other)).toMatchObject({ electorate: other, state: { numbered: [] } });
   });
 
+  it("holds no ballot once cleared", (): void => {
+    const ballot = new ShownBallot();
+    ballot.open(electorate);
+    ballot.place(first);
+    ballot.clear();
+    expect(thrownBy((): unknown => ballot.current, Error).message).toBe("No ballot to fill in");
+  });
+
   it("throws if nothing has been opened", (): void => {
     const error = thrownBy((): unknown => new ShownBallot().undo(), Error);
     expect(error.message).toBe("No ballot to fill in");

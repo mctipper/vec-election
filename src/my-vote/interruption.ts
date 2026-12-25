@@ -4,6 +4,8 @@ export interface Interruption {
   /** Resolves at the first interruption, and never otherwise. */
   readonly happened: Promise<void>;
   readonly occurred: boolean;
+  /** Interrupts now, for a reason that is not watched for here. */
+  interrupt(): void;
   /** Stops watching. */
   stop(): void;
 }
@@ -40,6 +42,7 @@ export function watchForInterruption(limitMs: number): Interruption {
 
   return {
     happened,
+    interrupt,
     /** Read live, so it is current however long ago the watch began. */
     get occurred(): boolean {
       return occurred;

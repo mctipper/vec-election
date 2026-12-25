@@ -21,6 +21,11 @@ export interface SearchPickerSettings {
   readonly onPick: (value: string) => void;
 }
 
+export interface SearchPicker {
+  /** Goes back to nothing chosen, as before the first choice. `onPick` does not run. */
+  clear(): void;
+}
+
 /**
  * Turns an input and an empty list into a searchable dropdown. Search matches any part of a label.
  *
@@ -29,7 +34,7 @@ export interface SearchPickerSettings {
  * Side effects: fills the list, sets the input's text and listens on both elements.
  * Throws if `value` is neither null nor one of the options.
  */
-export function mountSearchPicker({ input, list, options, value, onPick }: SearchPickerSettings): void {
+export function mountSearchPicker({ input, list, options, value, onPick }: SearchPickerSettings): SearchPicker {
   const initial = options.find((option: PickerOption): boolean => option.value === value);
   if (value !== null && !initial) throw new Error(`Search picker: "${value}" is not one of the options`);
   let current: PickerOption | null = initial ?? null;
@@ -138,4 +143,15 @@ export function mountSearchPicker({ input, list, options, value, onPick }: Searc
     if (option) pick(option);
   });
   close();
+
+  return {
+    clear(): void {
+      current = null;
+      // Emptied too, so that nothing of the last search is left in the page.
+      shown = [];
+      active = -1;
+      list.replaceChildren();
+      close();
+    },
+  };
 }

@@ -76,14 +76,19 @@ const votingAnimation = mountVotingAnimation({
   result: resultSection,
 });
 
+/** Puts one of the ballot and the result in place of the other, taking the one picker with it. */
+function showInsteadOf(shown: HTMLElement, hidden: HTMLElement, pickerSlot: HTMLElement): void {
+  pickerSlot.append(picker);
+  hidden.hidden = true;
+  shown.hidden = false;
+}
+
 /**
  * Swaps the ballot for the result or back. The one picker moves with the visitor, so it always
  * shows the same choice, and focus goes to the heading of what is now shown, from the top.
  */
 function swap(shown: HTMLElement, hidden: HTMLElement, pickerSlot: HTMLElement, heading: HTMLElement): void {
-  pickerSlot.append(picker);
-  hidden.hidden = true;
-  shown.hidden = false;
+  showInsteadOf(shown, hidden, pickerSlot);
   heading.focus({ preventScroll: true });
   scrollTo(0, 0);
 }
@@ -99,7 +104,7 @@ function showResult({ electorate, state }: Filling): void {
   votingAnimation.play((): void => swap(resultSection, ballotSection, resultPickerSlot, resultHeading));
 }
 
-mountSearchPicker({
+const electorateSearch = mountSearchPicker({
   input,
   list,
   options: electorates.map(({ slug, electorate }: Electorate): PickerOption => ({ value: slug, label: electorate })),
@@ -109,7 +114,34 @@ mountSearchPicker({
     if (!picked) throw new Error(`No electorate "${slug}"`);
     ballotView.open(picked);
     ballotView.show(ballot.open(picked).state);
+    // Now there is something to clear. Adding the same listener again changes nothing.
+    addEventListener("beforeunload", clearPage);
     // Choosing from the result goes back to a ballot, so focus has to follow.
     if (ballotSection.hidden) showBallot();
   },
 });
+
+/**
+ * Returns the page to how it first opened: no electorate, numbers or result, and nothing focused.
+ * Whoever next sees it must not learn anything from it. Safe to repeat.
+ */
+function clearPage(): void {
+  // First, so that nothing still playing can show a result afterwards.
+  votingAnimation.abandon();
+  // A focused picker would open its list again on coming back.
+  if (document.activeElement instanceof HTMLElement) document.activeElement.blur();
+  ballot.clear();
+  ballotView.close();
+  resultView.clear();
+  electorateSearch.clear();
+  showInsteadOf(ballotSection, resultSection, ballotPickerSlot);
+  scrollTo(0, 0);
+  // A blank page has nothing to clear, and browsers prefer not to have this listener idle.
+  removeEventListener("beforeunload", clearPage);
+}
+
+// Cleared on the way out, not on the way back: a page restored from the back/forward cache first
+// shows the last frame drawn before it left, ahead of any script. `beforeunload` is early enough for
+// the blank page to be that frame. Not every browser fires it, so `pagehide` makes sure of the
+// clearing. Neither happens on switching tabs.
+addEventListener("pagehide", clearPage);

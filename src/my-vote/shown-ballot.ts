@@ -19,6 +19,11 @@ export class ShownBallot {
     return this.#shown;
   }
 
+  /** Forgets the electorate and every number on it, as if neither had been chosen. */
+  clear(): void {
+    this.#shown = null;
+  }
+
   /** Numbers a candidate's square. */
   place(name: string): Filling {
     return this.#change((state: BallotState): BallotState => placeNumber(state, name));

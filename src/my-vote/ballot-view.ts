@@ -37,6 +37,8 @@ export interface BallotView {
   open(electorate: Electorate): void;
   /** Brings squares, status and buttons in line; only the square named `fresh` is drawn stroke by stroke. */
   show(state: BallotState, fresh?: string): void;
+  /** Takes the candidates away, leaving the paper as before any electorate was chosen. */
+  close(): void;
 }
 
 /** One candidate's row and what is needed to keep its square up to date. */
@@ -124,6 +126,14 @@ export function mountBallotView(elements: BallotViewElements, actions: BallotAct
       undo.disabled = reset.disabled = state.numbered.length === 0;
       vote.disabled = !isComplete(state);
       if (held?.disabled) rows[0]?.square.focus();
+    },
+    close(): void {
+      rows = [];
+      list.replaceChildren();
+      total.textContent = "";
+      status.textContent = "";
+      filled.hidden = true;
+      prompt.hidden = false;
     },
   };
 }

@@ -30,6 +30,8 @@ export interface ResultView {
    * drawing only then.
    */
   show(path: VotePath): void;
+  /** Rubs out the last result, so that nothing of it is left in the page. */
+  clear(): void;
 }
 
 /** Wires the panel's buttons. */
@@ -46,6 +48,10 @@ export function mountResultView(elements: ResultViewElements, actions: ResultAct
       neverNeeded.textContent = summary.neverNeeded;
       neverNeeded.hidden = summary.neverNeeded === null;
       drawVotePath(list, votePathRows(path));
+    },
+    clear(): void {
+      for (const line of [headline, firstChoice, neverNeeded]) line.textContent = "";
+      list.replaceChildren();
     },
   };
 }
