@@ -39,8 +39,11 @@ function currentLedgers(): ReadonlyMap<string, StateLedger> {
   return expandOther.checked ? expandedLedgers : collapsedLedgers;
 }
 
-/** Shows the selected party as the controls are set: its notes, then the chart. */
-function render(): void {
+/**
+ * Shows the selected party as the controls are set: its notes, then the chart. `sweep` is true
+ * only when the party has just been chosen, not when a checkbox redraws it.
+ */
+function render(sweep: boolean = false): void {
   const partyKey = select.value;
   const ledger = currentLedgers().get(partyKey);
   if (!ledger) throw new Error(`No state-wide ledger for "${partyKey}"`);
@@ -58,7 +61,7 @@ function render(): void {
     expanded: expandOther.checked,
     description: chartDescription(partyKey, ledger, PARTY_DICTIONARY, includeOwn.checked),
   };
-  chart.show((size: ChartSize): SankeyChartOption => statewideOption(view, size));
+  chart.show((size: ChartSize): SankeyChartOption => statewideOption(view, size), { sweep });
 }
 
 /** Rebuilds the dropdown for the OTH setting and selects the party that stands in for `wanted`. */
@@ -71,9 +74,10 @@ function offerParties(wanted: string | null): string {
 
 select.addEventListener("change", (): void => {
   replaceParam(PARTY_PARAM, select.value);
-  render();
+  render(true);
 });
-includeOwn.addEventListener("change", render);
+// Wrapped, so the event is not taken for `sweep`.
+includeOwn.addEventListener("change", (): void => render());
 expandOther.addEventListener("change", (): void => {
   const previous = select.value;
   const selected = offerParties(previous);

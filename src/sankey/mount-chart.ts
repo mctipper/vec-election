@@ -32,15 +32,25 @@ export type OptionBuilder = (size: ChartSize) => SankeyChartOption;
  */
 export type Playback = (chart: unknown, done: () => void) => () => void;
 
+/** How a drawing arrives. Left out, it simply replaces the last one. */
+export interface Arrival {
+  /** True when the drawing is a new choice, which sweeps in from the left as the first one does. */
+  readonly sweep?: boolean;
+  /**
+   * Runs once over this drawing, unless the device asks for reduced motion. Any later drawing,
+   * including a resize, ends it first. The chart ignores the pointer while it runs.
+   */
+  readonly play?: Playback | undefined;
+}
+
 export interface SankeyMount {
   /**
    * Draws a view from scratch and remembers it for resizes. Call after any text around the chart
    * has been updated, as its line count decides how much height is left.
    *
-   * `play` runs once over this drawing, unless the device asks for reduced motion. Any later
-   * drawing, including a resize, ends it first. The chart ignores the pointer while it runs.
+   * `arrival` applies to this drawing only, so redrawing on a resize never repeats it.
    */
-  show(build: OptionBuilder, play?: Playback): void;
+  show(build: OptionBuilder, arrival?: Arrival): void;
 }
 
 /**
@@ -61,12 +71,15 @@ export function mountSankey(element: HTMLElement): SankeyMount {
   };
 
   /** Fits the canvas to the box before laying out, as the labels and bars are placed in pixels. */
-  const draw = (): void => {
+  const draw = (sweep: boolean = false): void => {
     if (!current) return;
     halt();
     chart.resize();
     const size = { width: chart.getWidth(), height: chart.getHeight(), narrow: matchMedia(PHONE_QUERY).matches };
     const option = current(size);
+    // ECharts plays a sankey's entrance only for a view it has not drawn before, so a sweep needs the
+    // old one dropped. So does a drawing without an entrance, or an unfinished sweep would cover it.
+    if (sweep || option.animation === false) chart.clear();
     chart.setOption(matchMedia(STILL_QUERY).matches ? { ...option, animation: false } : option, { notMerge: true });
   };
 
@@ -75,7 +88,8 @@ export function mountSankey(element: HTMLElement): SankeyMount {
     // Hovering would fight the playback over opacity.
     element.style.pointerEvents = "none";
     try {
-      stopPlaying = playback(chart, draw);
+      // Wrapped, so nothing a playback passes to `done` can be taken for `sweep`.
+      stopPlaying = playback(chart, (): void => draw());
     } catch (error) {
       console.warn("Showing the chart without animation", error);
       draw();
@@ -88,9 +102,9 @@ export function mountSankey(element: HTMLElement): SankeyMount {
   }).observe(element);
 
   return {
-    show(build: OptionBuilder, play?: Playback): void {
+    show(build: OptionBuilder, { sweep = false, play }: Arrival = {}): void {
       current = build;
-      draw();
+      draw(sweep);
       // Asked at each call, as the setting can change while the page is open.
       if (play && !matchMedia(STILL_QUERY).matches) start(play);
     },
