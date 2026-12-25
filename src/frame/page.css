@@ -1,4 +1,4 @@
-/* Page frame shared by both pages, so they cannot drift apart. */
+/* Page frame shared by every page, so they cannot drift apart. */
 :root {
   --bg: #f6f7f9;
   --surface: #ffffff;
@@ -32,6 +32,8 @@ h1 {
   font-weight: 700;
   letter-spacing: -0.01em;
 }
+/* The title links to the landing page, but should still read as a title. */
+h1 a { color: inherit; text-decoration: none; }
 
 .subheader { margin: 2px 0 0; font-size: 14px; color: var(--muted); }
 .subheader a { color: var(--accent); }

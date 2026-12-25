@@ -1,24 +1,51 @@
 /** One page of the site, as the shared frame and the build need to know it. */
 export interface Page {
   /** Stable key naming the page's build entry. */
-  readonly id: "statewide" | "electorate";
-  /** HTML file at the repo root; also the page's path below the base path. */
-  readonly file: string;
-  /** The words that set this page apart in the header, which adds the ones every page shares. */
-  readonly name: string;
+  readonly id: "landing" | "statewide" | "electorate";
+  /**
+   * The page's address below the base path, which is also its folder below `src/`. Empty for the
+   * landing page, and otherwise ends in a slash, so no link relies on the host adding one.
+   */
+  readonly path: string;
 }
 
-export const STATEWIDE_PAGE: Page = {
+/** A page the header lists. */
+export interface NavPage extends Page {
+  /** The words that set this page apart in the header. */
+  readonly name: string;
+  /** Words following the name on wide screens only, for pages that share a kind. */
+  readonly sharedSuffix?: string;
+}
+
+const FLOW_SUFFIX = "Preference Flow";
+
+/** Listed apart from the header's pages, as the site title is what leads to it. */
+export const LANDING_PAGE: Page = {
+  id: "landing",
+  path: "",
+};
+
+export const STATEWIDE_PAGE: NavPage = {
   id: "statewide",
-  file: "index.html", // the landing page, so it is served at the bare base path
+  path: "statewide/",
   name: "Statewide",
+  sharedSuffix: FLOW_SUFFIX,
 };
 
-export const ELECTORATE_PAGE: Page = {
+export const ELECTORATE_PAGE: NavPage = {
   id: "electorate",
-  file: "electorate.html",
+  path: "electorate/",
   name: "Electorate",
+  sharedSuffix: FLOW_SUFFIX,
 };
 
-/** Every page the build outputs, in the order the header lists them. */
-export const PAGES: readonly Page[] = [STATEWIDE_PAGE, ELECTORATE_PAGE];
+/** The pages the header links to, in the order it lists them. */
+export const NAV_PAGES: readonly NavPage[] = [STATEWIDE_PAGE, ELECTORATE_PAGE];
+
+/** Every page the build outputs. */
+export const PAGES: readonly Page[] = [LANDING_PAGE, ...NAV_PAGES];
+
+/** The page's HTML file, relative to `src/`. Every page is an `index.html` in its own folder. */
+export function pageFile(page: Page): string {
+  return `${page.path}index.html`;
+}

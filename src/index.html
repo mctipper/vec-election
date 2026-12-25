@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!--
+    Links to a party were shared as this address, before Statewide moved. A plain inline script ahead
+    of the styles, so the landing page never flashes up; replace, so Back is not trapped.
+  -->
+  <script>
+    if (new URLSearchParams(location.search).has("party")) {
+      location.replace("statewide/" + location.search + location.hash);
+    }
+  </script>
+  <title>2026 Victorian Election</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/frame/page.css" />
+</head>
+<body>
+  <!-- frame:header -->
+
+  <main>
+    <!-- Relative, as Vite does not add the base path to a link. -->
+    <ul>
+      <li><a href="statewide/">Statewide Preference Flow</a></li>
+      <li><a href="electorate/">Electorate Preference Flow</a></li>
+    </ul>
+  </main>
+
+  <!-- frame:footer -->
+</body>
+</html>

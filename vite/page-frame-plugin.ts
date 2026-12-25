@@ -1,7 +1,7 @@
-import { basename } from "node:path";
+import { relative, sep } from "node:path";
 import type { IndexHtmlTransformContext, Plugin, ResolvedConfig } from "vite";
 import { renderFooter, renderHeader } from "#src/frame/frame-html.ts";
-import { PAGES, type Page } from "#src/frame/pages.ts";
+import { PAGES, pageFile, type Page } from "#src/frame/pages.ts";
 
 const HEADER_SLOT = "<!-- frame:header -->";
 const FOOTER_SLOT = "<!-- frame:footer -->";
@@ -14,17 +14,20 @@ const FOOTER_SLOT = "<!-- frame:footer -->";
  */
 export function pageFrame(): Plugin {
   let basePath = "/";
+  let root = "";
   return {
     name: "vec-election:page-frame",
     configResolved(config: ResolvedConfig): void {
       basePath = config.base;
+      root = config.root;
     },
     transformIndexHtml: {
       // After Vite's own URL rewriting, so the base path is not applied to the links twice.
       order: "post",
       handler(html: string, context: IndexHtmlTransformContext): string {
-        const file = basename(context.filename);
-        const page = PAGES.find((candidate: Page): boolean => candidate.file === file);
+        // Relative to the root, as every page is named index.html.
+        const file = relative(root, context.filename).split(sep).join("/");
+        const page = PAGES.find((candidate: Page): boolean => pageFile(candidate) === file);
         if (!page) {
           throw new Error(`Page frame: ${file} is not listed in PAGES`);
         }
