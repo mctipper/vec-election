@@ -11,6 +11,9 @@ Domain terms for the **mctipper/vec-election** project (the 2026 Victorian Elect
 | Primary vs preference | The split between votes that chose a candidate as their first preference and votes that land on them through preferences. |
 | Sankey diagram | A flow diagram showing primary-vote and preference-vote splits per round and receiver. |
 | Two-Candidate-Preferred (2CP) | The final head-to-head comparison between the last two remaining candidates, showing the flow of preferences between them. Not the same as Two-Party-Preferred (2PP). |
+| Eliminated | Out of the count for holding the fewest votes; the candidate's ballots then move to their next preferences. Not "excluded" or "knocked out". |
+| Ballot | One voter's numbering of every candidate in an electorate, from 1 up. Not "vote card" or "voting card". |
+| Vote path | The candidates who hold a ballot in turn as others are eliminated, from its number 1 to one of the final two. |
 | Party | A label under which candidates stood, as recorded by the VEC. Each has one name and one abbreviation. |
 | Party group | The unit used for state-wide comparison: a party that won at least 2% of the state-wide primary vote, Independents, or OTH. Liberal and Nationals are always separate groups. |
 | OTH (Other Parties) | The party group for every party below 2% of the state-wide primary vote. Its members are still shown individually within an electorate. |

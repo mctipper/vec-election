@@ -4,7 +4,7 @@
  * Usage:
  *   node scripts/scrape-vec-data.ts Albert-Park     # single electorate
  *   node scripts/scrape-vec-data.ts                 # defaults to Albert-Park
- *   node scripts/scrape-vec-data.ts all             # all 2026 electorates from 2026-electorates.json
+ *   node scripts/scrape-vec-data.ts all             # all 2026 electorates from scripts/scraper/2026-electorates.json
  *
  * Requests are made one at a time, to avoid spamming VEC websites.
  * Re-runnable: if the website changes, fix `scripts/scraper/parse-results-page.ts` and re-run.
@@ -17,7 +17,7 @@ import { scrapeAll } from "#scripts/scraper/scrape-all.ts";
 import { scrapeElectorate } from "#scripts/scraper/scrape-electorate.ts";
 
 const DATA_DIR = join(process.cwd(), "src", "data");
-const INDEX_PATH = join(process.cwd(), "2026-electorates.json");
+const INDEX_PATH = join(process.cwd(), "scripts", "scraper", "2026-electorates.json");
 const DEFAULT_SLUG = "Albert-Park";
 
 /** Scrapes the whole index, then lists any failures and marks the process as failed. */

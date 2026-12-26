@@ -31,20 +31,20 @@ describe("partyChoices", (): void => {
 describe("selectedParty", (): void => {
   const everyMinor = expanded.minors;
 
-  it.each<[string, string | null, PartyChoices, string]>([
-    ["nothing wanted gives the fallback", null, collapsed, "ON"],
+  it.each<[string, string | null, PartyChoices, string | null]>([
+    ["nothing wanted gives nothing", null, collapsed, null],
     ["a group on offer is kept", "GRN", collapsed, "GRN"],
     ["a group is kept when expanding", "GRN", expanded, "GRN"],
     ["a minor party on offer is kept", "FF", expanded, "FF"],
     ["expanded OTH becomes the biggest giver", "OTH", expanded, "AJP"],
     ["a collapsed minor party becomes OTH", "FF", collapsed, "OTH"],
-    ["an unknown value gives the fallback", "XYZ", collapsed, "ON"],
-    ["an unknown value gives the fallback when expanded", "XYZ", expanded, "ON"],
-  ])("%s", (_case: string, wanted: string | null, offered: PartyChoices, selected: string): void => {
-    expect(selectedParty(wanted, offered, everyMinor, "ON")).toBe(selected);
+    ["an unknown value gives nothing", "XYZ", collapsed, null],
+    ["an unknown value gives nothing when expanded", "XYZ", expanded, null],
+  ])("%s", (_case: string, wanted: string | null, offered: PartyChoices, selected: string | null): void => {
+    expect(selectedParty(wanted, offered, everyMinor)).toBe(selected);
   });
 
-  it("gives the fallback for OTH when no minor party stood", (): void => {
-    expect(selectedParty("OTH", { groups: ["ON"], minors: [] }, [], "ON")).toBe("ON");
+  it("gives nothing for OTH when no minor party stood", (): void => {
+    expect(selectedParty("OTH", { groups: ["ON"], minors: [] }, [])).toBeNull();
   });
 });

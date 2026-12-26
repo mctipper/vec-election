@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Statewide Preference Flow — 2026 Victorian Election</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <!-- Linked here, not imported by the script, so the first paint waits for the styles in development too. -->
+  <link rel="stylesheet" href="/frame/page.css" />
+  <script type="module" src="/statewide/statewide-page.ts"></script>
+</head>
+<body>
+  <!-- frame:header -->
+
+  <main>
+    <section class="panel unchosen" id="party-panel">
+      <div class="panel-header">
+        <h2 class="panel-title">How did preferences flow for a single party?</h2>
+      </div>
+      <select id="party-select" class="picker" aria-label="Party" autocomplete="off"></select>
+      <p class="choice-prompt" id="party-prompt" hidden>Choose a party to see where its preferences came from and went to.</p>
+      <div class="chosen">
+        <!-- The chart's description is set as its label, which only a role makes screen readers announce. -->
+        <div id="party-sankey" class="sankey-box" role="img" style="--sankey-min: 460px;"></div>
+        <p class="panel-subtitle panel-note" id="party-note"></p>
+        <p class="panel-subtitle panel-note" id="party-ratio"></p>
+        <h3 class="options-title" id="options-title">Options</h3>
+        <div class="options" role="group" aria-labelledby="options-title">
+          <label><input type="checkbox" id="include-own" autocomplete="off" /> Include primary votes and votes kept to the final two</label>
+          <label><input type="checkbox" id="expand-other" autocomplete="off" /> Show every minor party (expand OTH)</label>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- frame:footer -->
+</body>
+</html>

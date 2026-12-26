@@ -1,4 +1,5 @@
 // Entry for the electorate page: its controls and chart are wired up here.
+import { showChosen } from "#src/dom/choice-panel.ts";
 import { readParam, replaceParam } from "#src/dom/query-param.ts";
 import { requireElement } from "#src/dom/require-element.ts";
 import type { DistributionRound, Electorate } from "#src/election/types.ts";
@@ -19,9 +20,16 @@ import { electorateStages, finalTwo, roundOutcome, type Standing } from "#src/vo
 
 const ELECTORATE_PARAM = "electorate";
 
+/** How a step arrives: swept in as a new choice, with its round played, or just drawn. */
+type Motion = "sweep" | "round" | "still";
+
 // First, so the version is known even if the page then fails.
 logVersion();
 
+const choicePanel = {
+  panel: requireElement("electorate-panel", HTMLElement),
+  prompt: requireElement("electorate-prompt", HTMLParagraphElement),
+};
 const input = requireElement("electorate-select", HTMLInputElement);
 const list = requireElement("electorate-list", HTMLUListElement);
 const primaryKey = requireElement("key-primary", HTMLSpanElement);
@@ -50,15 +58,15 @@ const controls = mountStepControls(
   },
   (action: StepAction): void => {
     // Only going forwards plays the round; Start asks for "next" too.
-    draw(count.press(action), action === "next");
+    draw(count.press(action), action === "next" ? "round" : "still");
   },
 );
 
 /**
- * Draws the current step: the controls, then the chart, playing the round if `animate`.
+ * Draws the current step: the controls, then the chart, arriving as `motion` says.
  * The words are final at once; only the chart is revealed over time.
  */
-function draw({ electorate, stages, state: current }: Shown, animate: boolean = false): void {
+function draw({ electorate, stages, state: current }: Shown, motion: Motion): void {
   const { step, rounds } = current;
   // Text first, as its line count decides how much height the chart has.
   controls.show(current, step ? roundOutcome(electorate, stages, step).excluded : null);
@@ -71,16 +79,17 @@ function draw({ electorate, stages, state: current }: Shown, animate: boolean = 
       ? roundDescription(electorate, stages, step)
       : electorateDescription(electorate, stages),
   };
-  chart.show(
-    (size: ChartSize): SankeyChartOption => electorateOption(view, size),
-    animate && step > 0 ? roundAnimation(step, step === rounds) : undefined,
-  );
+  chart.show((size: ChartSize): SankeyChartOption => electorateOption(view, size), {
+    sweep: motion === "sweep",
+    play: motion === "round" && step > 0 ? roundAnimation(step, step === rounds) : undefined,
+  });
 }
 
-/** Shows one electorate from its overview: the key and key point, then the controls and chart. */
+/** Shows a newly chosen electorate from its overview: the key and key point, then the controls and chart. */
 function render(electorate: Electorate): void {
   const stages = electorateStages(electorate, PARTY_DICTIONARY);
   const [winner] = finalTwo(electorate, stages);
+  showChosen(choicePanel, true);
 
   primaryKey.style.background = winner.colour;
   preferenceKey.style.background = preferenceShade(winner.colour);
@@ -89,18 +98,17 @@ function render(electorate: Electorate): void {
   controls.prepare(electorate.rounds.map(
     (_: DistributionRound, index: number): Standing => roundOutcome(electorate, stages, index + 1).excluded,
   ));
-  draw(count.open(electorate, stages));
+  draw(count.open(electorate, stages), "sweep");
 }
 
-// The list is sorted by name, so the first is the default. An unknown or missing slug gets it.
-const initial = bySlug.get(readParam(ELECTORATE_PARAM) ?? "") ?? electorates[0];
-if (!initial) throw new Error("No electorate to show");
+// Null for a missing or unknown slug, which leaves the page asking for a choice.
+const initial = bySlug.get(readParam(ELECTORATE_PARAM) ?? "") ?? null;
 
 mountSearchPicker({
   input,
   list,
   options: electorates.map(({ slug, electorate }: Electorate): PickerOption => ({ value: slug, label: electorate })),
-  value: initial.slug,
+  value: initial?.slug ?? null,
   onPick: (slug: string): void => {
     const picked = bySlug.get(slug);
     if (!picked) throw new Error(`No electorate "${slug}"`);
@@ -108,4 +116,5 @@ mountSearchPicker({
     render(picked);
   },
 });
-render(initial);
+if (initial) render(initial);
+else showChosen(choicePanel, false);

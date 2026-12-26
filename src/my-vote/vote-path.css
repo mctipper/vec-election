@@ -1,0 +1,69 @@
+/*
+ * The vote path of `vote-path-view.ts`: one column of rows, a mark or square in the first 44px and
+ * words beside it, strung on a line down the middle of that first column.
+ */
+.vote-path {
+  /* The whole run, however many rows share it. */
+  --run: 2.5s;
+  --broken: #9aa1ab;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.vote-path li { position: relative; display: grid; grid-template-columns: 44px 1fr; gap: 14px; padding-bottom: 14px; }
+
+/* Behind the marks, which are positioned so that they paint over it. */
+.vote-path .rail { position: absolute; top: 0; bottom: 0; }
+.vote-path .rail.solid { left: 19px; width: 6px; background: var(--colour); }
+.vote-path .rail.broken { left: 21px; width: 2px; background: repeating-linear-gradient(var(--broken) 0 5px, transparent 5px 10px); }
+
+.vote-path .number { position: relative; width: 44px; height: 44px; background: #ffffff; border: 1.5px solid var(--paper-ink); }
+.vote-path .name { display: block; font-size: 16px; }
+.vote-path .chip { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 2px; background: var(--colour); }
+.vote-path .move { display: block; }
+.vote-path .no-vote { color: #7a4b00; }
+
+/* Whoever the vote counted for is ringed. */
+.vote-path .last { padding-top: 6px; }
+.vote-path .last .number { outline: 4px solid var(--colour); outline-offset: 2px; }
+/* Starts behind the square, so no stub of line shows above the ring. */
+.vote-path .last .rail { top: 12px; }
+
+.vote-path .mark { position: relative; justify-self: center; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #ffffff; border: 2px solid var(--text); }
+.vote-path .mark svg { width: 12px; height: 12px; fill: none; stroke: var(--text); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.vote-path .tick { border-color: var(--colour); }
+.vote-path .end { background: var(--colour); border-color: var(--colour); box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px var(--colour); }
+.vote-path .gain { display: block; font-size: 12px; color: var(--muted); }
+
+/* Indented off the line, which carries on beside it as dashes. */
+.vote-path .skipped { grid-template-columns: 28px 1fr; gap: 10px; align-items: center; margin-left: 58px; font-size: 13px; color: var(--muted); }
+.vote-path .skipped::before { content: ""; position: absolute; left: -36px; top: 0; bottom: 0; border-left: 2px dashed var(--broken); }
+.vote-path .skipped .number { width: 28px; height: 28px; border: 1.5px dashed #8b93a0; opacity: 0.8; }
+
+.vote-path .bars { display: grid; gap: 5px; margin-top: 8px; font-size: 13px; }
+.vote-path .bar { display: grid; grid-template-columns: 1fr auto; gap: 1px 8px; }
+.vote-path .length { grid-column: 1 / 3; height: 10px; border-radius: 0 4px 4px 0; background: var(--colour); }
+.vote-path .held { font-weight: 700; }
+.vote-path .final .words > b { display: block; }
+
+/* Read aloud but not seen: the pencilled strokes say it to the eye. */
+.vote-path .spoken { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/*
+ * The line draws itself. Each row takes an equal share of the run, so the line keeps one pace.
+ * A skipped row fades as a whole, taking its dashes with it; elsewhere the solid line grows down
+ * while what sits on it fades in.
+ */
+.vote-path li { --share: calc(var(--run) / var(--rows)); --wait: calc(var(--share) * var(--row)); }
+.vote-path .skipped,
+.vote-path li:not(.skipped) > :not(.solid) { animation: vote-path-appear var(--share) var(--wait) ease-out backwards; }
+.vote-path .rail.solid { transform-origin: top; animation: vote-path-grow var(--share) var(--wait) linear backwards; }
+@keyframes vote-path-appear { from { opacity: 0; } }
+@keyframes vote-path-grow { from { transform: scaleY(0); } }
+@media (prefers-reduced-motion: reduce) {
+  .vote-path .skipped,
+  .vote-path li:not(.skipped) > :not(.solid),
+  .vote-path .rail.solid { animation: none; }
+}
