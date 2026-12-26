@@ -1,4 +1,5 @@
 // Entry for the electorate page: its controls and chart are wired up here.
+import { showChosen } from "#src/dom/choice-panel.ts";
 import { readParam, replaceParam } from "#src/dom/query-param.ts";
 import { requireElement } from "#src/dom/require-element.ts";
 import type { DistributionRound, Electorate } from "#src/election/types.ts";
@@ -25,6 +26,10 @@ type Motion = "sweep" | "round" | "still";
 // First, so the version is known even if the page then fails.
 logVersion();
 
+const choicePanel = {
+  panel: requireElement("electorate-panel", HTMLElement),
+  prompt: requireElement("electorate-prompt", HTMLParagraphElement),
+};
 const input = requireElement("electorate-select", HTMLInputElement);
 const list = requireElement("electorate-list", HTMLUListElement);
 const primaryKey = requireElement("key-primary", HTMLSpanElement);
@@ -84,6 +89,7 @@ function draw({ electorate, stages, state: current }: Shown, motion: Motion): vo
 function render(electorate: Electorate): void {
   const stages = electorateStages(electorate, PARTY_DICTIONARY);
   const [winner] = finalTwo(electorate, stages);
+  showChosen(choicePanel, true);
 
   primaryKey.style.background = winner.colour;
   preferenceKey.style.background = preferenceShade(winner.colour);
@@ -95,15 +101,14 @@ function render(electorate: Electorate): void {
   draw(count.open(electorate, stages), "sweep");
 }
 
-// The list is sorted by name, so the first is the default. An unknown or missing slug gets it.
-const initial = bySlug.get(readParam(ELECTORATE_PARAM) ?? "") ?? electorates[0];
-if (!initial) throw new Error("No electorate to show");
+// Null for a missing or unknown slug, which leaves the page asking for a choice.
+const initial = bySlug.get(readParam(ELECTORATE_PARAM) ?? "") ?? null;
 
 mountSearchPicker({
   input,
   list,
   options: electorates.map(({ slug, electorate }: Electorate): PickerOption => ({ value: slug, label: electorate })),
-  value: initial.slug,
+  value: initial?.slug ?? null,
   onPick: (slug: string): void => {
     const picked = bySlug.get(slug);
     if (!picked) throw new Error(`No electorate "${slug}"`);
@@ -111,4 +116,5 @@ mountSearchPicker({
     render(picked);
   },
 });
-render(initial);
+if (initial) render(initial);
+else showChosen(choicePanel, false);

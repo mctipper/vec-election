@@ -6,7 +6,7 @@ Where preferences went in the 2026 Victorian Election: a static site with a land
 - **Electorate Preference Flow**: every round of the count in one electorate, all at once or one elimination at a time.
 - **My Vote**: fill in a ballot and see where that vote would have gone in the real count. Nothing entered is saved or sent anywhere.
 
-`?party=` opens Statewide on a particular party, such as `statewide/?party=GRN`, and `?electorate=` opens Electorate on a particular electorate, such as `electorate/?electorate=footscray`. Links to the old addresses, `/?party=` and `/electorate.html?electorate=`, are forwarded.
+`?party=` opens Statewide on a particular party, such as `statewide/?party=GRN`, and `?electorate=` opens Electorate on a particular electorate, such as `electorate/?electorate=footscray`. Without one, or with a name it does not know, each page asks for a choice and shows nothing else. Links to the old addresses, `/?party=` and `/electorate.html?electorate=`, are forwarded.
 
 ## Getting started
 
