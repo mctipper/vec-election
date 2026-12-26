@@ -38,16 +38,15 @@ export function partyChoices(
  * A wanted party that is on offer is kept. OTH, once expanded, becomes the minor party that gave
  * the most preferences; a minor party, once OTH is collapsed, becomes OTH. `everyMinor` lists the
  * minor parties whether or not they are on offer, which tells a hidden one from an unknown value.
- * Anything unknown gives `fallback`.
+ * Null when nothing is wanted, or for anything unknown.
  */
 export function selectedParty(
   wanted: string | null,
   offered: PartyChoices,
   everyMinor: readonly string[],
-  fallback: string,
-): string {
-  if (wanted === null) return fallback;
+): string | null {
+  if (wanted === null) return null;
   if (offered.groups.includes(wanted) || offered.minors.includes(wanted)) return wanted;
-  if (wanted === OTHER_GROUP) return offered.minors[0] ?? fallback;
-  return everyMinor.includes(wanted) ? OTHER_GROUP : fallback;
+  if (wanted === OTHER_GROUP) return offered.minors[0] ?? null;
+  return everyMinor.includes(wanted) ? OTHER_GROUP : null;
 }

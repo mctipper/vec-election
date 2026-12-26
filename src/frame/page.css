@@ -82,6 +82,11 @@ main { flex: 1 0 auto; display: flex; flex-direction: column; width: 100%; max-w
 
 .picker { align-self: flex-start; max-width: 100%; font: inherit; padding: 4px 8px; margin-bottom: 12px; }
 
+/* Only a group for hiding, so what is inside is laid out as if it were not there. */
+.chosen { display: contents; }
+.unchosen .chosen { display: none; }
+.choice-prompt { margin: 0; padding: 48px 24px; text-align: center; font-size: 14px; color: var(--muted); }
+
 .options-title { margin: 16px 0 6px; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .options { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 12px; color: var(--muted); margin-bottom: 8px; }
 

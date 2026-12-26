@@ -1,7 +1,7 @@
 /** Puts a sankey on the page and keeps it fitted to its box. The only place ECharts is started. */
 import { SankeyChart } from "echarts/charts";
 import { AriaComponent, GraphicComponent, TooltipComponent } from "echarts/components";
-import { init, use } from "echarts/core";
+import { init, use, type ECharts } from "echarts/core";
 import { CanvasRenderer } from "echarts/renderers";
 import type { SankeyChartOption } from "#src/sankey/chart-option.ts";
 import { drawnSankey, type DrawnBar } from "#src/sankey/drawn-sankey.ts";
@@ -71,14 +71,15 @@ function freeFirstLabels(chart: unknown): void {
 }
 
 /**
- * Starts a chart in `element`, redrawing whenever the element changes size.
+ * Prepares a chart in `element`, redrawing whenever the element changes size. The element may be
+ * hidden until the first `show`.
  *
  * Animation is left out when the device asks for reduced motion.
  */
 export function mountSankey(element: HTMLElement): SankeyMount {
-  const chart = init(element);
+  // Started by the first drawing, as until then the box may be hidden and so have no size.
+  let started: ECharts | null = null;
   let current: OptionBuilder | null = null;
-  let drawn = false;
   let stopPlaying: (() => void) | null = null;
 
   /** Ends any playback and gives the pointer back. Leaves the chart as the playback had it. */
@@ -92,13 +93,15 @@ export function mountSankey(element: HTMLElement): SankeyMount {
   const draw = (sweep: boolean = false): void => {
     if (!current) return;
     halt();
+    const first = started === null;
+    const chart = (started ??= init(element));
     chart.resize();
     const still = matchMedia(STILL_QUERY).matches;
     const size: ChartSize = {
       width: chart.getWidth(),
       height: chart.getHeight(),
       narrow: matchMedia(PHONE_QUERY).matches,
-      sweeping: !still && (sweep || !drawn), // the first drawing always sweeps
+      sweeping: !still && (sweep || first), // the first drawing always sweeps
     };
     const option = current(size);
     // ECharts plays a sankey's entrance only for a view it has not drawn before, so a sweep needs the
@@ -106,11 +109,10 @@ export function mountSankey(element: HTMLElement): SankeyMount {
     if (sweep || option.animation === false) chart.clear();
     chart.setOption(still ? { ...option, animation: false } : option, { notMerge: true });
     if (size.sweeping) freeFirstLabels(chart);
-    drawn = true;
   };
 
-  /** Runs `playback` over the chart just drawn, keeping the finished picture if it cannot start. */
-  const start = (playback: Playback): void => {
+  /** Runs `playback` over `chart`, just drawn, keeping the finished picture if it cannot start. */
+  const start = (chart: ECharts, playback: Playback): void => {
     // Hovering would fight the playback over opacity.
     element.style.pointerEvents = "none";
     try {
@@ -124,7 +126,8 @@ export function mountSankey(element: HTMLElement): SankeyMount {
 
   // The observer also reports the size it starts with, and changes `show` has already drawn.
   new ResizeObserver((): void => {
-    if (element.clientWidth !== chart.getWidth() || element.clientHeight !== chart.getHeight()) draw();
+    if (!started) return;
+    if (element.clientWidth !== started.getWidth() || element.clientHeight !== started.getHeight()) draw();
   }).observe(element);
 
   return {
@@ -132,7 +135,7 @@ export function mountSankey(element: HTMLElement): SankeyMount {
       current = build;
       draw(sweep);
       // Asked at each call, as the setting can change while the page is open.
-      if (play && !matchMedia(STILL_QUERY).matches) start(play);
+      if (started && play && !matchMedia(STILL_QUERY).matches) start(started, play);
     },
   };
 }
