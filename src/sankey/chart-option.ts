@@ -3,7 +3,7 @@ import type { SankeySeriesOption } from "echarts/charts";
 import type { AriaComponentOption, GraphicComponentOption, TooltipComponentOption } from "echarts/components";
 import type { ComposeOption } from "echarts/core";
 import type { TextGraphic } from "#src/sankey/text-graphic.ts";
-import { NODE_WIDTH } from "#src/sankey/theme.ts";
+import { NODE_WIDTH, SWEEP_DURATION } from "#src/sankey/theme.ts";
 
 /** Limited to the parts the site registers, so using an unregistered one fails the type check. */
 export type SankeyChartOption = ComposeOption<
@@ -22,6 +22,9 @@ export function baseSeries(extra: SankeySeriesOption): SankeySeriesOption {
     nodeWidth: NODE_WIDTH,
     layoutIterations: 0, // keep the model's ordering
     draggable: false,
+    // ECharts' own defaults, stated because text timed to the sweep relies on them.
+    animationDuration: SWEEP_DURATION,
+    animationEasing: "linear",
     emphasis: { focus: "adjacency" },
     ...extra,
   };

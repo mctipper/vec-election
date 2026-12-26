@@ -16,6 +16,7 @@ import { blend, type LinearGradient } from "#src/sankey/gradients.ts";
 import { textWidth, widestText } from "#src/sankey/measure-text.ts";
 import type { ChartSize } from "#src/sankey/mount-chart.ts";
 import { spreadColumns, type Placeable } from "#src/sankey/spread-columns.ts";
+import { enterWithSweep } from "#src/sankey/sweep-text.ts";
 import { textGraphic, type TextGraphic } from "#src/sankey/text-graphic.ts";
 import { INK } from "#src/sankey/theme.ts";
 import { ranked } from "#src/vote-model/ranked.ts";
@@ -117,7 +118,12 @@ export function statewideOption(view: StatewideView, size: ChartSize): SankeyCha
   const data = columns.flat();
   for (const node of data) node.label.fontSize = fontSize;
 
-  const centre = box.left + (size.width - box.left - box.right) / 2;
+  const plot = { left: box.left, right: size.width - box.right };
+  const centre = (plot.left + plot.right) / 2;
+
+  /** Keeps text drawn over the bars or flows from showing before they do. `edge` is its right-hand edge. */
+  const arriving = (item: TextGraphic, edge: number): TextGraphic =>
+    size.sweeping ? enterWithSweep(item, edge, plot) : item;
 
   /**
    * Party codes inside one side's bars, skipping any bar too small to hold its text.
@@ -127,7 +133,8 @@ export function statewideOption(view: StatewideView, size: ChartSize): SankeyCha
     nodes.filter(holdsCode).map((node: StateNode): TextGraphic => {
       const y = box.top + (node.localY ?? 0) * extent + (node.value * scale) / 2;
       const item = textGraphic(node.code, { x, y });
-      return { ...item, z: 10, style: { ...item.style, fill: inkOn(node.colour), font: codeFont } };
+      const code = { ...item, z: 10, style: { ...item.style, fill: inkOn(node.colour), font: codeFont } };
+      return arriving(code, x + nodeWidth / 2);
     });
 
   /** Heading style shared by the party name and the two totals. */
@@ -145,19 +152,21 @@ export function statewideOption(view: StatewideView, size: ChartSize): SankeyCha
     const flowMiddle = (middle.localY ?? 0) * extent + (ownVotes + votes / 2) * scale;
     const position = { x: centre + direction * (nodeWidth / 2 + (narrow ? 2 : 4)), y: box.top + flowMiddle };
     const item = heading(textGraphic(`${title}\n${fmt(votes)}`, position, direction < 0 ? "right" : "left"));
-    return [{
+    const edge = direction < 0 ? position.x : position.x + widestText([title, fmt(votes)], item.style.font);
+    const total = {
       ...item,
       z: 10, // above the flows, which otherwise paint over it
       style: { ...item.style, backgroundColor: "rgba(255,255,255,0.85)", padding: narrow ? 3 : [5, 9], borderRadius: 6 },
-    }];
+    };
+    return [arriving(total, edge)];
   };
 
   const graphic = [
     ...(narrow ? [] : [heading(textGraphic(`${name} (${partyKey})`, { x: centre, y: 12 }))]),
     ...flowTotal("Received", ledger.received, includeOwn ? ledger.primary : 0, -1),
     ...flowTotal("Given", ledger.given, includeOwn ? ledger.kept : 0, 1),
-    ...partyCodes(left.nodes, box.left + nodeWidth / 2),
-    ...partyCodes(right.nodes, size.width - box.right - nodeWidth / 2),
+    ...partyCodes(left.nodes, plot.left + nodeWidth / 2),
+    ...partyCodes(right.nodes, plot.right - nodeWidth / 2),
   ];
   const series = baseSeries({ ...box, nodeWidth, nodeGap: GAP, data, links: [...left.links, ...right.links] });
   return chartOption(series, view.description, graphic);

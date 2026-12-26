@@ -14,6 +14,8 @@ const STILL_QUERY = "(prefers-reduced-motion: reduce)";
 
 /** What an option builder needs to know to lay a chart out. */
 export interface ChartSize {
+  /** True when this drawing sweeps in, so anything outside the sankey itself can be timed to it. */
+  readonly sweeping: boolean;
   /** Pixels available to the chart. */
   readonly width: number;
   readonly height: number;
@@ -61,6 +63,7 @@ export interface SankeyMount {
 export function mountSankey(element: HTMLElement): SankeyMount {
   const chart = init(element);
   let current: OptionBuilder | null = null;
+  let drawn = false;
   let stopPlaying: (() => void) | null = null;
 
   /** Ends any playback and gives the pointer back. Leaves the chart as the playback had it. */
@@ -75,12 +78,19 @@ export function mountSankey(element: HTMLElement): SankeyMount {
     if (!current) return;
     halt();
     chart.resize();
-    const size = { width: chart.getWidth(), height: chart.getHeight(), narrow: matchMedia(PHONE_QUERY).matches };
+    const still = matchMedia(STILL_QUERY).matches;
+    const size: ChartSize = {
+      width: chart.getWidth(),
+      height: chart.getHeight(),
+      narrow: matchMedia(PHONE_QUERY).matches,
+      sweeping: !still && (sweep || !drawn), // the first drawing always sweeps
+    };
     const option = current(size);
     // ECharts plays a sankey's entrance only for a view it has not drawn before, so a sweep needs the
     // old one dropped. So does a drawing without an entrance, or an unfinished sweep would cover it.
     if (sweep || option.animation === false) chart.clear();
-    chart.setOption(matchMedia(STILL_QUERY).matches ? { ...option, animation: false } : option, { notMerge: true });
+    chart.setOption(still ? { ...option, animation: false } : option, { notMerge: true });
+    drawn = true;
   };
 
   /** Runs `playback` over the chart just drawn, keeping the finished picture if it cannot start. */

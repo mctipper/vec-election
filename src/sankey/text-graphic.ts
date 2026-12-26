@@ -19,6 +19,10 @@ export interface TextGraphic {
     readonly padding?: number | number[];
     readonly borderRadius?: number;
   };
+  /** Where its entrance starts from. Left out, the text is there at once. */
+  readonly enterFrom?: { readonly style: { readonly opacity: number } };
+  /** Timing of that entrance, in milliseconds. */
+  readonly enterAnimation?: { readonly delay: number; readonly duration: number };
 }
 
 /** Small muted text that ignores the pointer, anchored at its vertical middle. */
