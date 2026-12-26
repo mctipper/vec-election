@@ -22,6 +22,8 @@ export interface Fadeable {
 export interface DrawnLabel extends Fadeable {
   /** The top left corner of its text, in chart pixels. Throws `DrawnSankeyError` if it is not laid out. */
   corner(): { readonly x: number; readonly y: number };
+  /** Lets it show in full while the chart is still sweeping in. */
+  ignoreSweep(): void;
 }
 
 /** A layer over the chart. What is added stays through redraws until it is removed. */
@@ -35,7 +37,8 @@ type Displayable = InstanceType<typeof graphic.Circle>;
 export interface DrawnBar extends Fadeable {
   /** The node's entry in the series data, as given to ECharts. */
   readonly item: unknown;
-  /** The top edge and height, in the series' own pixels. */
+  /** The left and top edges and the height, in the series' own pixels. */
+  readonly left: number;
   readonly top: number;
   readonly height: number;
   /** The opacity it was drawn with. */
@@ -97,7 +100,10 @@ interface StyledElement {
 interface LabelElement extends StyledElement {
   /** The matrix placing it on the chart, once drawn. */
   readonly transform?: unknown;
+  /** Exempts it from every clip above it, the sweep included. */
+  ignoreClip?: boolean;
   getBoundingRect(): unknown;
+  markRedraw(): unknown;
 }
 interface OverlayInternals {
   add(shape: Displayable): unknown;
@@ -157,7 +163,7 @@ function fadeable(target: StyledElement): Fadeable {
 
 /** Wraps a label's text element. */
 function drawnLabel(value: unknown): DrawnLabel {
-  const text = expect<LabelElement>(value, ["setStyle", "animateTo", "getBoundingRect"], "label");
+  const text = expect<LabelElement>(value, ["setStyle", "animateTo", "getBoundingRect", "markRedraw"], "label");
   return {
     ...fadeable(text),
     corner(): { x: number; y: number } {
@@ -170,6 +176,10 @@ function drawnLabel(value: unknown): DrawnLabel {
       const { 4: dx, 5: dy } = matrix;
       if (typeof dx !== "number" || typeof dy !== "number") throw new DrawnSankeyError("unexpected label position");
       return { x: rect.x + dx, y: rect.y + dy };
+    },
+    ignoreSweep(): void {
+      text.ignoreClip = true;
+      text.markRedraw();
     },
   };
 }
@@ -186,6 +196,7 @@ function bar(item: unknown, el: ClippableElement): DrawnBar {
   return {
     ...fadeable(el),
     item,
+    left: x,
     top,
     height,
     opacity,

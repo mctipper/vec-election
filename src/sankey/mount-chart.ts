@@ -4,6 +4,7 @@ import { AriaComponent, GraphicComponent, TooltipComponent } from "echarts/compo
 import { init, use } from "echarts/core";
 import { CanvasRenderer } from "echarts/renderers";
 import type { SankeyChartOption } from "#src/sankey/chart-option.ts";
+import { drawnSankey, type DrawnBar } from "#src/sankey/drawn-sankey.ts";
 
 // Only these parts are bundled; anything else the charts come to need must be added here.
 use([SankeyChart, TooltipComponent, GraphicComponent, AriaComponent, CanvasRenderer]);
@@ -56,6 +57,20 @@ export interface SankeyMount {
 }
 
 /**
+ * Shows the labels of the first column whole from the start of a sweep. They sit left of where it
+ * begins, so it would cut them off until it ended. On failure they stay cut off, which is harmless.
+ */
+function freeFirstLabels(chart: unknown): void {
+  try {
+    const { bars } = drawnSankey(chart);
+    const first = Math.min(...bars.map((bar: DrawnBar): number => bar.left));
+    for (const bar of bars) if (bar.left === first) bar.label?.ignoreSweep();
+  } catch (error) {
+    console.warn("Labels left of the chart will be cut off while it sweeps in", error);
+  }
+}
+
+/**
  * Starts a chart in `element`, redrawing whenever the element changes size.
  *
  * Animation is left out when the device asks for reduced motion.
@@ -90,6 +105,7 @@ export function mountSankey(element: HTMLElement): SankeyMount {
     // old one dropped. So does a drawing without an entrance, or an unfinished sweep would cover it.
     if (sweep || option.animation === false) chart.clear();
     chart.setOption(still ? { ...option, animation: false } : option, { notMerge: true });
+    if (size.sweeping) freeFirstLabels(chart);
     drawn = true;
   };
 
